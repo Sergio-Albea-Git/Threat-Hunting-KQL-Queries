@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   "entries": [
     {
@@ -200,58 +200,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/",
       "first_seen": "2026-10-31",
       "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0636",
-      "url": "https://security-server-page--michaelfrank112.replit.app/",
-      "domain": "security-server-page--michaelfrank112.replit.app",
-      "brand": "Microsoft 365",
-      "technique": "Replit-hosted fake Microsoft security-alert sign-in page; same kit/naming scheme as the 'security-server-*' cluster",
-      "detection": "Regex proxy logs for /security-server-[a-z-]*--[a-z0-9]+\\.replit\\.app/ and block the whole cluster",
-      "source": "PhishTank",
-      "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9552435",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0637",
-      "url": "https://kalgaaaaa.webflow.io/",
-      "domain": "kalgaaaaa.webflow.io",
-      "brand": "Microsoft 365",
-      "technique": "Webflow-hosted landing page cloning the Microsoft sign-in experience",
-      "detection": "Alert on *.webflow.io pages whose DOM contains 'login.microsoftonline.com', 'urlMsaSignUp' or the Microsoft logo SVG",
-      "source": "PhishTank",
-      "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9552421",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0638",
-      "url": "https://biesse.en-onedrive.com",
-      "domain": "biesse.en-onedrive.com",
-      "brand": "Microsoft OneDrive",
-      "technique": "Targeted typosquat (en-onedrive[.]com) with a victim-company subdomain serving a fake OneDrive document-share sign-in",
-      "detection": "Hunt for your own company name used as a subdomain label on third-party domains — a hallmark of targeted OneDrive/SharePoint lures",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0639",
-      "url": "https://aiapp2.outlook1.cc",
-      "domain": "aiapp2.outlook1.cc",
-      "brand": "Microsoft Outlook",
-      "technique": "Outlook typosquat on a cheap .cc TLD hosting a webmail credential form",
-      "detection": "Block brand+digit permutations (outlook1, outlook365, office1) across cheap TLDs (.cc, .cfd, .sbs, .click)",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
       "status": "active"
     },
     {
@@ -850,71 +798,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-10-31",
       "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0701",
-      "url": "https://onedrives-msa-document-access.online",
-      "domain": "onedrives-msa-document-access.online",
-      "brand": "Microsoft OneDrive / MSA",
-      "technique": "Long descriptive document-share lure embedding 'msa' (Microsoft Account) sign-in theme",
-      "detection": "Hunt hostnames with 3+ hyphen-separated tokens mixing onedrive/msa/document/access",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0702",
-      "url": "https://onedrive-sync.top",
-      "domain": "onedrive-sync.top",
-      "brand": "Microsoft OneDrive",
-      "technique": "Sync-error lure combosquat prompting re-authentication",
-      "detection": "Alert on onedrive-* registrations on .top/.online/.site TLDs",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0703",
-      "url": "https://updtes-microsoft.com",
-      "domain": "updtes-microsoft.com",
-      "brand": "Microsoft",
-      "technique": "Misspelled 'updates' combosquat for security-update sign-in lures",
-      "detection": "Detect misspelled common-word prefixes (updtes, verifiy, securty) paired with brand names",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0704",
-      "url": "https://microsofty-security.com",
-      "domain": "microsofty-security.com",
-      "brand": "Microsoft Security / Defender",
-      "technique": "Appended-letter typosquat with security-alert sign-in lure",
-      "detection": "Fuzzy-match microsoft.com +1 char; pair with 'security|defender|alert' tokens",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0705",
-      "url": "https://defend-microsoft.com",
-      "domain": "defend-microsoft.com",
-      "brand": "Microsoft Defender",
-      "technique": "Defender-branded combosquat for threat-alert credential lures",
-      "detection": "Alert on (defend|defender|protect)-microsoft registrations outside Microsoft registrant",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
       "status": "active"
     },
     {
@@ -6115,32 +5998,6 @@
       "source_url": "https://www.phishpin.com/phishing/microsoft-account",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1155",
-      "url": "https://my-documents-reviews-shared-document-review.live-document-m365.workers.dev",
-      "domain": "my-documents-reviews-shared-document-review.live-document-m365.workers.dev",
-      "brand": "Microsoft 365",
-      "technique": "EvilTokens OAuth device-code phishing; document-review lure page issues a real Microsoft device code to steal access/refresh tokens",
-      "detection": "Hunt Entra ID sign-in logs for authenticationProtocol = deviceCode from unexpected ASNs/countries; block *.workers.dev subdomains containing 'm365' or 'document'",
-      "source": "Cybersecurity News / GBHackers (EvilTokens post-takedown tracking)",
-      "source_url": "https://cybersecuritynews.com/eviltokens-phishing/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1157",
-      "url": "https://voicemail.documentshare027545.workers.dev",
-      "domain": "voicemail.documentshare027545.workers.dev",
-      "brand": "Microsoft 365 / Exchange Online",
-      "technique": "EvilTokens device-code phishing using a voicemail-notification lure",
-      "detection": "Same-parent pivot: any sibling subdomain of a known malicious *.workers.dev parent (documentshare027545) should be blocked wholesale",
-      "source": "Cybersecurity News (EvilTokens)",
-      "source_url": "https://cybersecuritynews.com/eviltokens-phishing/",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
       "status": "active"
     },
     {
