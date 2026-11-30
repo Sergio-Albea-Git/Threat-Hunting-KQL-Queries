@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "entries": [
     {
@@ -44,162 +44,6 @@
       "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9553174",
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-01",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0624",
-      "url": "https://security-server-website--danlelbacker.replit.app/",
-      "domain": "security-server-website--danlelbacker.replit.app",
-      "brand": "Microsoft 365",
-      "technique": "Replit-hosted 'security server' lure redirecting to a fake Microsoft login (note 'danlel' = Daniel typosquat)",
-      "detection": "Alert on *.replit.app hostnames containing 'security', 'server', 'login' or 'verify'; Replit app subdomains are a recurring Microsoft phish host",
-      "source": "PhishTank",
-      "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9552908",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0625",
-      "url": "https://admin-suport-update-com.weebly.com/",
-      "domain": "admin-suport-update-com.weebly.com",
-      "brand": "Microsoft 365",
-      "technique": "Misspelled 'admin-suport-update' Weebly page impersonating a Microsoft 365 admin/account update portal",
-      "detection": "Regex for misspellings 'suport', 'verifiy', 'acount' in hostnames/paths plus Microsoft brand strings in page body",
-      "source": "PhishTank",
-      "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9552904",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0626",
-      "url": "https://help.microsofth.com",
-      "domain": "help.microsofth.com",
-      "brand": "Microsoft",
-      "technique": "Typosquat of microsoft.com with an appended 'h' (microsofth[.]com), wildcard subdomains mimicking real Microsoft service hostnames",
-      "detection": "Hunt DNS for *.microsofth.com; broadly, alert on any registrable domain matching ^microsoft.$ or microsoft[a-z]\\.(com|net) that is not Microsoft-owned",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0627",
-      "url": "https://auth.microsofth.com",
-      "domain": "auth.microsofth.com",
-      "brand": "Microsoft Entra ID",
-      "technique": "Typosquat subdomain posing as a Microsoft authentication endpoint (auth.microsofth[.]com)",
-      "detection": "Treat any 'auth.'/'login.'/'sso.' label on a non-Microsoft-owned microsoft* domain as high-confidence phishing; add to DNS sinkhole",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0628",
-      "url": "https://apps.microsofth.com",
-      "domain": "apps.microsofth.com",
-      "brand": "Microsoft 365",
-      "technique": "Typosquat subdomain mimicking the Microsoft 365 app launcher (apps.microsoft.com lookalike)",
-      "detection": "Compare resolved hostname against an allowlist of genuine Microsoft apex domains (microsoft.com, microsoftonline.com, cloud.microsoft) before permitting auth flows",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0629",
-      "url": "https://azure.microsofth.com",
-      "domain": "azure.microsofth.com",
-      "brand": "Microsoft Azure",
-      "technique": "Typosquat subdomain impersonating the Azure portal on microsofth[.]com",
-      "detection": "Alert when a page referencing 'Azure Portal' or 'Sign in to Azure' is served from a domain other than azure.com / microsoftonline.com",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0630",
-      "url": "https://cloud.microsofth.com",
-      "domain": "cloud.microsofth.com",
-      "brand": "Microsoft 365",
-      "technique": "Typosquat subdomain imitating Microsoft's cloud.microsoft first-party domain",
-      "detection": "Flag lookalikes of the newer cloud.microsoft brand domain; users are not yet trained to recognise it",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0631",
-      "url": "https://com.microsofth.com",
-      "domain": "com.microsofth.com",
-      "brand": "Microsoft",
-      "technique": "Deceptive 'com.' label so the hostname reads like microsoft.com in truncated mobile address bars",
-      "detection": "Hunt hostnames where the leftmost label is a TLD string ('com.', 'net.', 'org.') — a classic mobile URL-truncation trick",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0632",
-      "url": "https://data.microsofth.com",
-      "domain": "data.microsofth.com",
-      "brand": "Microsoft",
-      "technique": "Typosquat subdomain on the microsofth[.]com phishing wildcard infrastructure",
-      "detection": "Pivot on the microsofth.com registration (registrar, NS, TLS cert SANs) to pre-emptively block all siblings",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0633",
-      "url": "https://dotnet.microsofth.com",
-      "domain": "dotnet.microsofth.com",
-      "brand": "Microsoft",
-      "technique": "Typosquat subdomain impersonating dotnet.microsoft.com developer portal",
-      "detection": "Use CT-log monitoring for certificates with SANs matching *.microsoft?.com patterns",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0634",
-      "url": "https://edge.microsofth.com",
-      "domain": "edge.microsofth.com",
-      "brand": "Microsoft Edge",
-      "technique": "Typosquat subdomain posing as an Edge browser/update page — likely update-lure to credential or payload",
-      "detection": "Alert on 'browser update required' pages served from non-Microsoft domains; Edge never updates via a web form",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0635",
-      "url": "https://flow.microsofth.com",
-      "domain": "flow.microsofth.com",
-      "brand": "Microsoft Power Automate",
-      "technique": "Typosquat subdomain impersonating flow.microsoft.com (Power Automate) sign-in",
-      "detection": "Low-traffic Microsoft service brands (Flow, Power Automate, Dataverse) on unknown domains are strong phishing signals",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
       "status": "active"
     },
     {
@@ -408,19 +252,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/cd8c1c94-15c4-4848-8454-d3fe77830d9b/",
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0669",
-      "url": "http://projectshare.ngrok.pro/OneDrive.html",
-      "domain": "projectshare.ngrok.pro",
-      "brand": "Microsoft OneDrive",
-      "technique": "HTML credential-phish page (\"OneDrive — Secure Document Access\") hosted behind an ngrok tunnel to rotate infrastructure and dodge domain takedowns",
-      "detection": "Block/alert on all *.ngrok.pro, *.ngrok.io, *.ngrok-free.app, *.trycloudflare.com in web proxy — tunnel services have no legitimate role in Microsoft auth flows; add a rule for the filename OneDrive.html on non-Microsoft hosts",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/9744607b-0bf8-48ec-8264-a40d60749451/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
       "status": "active"
     },
     {
@@ -772,32 +603,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-01",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0699",
-      "url": "https://saferlink-outlook.com",
-      "domain": "saferlink-outlook.com",
-      "brand": "Microsoft Outlook / Safe Links",
-      "technique": "Impersonates Microsoft Defender Safe Links to launder redirects to a fake sign-in",
-      "detection": "Any 'safelink'/'saferlink' host not under *.safelinks.protection.outlook.com is malicious",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0700",
-      "url": "https://microsoftoffice365.top",
-      "domain": "microsoftoffice365.top",
-      "brand": "Microsoft Office 365",
-      "technique": "Full-brand-string combosquat on cheap .top TLD",
-      "detection": "Deny-list exact brand concatenations (microsoftoffice365) on any non-Microsoft TLD",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
       "status": "active"
     },
     {
@@ -5751,19 +5556,6 @@
       "source_url": "https://www.vmray.com/hunting-eviltokens-residual-activity-after-takedown/",
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1136",
-      "url": "https://goodstoknowfr-portal.cloud-storage-id0347.workers.dev",
-      "domain": "goodstoknowfr-portal.cloud-storage-id0347.workers.dev",
-      "brand": "Microsoft 365 (Entra ID device code)",
-      "technique": "EvilTokens PhaaS host — victim-org-branded portal page fronting Microsoft OAuth device-code flow",
-      "detection": "Alert when a user visits a *.workers.dev host containing their own org name immediately before a deviceCode authentication in Entra ID",
-      "source": "VMRay Labs",
-      "source_url": "https://www.vmray.com/hunting-eviltokens-residual-activity-after-takedown/",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
       "status": "active"
     },
     {
