@@ -4,48 +4,9 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "entries": [
-    {
-      "id": "mfs-0621",
-      "url": "https://miicro67soft.vercel.app/",
-      "domain": "miicro67soft.vercel.app",
-      "brand": "Microsoft 365",
-      "technique": "Typosquat homoglyph domain ('miicro67soft') hosting a cloned Microsoft sign-in page on free Vercel hosting",
-      "detection": "Alert on *.vercel.app referrers in proxy logs where the page title/favicon matches Microsoft; regex hostnames with doubled 'ii'/digits inside 'microsoft'",
-      "source": "PhishTank",
-      "source_url": "http://www.phishtank.com/phish_detail.php?phish_id=9553417",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0652",
-      "url": "https://arasyaplastic.com/pronto_office/solid.html",
-      "domain": "arasyaplastic.com",
-      "brand": "Microsoft Office 365",
-      "technique": "Compromised corporate website hosting a static HTML Office 365 credential-harvest page in an uploaded '/pronto_office/' kit directory",
-      "detection": "Hunt proxy logs for standalone .html files under directories containing 'office','owa','o365' on unrelated business domains",
-      "source": "OpenPhish",
-      "source_url": "https://openphish.com/feed.txt",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0653",
-      "url": "http://www.sharepoint-notification.vercel.app/",
-      "domain": "www.sharepoint-notification.vercel.app",
-      "brand": "Microsoft SharePoint",
-      "technique": "SharePoint 'document notification' lure on Vercel, served over plain HTTP, leading to a Microsoft sign-in prompt",
-      "detection": "Alert on hostnames combining a Microsoft product name with 'notification','alert','share' on free PaaS (vercel.app, netlify.app, pages.dev, workers.dev)",
-      "source": "OpenPhish",
-      "source_url": "https://openphish.com/feed.txt",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
     {
       "id": "mfs-0665",
       "url": "https://microsoftt7.vercel.app",
@@ -57,45 +18,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/b13b7335-2916-4808-9d2f-49673ef1d81f/",
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0666",
-      "url": "https://teams.microsoftonline-sharepoint.online",
-      "domain": "teams.microsoftonline-sharepoint.online",
-      "brand": "Microsoft Teams / SharePoint Online",
-      "technique": "Combosquat domain (microsoftonline-sharepoint[.]online) serving a \"Teams Meeting - Join Now\" lure that funnels to credential capture",
-      "detection": "DNS/proxy regex for hostnames containing both 'microsoftonline' and 'sharepoint' outside *.microsoft.com / *.sharepoint.com; flag .online TLD + Teams meeting keywords",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/a341bead-3759-439f-b533-1fe9957caaf8/",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0667",
-      "url": "http://microsoftturkey.com",
-      "domain": "microsoftturkey.com",
-      "brand": "Microsoft",
-      "technique": "Typosquat/brand-impersonation domain serving a fake \"Microsoft | Regional Endpoint — Turkey\" gate page used as a first-stage redirector to sign-in phish",
-      "detection": "Hunt for Microsoft brand + country/region-name domain registrations (microsoft<country>.tld) with no Microsoft ASN or certificate; plaintext HTTP on a 'Microsoft' host is itself an indicator",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/7966b103-e21b-4b72-bc8d-5ddd39951061/",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0668",
-      "url": "http://microsoftturkiye.com",
-      "domain": "microsoftturkiye.com",
-      "brand": "Microsoft",
-      "technique": "Sibling typosquat of microsoftturkey[.]com — identical \"Microsoft | Regional Endpoint — Turkey\" gate page (same 1452-byte payload), indicating one actor-controlled cluster",
-      "detection": "Pivot on exact HTTP response body length / page title 'Microsoft | Regional Endpoint' to surface the rest of the cluster; correlate shared registrar and hosting IP",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/cd8c1c94-15c4-4848-8454-d3fe77830d9b/",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
       "status": "active"
     },
     {
@@ -369,19 +291,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0694",
-      "url": "https://hotmaill.live",
-      "domain": "hotmaill.live",
-      "brand": "Microsoft Hotmail / Outlook.com",
-      "technique": "Doubled-letter typosquat of hotmail on .live (mimics Microsoft Live branding)",
-      "detection": "Fuzzy-match new .live registrations against hotmail.com/live.com",
-      "source": "phishunt.io (newly registered)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
       "status": "active"
     },
     {
@@ -2894,19 +2803,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-0933",
-      "url": "https://microsoftonline-sharepoint.online",
-      "domain": "microsoftonline-sharepoint.online",
-      "brand": "Microsoft SharePoint / Microsoft 365",
-      "technique": "Typosquat apex combining microsoftonline + sharepoint on the .online TLD, fronting a fake SharePoint document-share sign-in",
-      "detection": "Regex proxy logs for hostnames containing 'microsoftonline-' where the registrable domain is not microsoftonline.com",
-      "source": "phishunt.io feed",
-      "source_url": "https://phishunt.io/feed.txt",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "active"
-    },
-    {
       "id": "mfs-0953",
       "url": "https://holytrip.com",
       "domain": "holytrip.com",
@@ -5283,19 +5179,6 @@
       "source_url": "https://www.vmray.com/hunting-eviltokens-residual-activity-after-takedown/",
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1137",
-      "url": "https://view-secure-document-f5rd-b-7rg0.msteinberg.workers.dev",
-      "domain": "view-secure-document-f5rd-b-7rg0.msteinberg.workers.dev",
-      "brand": "Microsoft 365 (Entra ID device code)",
-      "technique": "EvilTokens PhaaS host — 'view secure document' lure driving Microsoft device-code consent",
-      "detection": "Regex proxy logs for workers.dev hostnames matching 'view-secure-document' or random 4-6 char suffix patterns; these are single-use EvilTokens lure hosts",
-      "source": "VMRay Labs",
-      "source_url": "https://www.vmray.com/hunting-eviltokens-residual-activity-after-takedown/",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
       "status": "active"
     },
     {
