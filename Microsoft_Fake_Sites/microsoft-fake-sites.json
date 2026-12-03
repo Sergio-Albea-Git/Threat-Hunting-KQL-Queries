@@ -7403,6 +7403,58 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "status": "active"
+    },
+    {
+      "id": "mfs-1362",
+      "url": "https://householdwares.co",
+      "domain": "householdwares.co",
+      "brand": "Microsoft 365",
+      "technique": "Device-code phishing (MadApe PhaaS kit) — lure page pushes victim to real microsoft.com/devicelogin to surrender an OAuth token",
+      "detection": "Alert on Entra ID sign-ins with authenticationProtocol=deviceCode where the user has no legitimate device-enrollment workflow; hunt proxy logs for householdwares.co",
+      "source": "ThreadLinqs Intelligence (MadApe kit analysis)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7067",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1363",
+      "url": "http://microsoft-telemetry.at",
+      "domain": "microsoft-telemetry.at",
+      "brand": "Microsoft",
+      "technique": "Typosquat/brand-impersonation domain serving Microsoft credential-harvest page",
+      "detection": "Block *.at Microsoft-branded registrations; flag HTTP POSTs to non-Microsoft hosts containing 'login.srf' or UPN-shaped form fields",
+      "source": "Phishunt live feed",
+      "source_url": "https://phishunt.io/feed/",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1364",
+      "url": "https://teams.microsoftonline-sharepoint.online",
+      "domain": "teams.microsoftonline-sharepoint.online",
+      "brand": "Microsoft Teams / SharePoint Online",
+      "technique": "Subdomain-prefix typosquat ('microsoftonline-sharepoint') hosting fake Teams/SharePoint sign-in",
+      "detection": "Regex hunt for hostnames matching microsoftonline[-.] where the registrable domain is not microsoft.com/microsoftonline.com",
+      "source": "Phishunt live feed",
+      "source_url": "https://phishunt.io/feed/",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1365",
+      "url": "https://canada.com-microsoft-onedrive.ca",
+      "domain": "canada.com-microsoft-onedrive.ca",
+      "brand": "Microsoft OneDrive",
+      "technique": "'com-' prefix deceptive-path typosquat — reads as canada.com but resolves to com-microsoft-onedrive.ca",
+      "detection": "Alert on any hostname containing the label 'com-microsoft' or 'com-microsoftonline'; these are always deceptive",
+      "source": "Phishunt live feed",
+      "source_url": "https://phishunt.io/feed/",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "active"
     }
   ]
 }
