@@ -6532,6 +6532,32 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "status": "active"
+    },
+    {
+      "id": "mfs-1430",
+      "url": "https://wahat-ipp.sa-onedrive.com",
+      "domain": "wahat-ipp.sa-onedrive.com",
+      "brand": "Microsoft OneDrive",
+      "technique": "OneDrive-branded apex (sa-onedrive.com) with org-specific subdomain hosting document-share credential lure",
+      "detection": "Block *.sa-onedrive.com; flag apexes ending in '-onedrive.com'",
+      "source": "phishunt.io live feed",
+      "source_url": "https://phishunt.io/feed.txt",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1431",
+      "url": "https://outlook.live",
+      "domain": "outlook.live",
+      "brand": "Microsoft Outlook",
+      "technique": "Registrable lookalike of outlook.live.com — brand-exact typosquat (GoDaddy-registered, not Microsoft)",
+      "detection": "Blocklist the apex 'outlook.live'; legitimate Microsoft traffic only uses outlook.live.com",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/outlook.live/",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "status": "active"
     }
   ]
 }
