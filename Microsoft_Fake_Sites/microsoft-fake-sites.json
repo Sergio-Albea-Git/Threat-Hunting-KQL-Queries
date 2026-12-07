@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "entries": [
     {
@@ -265,97 +265,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-11-08",
       "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0877",
-      "url": "https://xn--microsoftonine-5kc.com",
-      "domain": "xn--microsoftonine-5kc.com",
-      "brand": "Microsoft 365",
-      "technique": "IDN homoglyph attack — punycode domain rendering as a Unicode 'microsoftonline' lookalike",
-      "detection": "Alert on any xn-- domain whose Unicode skeleton matches a Microsoft brand term; browsers may render it natively",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0878",
-      "url": "https://microsoft-onl1ne.com",
-      "domain": "microsoft-onl1ne.com",
-      "brand": "Microsoft 365",
-      "technique": "Digit-for-letter typosquat of microsoftonline.com (1 for i)",
-      "detection": "Normalize 1→i, 0→o, 5→s before matching hostnames against the Microsoft brand list",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0879",
-      "url": "https://micros0ftauth.com",
-      "domain": "micros0ftauth.com",
-      "brand": "Microsoft",
-      "technique": "Digit-substitution typosquat ('micros0ft') on a fake auth endpoint",
-      "detection": "Same leet-normalization rule; pair with 'auth' keyword for high-confidence blocking",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0880",
-      "url": "https://microsoft-login.online",
-      "domain": "microsoft-login.online",
-      "brand": "Microsoft 365",
-      "technique": "Generic 'microsoft-login' credential-harvest domain on .online TLD",
-      "detection": "High-confidence block: brand + 'login' on non-Microsoft TLD",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0881",
-      "url": "https://office365defender.com",
-      "domain": "office365defender.com",
-      "brand": "Microsoft 365 / Defender",
-      "technique": "Defender-themed security-alert lure domain leading to an Office 365 sign-in page",
-      "detection": "Hunt 'defender' combined with 'office365'/'microsoft' outside security.microsoft.com",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0882",
-      "url": "https://microsoftsupport.fun",
-      "domain": "microsoftsupport.fun",
-      "brand": "Microsoft",
-      "technique": "Fake Microsoft support portal on .fun TLD used for account-verification sign-in lures",
-      "detection": "Block 'microsoftsupport' on any TLD; Microsoft support lives only on microsoft.com/support",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0883",
-      "url": "https://your-hotmail-live.com",
-      "domain": "your-hotmail-live.com",
-      "brand": "Microsoft Live/Hotmail",
-      "technique": "Possessive-prefix squat ('your-hotmail-live') impersonating Microsoft Live sign-in",
-      "detection": "Flag 'hotmail' or 'live' with hyphenated prefixes (your-, my-, secure-) on non-Microsoft apexes",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
       "status": "active"
     },
     {
@@ -2085,32 +1994,6 @@
       "source_url": "https://x.com/Malwarehunterr/status/2119505228802465857",
       "first_seen": "2026-11-08",
       "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1059",
-      "url": "https://accounts.billingmicrosloft365.site",
-      "domain": "accounts.billingmicrosloft365.site",
-      "brand": "Microsoft 365",
-      "technique": "Homoglyph/letter-insertion typosquat ('micros-l-oft') on an 'accounts.' subdomain with a billing/subscription-renewal lure",
-      "detection": "Run Levenshtein/confusable checks for microsoft within distance 2 (microsloft, rnicrosoft, micros0ft, microsofl) across new-domain feeds and CT logs; alert on 'accounts.'/'login.' subdomains of such hits",
-      "source": "TweetFeed (@masaomi346 on X)",
-      "source_url": "https://x.com/masaomi346/status/2118918043778834726",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1060",
-      "url": "https://login-msftportal.com/captcha.html?email=phishing@live.com",
-      "domain": "login-msftportal.com",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "CAPTCHA-gated AiTM: a bot-check interstitial (captcha.html) filters sandboxes before relaying the victim to a live Entra ID sign-in, with the target address pre-filled via the ?email= parameter",
-      "detection": "Alert on any URL carrying ?email=<corporate address> to a non-Microsoft host, and on 'captcha.html' paths preceding a Microsoft-branded logon; in Entra sign-in logs hunt successful auths whose user agent/ASN differs from the session's token-replay follow-up",
-      "source": "TweetFeed (@crimeonprem on X)",
-      "source_url": "https://x.com/crimeonprem/status/2119134622844100942",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
       "status": "active"
     },
     {
