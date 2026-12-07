@@ -10,7 +10,7 @@ Azure AD / **Entra ID**, Live). It is refreshed **hourly** by an automated track
 web-searches public phishing feeds and vendor reporting, and it keeps a **rolling 30-day**
 window — entries older than that are dropped automatically.
 
-- **Entries:** 500
+- **Entries:** 574
 - **Retention:** rolling 30 days
 - **Last updated:** 2026-12-07
 - **Maintained by:** PAI Microsoft Fake Sites Tracker (hourly) · source: [Sergio-Albea-Git/Threat-Hunting-KQL-Queries](https://github.com/Sergio-Albea-Git/Threat-Hunting-KQL-Queries)
@@ -519,6 +519,80 @@ window — entries older than that are dropped automatically.
 | mfs-1483 | Microsoft 365 | Support-case themed Microsoft typosquat for credential phishing | 2026-12-03 | phishunt.io (newly registered Microsoft lookalikes) |
 | mfs-1484 | Microsoft 365 | Fake API/CDN-style Microsoft subdomain-in-hostname typosquat on .win TLD | 2026-12-03 | phishunt.io (newly registered Microsoft lookalikes) |
 | mfs-1485 | Microsoft 365 | Account-protection alert lure domain harvesting Microsoft account credentials | 2026-12-03 | phishunt.io (newly registered Microsoft lookalikes) |
+| mfs-1486 | Microsoft 365 | Device-code phishing — branded SharePoint/OneDrive lure page displays a code for microsoft.com/devicelogin | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1487 | Microsoft 365 | Device-code phishing kit root domain (MadApe), 'ms form' lure naming | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1488 | Microsoft 365 | MadApe redirect target hosting the device-code sign-in clone | 2026-12-01 | Group-IB (MadApe kit) via domaintwistex tracking |
+| mfs-1489 | Microsoft 365 | MadApe hex-path landing URL — PDF 'encrypted document' lure to device-code flow | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1490 | Microsoft 365 | MadApe hex-path landing URL on compromised/staged business domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1491 | Microsoft 365 | MadApe hex-path landing URL | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1492 | Microsoft 365 | MadApe hex-path landing URL | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1493 | Microsoft 365 | Device-code phishing with fake event-registration lure subdomain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1494 | Microsoft 365 | Device-code phishing — 'accesscode' subdomain serves the code the victim pastes into Microsoft | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1495 | Microsoft 365 | MadApe root domain staging device-code phishing subdomains | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1496 | Microsoft 365 | Device-code phishing subdomain (MadApe) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1497 | Microsoft 365 / SharePoint | Fake 'secure document' SharePoint page leading to device-code authorization | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1498 | Microsoft 365 | MadApe root domain hosting multiple phishing subdomains | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1499 | Microsoft 365 (DocuSign lure) | DocuSign-branded lure page chaining into Microsoft device-code sign-in | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1500 | Microsoft 365 | MadApe root domain, 'offices' typosquat theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1501 | Microsoft 365 / OneDrive | Fake OneDrive 'secure file' share into device-code flow | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1502 | Microsoft 365 | MadApe root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1503 | Microsoft 365 / OneDrive | Generic 'secure file portal' lure fronting Microsoft device-code authorization | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1504 | Microsoft 365 / OneDrive | 'Encrypted folder' lure page to Microsoft device-code sign-in | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1505 | Microsoft 365 / Outlook | Fake 'secure encrypted email' (Purview/OME style) lure into device-code phishing | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1506 | Microsoft 365 | PDF-attachment lure host (MadApe) redirecting to device-code page | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1507 | Microsoft 365 | 'Portal' themed MadApe landing domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1508 | Microsoft 365 | MadApe root domain, IT-helpdesk theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1509 | Microsoft 365 | Device-code phishing on low-reputation .cfd TLD | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1510 | Microsoft 365 | Device-code phishing on .cfd TLD (MadApe) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1511 | Microsoft 365 | MadApe root domain on .online TLD | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1512 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1513 | Microsoft 365 | MadApe root domain masquerading as a US locality site | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1514 | Microsoft 365 | Repurposed spam domain now serving MadApe device-code pages | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1515 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1516 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1517 | Microsoft 365 | MadApe root domain (compromised/staged hobby site) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1518 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1519 | Microsoft 365 | MadApe root domain using construction/bid-invite lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1520 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1521 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1522 | Microsoft 365 | MadApe root domain (random-consonant naming) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1523 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1524 | Microsoft 365 | MadApe root domain serving hex-path device-code pages | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1525 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1526 | Microsoft 365 | Repurposed adult-spam domain now hosting MadApe pages | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1527 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1528 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1529 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1530 | Microsoft 365 | MadApe root domain with research/consultancy lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1531 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1532 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1533 | Microsoft 365 | MadApe root domain with event-registration subdomains | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1534 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1535 | Microsoft 365 | MadApe root domain (DGA-like random string) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1536 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1537 | Microsoft 365 | MadApe root domain serving hex-path device-code pages | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1538 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1539 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1540 | Microsoft 365 | Brand-impersonating MadApe root domain (industrial supplier lookalike) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1541 | Microsoft 365 | Supplier-lookalike MadApe root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1542 | Microsoft 365 | MadApe root domain with 'records' document lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1543 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1544 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1545 | Microsoft 365 | MadApe device-code phishing root domain on .info | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1546 | Microsoft 365 | Repurposed retail domain hosting MadApe pages | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1547 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1548 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1549 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1550 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1551 | Microsoft 365 | MadApe root domain with fax/voicemail notification lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1552 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1553 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1554 | Microsoft 365 | MadApe root domain with recruiting/HR lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1555 | Microsoft 365 | MadApe device-code phishing root domain (random string) | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1556 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1557 | Microsoft 365 | MadApe root domain with security-notification lure theme | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1558 | Microsoft 365 | MadApe device-code phishing root domain | 2026-11-25 | Group-IB (MadApe kit) |
+| mfs-1559 | Microsoft 365 | Compromised UK hospitality site hosting MadApe device-code pages | 2026-11-25 | Group-IB (MadApe kit) |
 
 ### mfs-0848 — Microsoft
 
@@ -7020,11 +7094,973 @@ https://account-microsoftprotection.com
 - **Status:** active
 - **First seen:** 2026-12-03
 
+### mfs-1486 — Microsoft 365
+
+```text
+https://ids1yqvhzc.sharedmsform.com
+```
+
+- **Domain:** `ids1yqvhzc.sharedmsform.com`
+- **Technique:** Device-code phishing — branded SharePoint/OneDrive lure page displays a code for microsoft.com/devicelogin
+- **Detection:** Alert on Entra ID deviceCode grants via Microsoft Authentication Broker client 29d9ed98-a469-4536-ade2-f981bc1d605e
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1487 — Microsoft 365
+
+```text
+https://sharedmsform.com
+```
+
+- **Domain:** `sharedmsform.com`
+- **Technique:** Device-code phishing kit root domain (MadApe), 'ms form' lure naming
+- **Detection:** Hunt proxy logs for root domains containing 'msform'/'sharedms' with random 10-char subdomains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1488 — Microsoft 365
+
+```text
+https://securelogin.qimmxn.icu
+```
+
+- **Domain:** `securelogin.qimmxn.icu`
+- **Technique:** MadApe redirect target hosting the device-code sign-in clone
+- **Detection:** Block .icu hosts with 'securelogin'/'login' labels; flag first-seen domains under 7 days old
+- **Source:** Group-IB (MadApe kit) via domaintwistex tracking — https://github.com/osintowl/domaintwistex/issues/12
+- **Status:** active
+- **First seen:** 2026-12-01
+
+### mfs-1489 — Microsoft 365
+
+```text
+https://itencrypted.co/816c04559c
+```
+
+- **Domain:** `itencrypted.co`
+- **Technique:** MadApe hex-path landing URL — PDF 'encrypted document' lure to device-code flow
+- **Detection:** Flag GETs to /[0-9a-f]{10} hex paths on newly registered .co domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1490 — Microsoft 365
+
+```text
+https://durakdisplay.com/7664453fe5
+```
+
+- **Domain:** `durakdisplay.com`
+- **Technique:** MadApe hex-path landing URL on compromised/staged business domain
+- **Detection:** Same 10-hex-char URI pattern across unrelated domains = single kit; pivot on URI regex
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1491 — Microsoft 365
+
+```text
+https://lvborses.com/f948e90ab1
+```
+
+- **Domain:** `lvborses.com`
+- **Technique:** MadApe hex-path landing URL
+- **Detection:** Correlate 10-hex URI hits with subsequent login.microsoftonline.com devicecode traffic
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1492 — Microsoft 365
+
+```text
+https://nxinet.com/d9f90ed790
+```
+
+- **Domain:** `nxinet.com`
+- **Technique:** MadApe hex-path landing URL
+- **Detection:** Block the hex-path regex at the proxy rather than chasing individual domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1493 — Microsoft 365
+
+```text
+https://inpersonevents.lvborses.com
+```
+
+- **Domain:** `inpersonevents.lvborses.com`
+- **Technique:** Device-code phishing with fake event-registration lure subdomain
+- **Detection:** Hunt for 'inpersonevents'/'accesscode' subdomain labels on non-corporate domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1494 — Microsoft 365
+
+```text
+https://accesscode.innovizeltd.com
+```
+
+- **Domain:** `accesscode.innovizeltd.com`
+- **Technique:** Device-code phishing — 'accesscode' subdomain serves the code the victim pastes into Microsoft
+- **Detection:** Any external page containing a 9-character alphanumeric 'access code' plus microsoft.com/devicelogin link
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1495 — Microsoft 365
+
+```text
+https://innovizeltd.com
+```
+
+- **Domain:** `innovizeltd.com`
+- **Technique:** MadApe root domain staging device-code phishing subdomains
+- **Detection:** Monitor passive DNS for new subdomains on these roots; kit stages before deployment
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1496 — Microsoft 365
+
+```text
+https://cgi-oi.liveoakfarmsllc.net
+```
+
+- **Domain:** `cgi-oi.liveoakfarmsllc.net`
+- **Technique:** Device-code phishing subdomain (MadApe)
+- **Detection:** Flag 'cgi-'/'secure-docs' labels on small-business .net domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1497 — Microsoft 365 / SharePoint
+
+```text
+https://secure-docs.liveoakfarmsllc.net
+```
+
+- **Domain:** `secure-docs.liveoakfarmsllc.net`
+- **Technique:** Fake 'secure document' SharePoint page leading to device-code authorization
+- **Detection:** Alert on 'secure-docs'/'secure-file' subdomains not on your SharePoint allowlist
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1498 — Microsoft 365
+
+```text
+https://liveoakfarmsllc.net
+```
+
+- **Domain:** `liveoakfarmsllc.net`
+- **Technique:** MadApe root domain hosting multiple phishing subdomains
+- **Detection:** Pivot on registrar/NS overlap across MadApe roots to pre-block staged infrastructure
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1499 — Microsoft 365 (DocuSign lure)
+
+```text
+https://docusign.cepoffices.com
+```
+
+- **Domain:** `docusign.cepoffices.com`
+- **Technique:** DocuSign-branded lure page chaining into Microsoft device-code sign-in
+- **Detection:** Block 'docusign.*' subdomains on domains not owned by DocuSign Inc.
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1500 — Microsoft 365
+
+```text
+https://cepoffices.co
+```
+
+- **Domain:** `cepoffices.co`
+- **Technique:** MadApe root domain, 'offices' typosquat theme
+- **Detection:** Hunt newly registered domains containing 'office'/'offices' on .co/.cfd/.online TLDs
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1501 — Microsoft 365 / OneDrive
+
+```text
+https://secure-file.centralhabitatge.com
+```
+
+- **Domain:** `secure-file.centralhabitatge.com`
+- **Technique:** Fake OneDrive 'secure file' share into device-code flow
+- **Detection:** Alert on OneDrive-themed pages hosted off *.sharepoint.com / *.onedrive.live.com
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1502 — Microsoft 365
+
+```text
+https://centralhabitatge.com
+```
+
+- **Domain:** `centralhabitatge.com`
+- **Technique:** MadApe root domain
+- **Detection:** Block root and wildcard subdomains; kit rotates random subdomain labels
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1503 — Microsoft 365 / OneDrive
+
+```text
+https://secure-file-portal.com
+```
+
+- **Domain:** `secure-file-portal.com`
+- **Technique:** Generic 'secure file portal' lure fronting Microsoft device-code authorization
+- **Detection:** Deny-list generic 'secure-file'/'secure-portal' domains at the egress proxy
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1504 — Microsoft 365 / OneDrive
+
+```text
+https://encryptedfolder.com
+```
+
+- **Domain:** `encryptedfolder.com`
+- **Technique:** 'Encrypted folder' lure page to Microsoft device-code sign-in
+- **Detection:** Flag 'encrypted'-themed domains in URL telemetry preceding deviceCode sign-ins
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1505 — Microsoft 365 / Outlook
+
+```text
+https://securemailencryptit.com
+```
+
+- **Domain:** `securemailencryptit.com`
+- **Technique:** Fake 'secure encrypted email' (Purview/OME style) lure into device-code phishing
+- **Detection:** Compare against your real OME/Purview portal URLs; anything else is phishing
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1506 — Microsoft 365
+
+```text
+https://pdfxcloud.com
+```
+
+- **Domain:** `pdfxcloud.com`
+- **Technique:** PDF-attachment lure host (MadApe) redirecting to device-code page
+- **Detection:** Detonate PDF attachments and extract outbound links; MadApe PDFs have known SHA1s
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1507 — Microsoft 365
+
+```text
+https://ankportal.com
+```
+
+- **Domain:** `ankportal.com`
+- **Technique:** 'Portal' themed MadApe landing domain
+- **Detection:** Alert on new domains ending in 'portal' resolving to the kit's hosting ASNs
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1508 — Microsoft 365
+
+```text
+https://itencrypted.co
+```
+
+- **Domain:** `itencrypted.co`
+- **Technique:** MadApe root domain, IT-helpdesk theme
+- **Detection:** Block the root; kit serves hex-path URIs beneath it
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1509 — Microsoft 365
+
+```text
+https://thenextplanet.cfd
+```
+
+- **Domain:** `thenextplanet.cfd`
+- **Technique:** Device-code phishing on low-reputation .cfd TLD
+- **Detection:** Baseline-block .cfd/.sbs/.icu TLDs outright for corporate browsing
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1510 — Microsoft 365
+
+```text
+https://immersive.cfd
+```
+
+- **Domain:** `immersive.cfd`
+- **Technique:** Device-code phishing on .cfd TLD (MadApe)
+- **Detection:** Low-reputation TLD block plus newly-registered-domain category enforcement
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1511 — Microsoft 365
+
+```text
+https://planer7.online
+```
+
+- **Domain:** `planer7.online`
+- **Technique:** MadApe root domain on .online TLD
+- **Detection:** Hunt .online domains first-seen <14 days with Microsoft-branded page titles
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1512 — Microsoft 365
+
+```text
+https://sessivesnet.us
+```
+
+- **Domain:** `sessivesnet.us`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; monitor passive DNS for newly added subdomains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1513 — Microsoft 365
+
+```text
+https://boltonmassachusetts.us
+```
+
+- **Domain:** `boltonmassachusetts.us`
+- **Technique:** MadApe root domain masquerading as a US locality site
+- **Detection:** Flag .us geo-named domains hosting authentication-themed pages
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1514 — Microsoft 365
+
+```text
+https://uggsbootsoutletonlines.us
+```
+
+- **Domain:** `uggsbootsoutletonlines.us`
+- **Technique:** Repurposed spam domain now serving MadApe device-code pages
+- **Detection:** Old spam/counterfeit domains with new TLS certs are common kit hosts — check cert issuance date
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1515 — Microsoft 365
+
+```text
+https://powerlivings.com
+```
+
+- **Domain:** `powerlivings.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root and wildcard; correlate hits with Entra deviceCode sign-ins within 10 minutes
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1516 — Microsoft 365
+
+```text
+https://pilschip.com
+```
+
+- **Domain:** `pilschip.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Proxy-block; pivot on shared TLS cert SANs to find sibling domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1517 — Microsoft 365
+
+```text
+https://cmfbadminton.com
+```
+
+- **Domain:** `cmfbadminton.com`
+- **Technique:** MadApe root domain (compromised/staged hobby site)
+- **Detection:** Unrelated-topic domains serving Microsoft login HTML = kit deployment; check page title vs domain theme
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1518 — Microsoft 365
+
+```text
+https://adastraerrans.com
+```
+
+- **Domain:** `adastraerrans.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; hunt for MadApe YARA matches on retrieved page bodies
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1519 — Microsoft 365
+
+```text
+https://jona-construction.com
+```
+
+- **Domain:** `jona-construction.com`
+- **Technique:** MadApe root domain using construction/bid-invite lure theme
+- **Detection:** Bid-invitation emails linking off-brand domains are a recurring device-code lure
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1520 — Microsoft 365
+
+```text
+https://alliadesigns.co
+```
+
+- **Domain:** `alliadesigns.co`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; .co domains with design/agency names are heavily reused by this kit
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1521 — Microsoft 365
+
+```text
+https://healthy39.co
+```
+
+- **Domain:** `healthy39.co`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Proxy-block; correlate with PDF attachment detonation links
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1522 — Microsoft 365
+
+```text
+https://szwhtl.com
+```
+
+- **Domain:** `szwhtl.com`
+- **Technique:** MadApe root domain (random-consonant naming)
+- **Detection:** Hunt 5-7 char consonant-only .com domains hosting login pages
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1523 — Microsoft 365
+
+```text
+https://antaiyimin.com
+```
+
+- **Domain:** `antaiyimin.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on hosting ASN shared with other MadApe roots
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1524 — Microsoft 365
+
+```text
+https://durakdisplay.com
+```
+
+- **Domain:** `durakdisplay.com`
+- **Technique:** MadApe root domain serving hex-path device-code pages
+- **Detection:** Block root plus the /[0-9a-f]{10} URI regex
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1525 — Microsoft 365
+
+```text
+https://kecifang.com
+```
+
+- **Domain:** `kecifang.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; monitor for new subdomain creation in passive DNS
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1526 — Microsoft 365
+
+```text
+https://travestiilan.com
+```
+
+- **Domain:** `travestiilan.com`
+- **Technique:** Repurposed adult-spam domain now hosting MadApe pages
+- **Detection:** Category-mismatch alerting: 'adult' categorized domain returning Microsoft login HTML
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1527 — Microsoft 365
+
+```text
+https://uouso.net
+```
+
+- **Domain:** `uouso.net`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; short nonsense .net domains are typical kit hosts
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1528 — Microsoft 365
+
+```text
+https://liva-fit.com
+```
+
+- **Domain:** `liva-fit.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; correlate click telemetry with Entra deviceCode success events
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1529 — Microsoft 365
+
+```text
+https://haoekang.com
+```
+
+- **Domain:** `haoekang.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; hunt sibling domains via shared Let's Encrypt cert issuance batches
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1530 — Microsoft 365
+
+```text
+https://nngresearch.net
+```
+
+- **Domain:** `nngresearch.net`
+- **Technique:** MadApe root domain with research/consultancy lure theme
+- **Detection:** Block root; 'research'/'report' themed domains used in survey-style lures
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1531 — Microsoft 365
+
+```text
+https://albairaqllc.com
+```
+
+- **Domain:** `albairaqllc.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; LLC-named shell domains are frequent kit hosts
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1532 — Microsoft 365
+
+```text
+https://nsboards.com
+```
+
+- **Domain:** `nsboards.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; watch for board/committee document-share lures
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1533 — Microsoft 365
+
+```text
+https://lvborses.com
+```
+
+- **Domain:** `lvborses.com`
+- **Technique:** MadApe root domain with event-registration subdomains
+- **Detection:** Block root and wildcard subdomains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1534 — Microsoft 365
+
+```text
+https://opticaberl.com
+```
+
+- **Domain:** `opticaberl.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on WHOIS registrar + creation-date clustering
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1535 — Microsoft 365
+
+```text
+https://tardgvhse.com
+```
+
+- **Domain:** `tardgvhse.com`
+- **Technique:** MadApe root domain (DGA-like random string)
+- **Detection:** Flag high-entropy pronounceability-failing .com domains serving login pages
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1536 — Microsoft 365
+
+```text
+https://nctravelme.net
+```
+
+- **Domain:** `nctravelme.net`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; travel-themed domains used for itinerary/booking lures
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1537 — Microsoft 365
+
+```text
+https://nxinet.com
+```
+
+- **Domain:** `nxinet.com`
+- **Technique:** MadApe root domain serving hex-path device-code pages
+- **Detection:** Block root plus hex-path URI regex
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1538 — Microsoft 365
+
+```text
+https://ircjunx.com
+```
+
+- **Domain:** `ircjunx.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on shared JS asset hashes across kit hosts
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1539 — Microsoft 365
+
+```text
+https://sucosos.com
+```
+
+- **Domain:** `sucosos.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; run Group-IB MadApe YARA against fetched page bodies
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1540 — Microsoft 365
+
+```text
+https://schunk-usa.com
+```
+
+- **Domain:** `schunk-usa.com`
+- **Technique:** Brand-impersonating MadApe root domain (industrial supplier lookalike)
+- **Detection:** Monitor for lookalikes of your suppliers' domains — vendor-impersonation is the common MadApe lure
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1541 — Microsoft 365
+
+```text
+https://magna-ss.com
+```
+
+- **Domain:** `magna-ss.com`
+- **Technique:** Supplier-lookalike MadApe root domain
+- **Detection:** Hyphenated variants of real supplier names are a strong phishing signal in mail logs
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1542 — Microsoft 365
+
+```text
+https://mahogany-records.com
+```
+
+- **Domain:** `mahogany-records.com`
+- **Technique:** MadApe root domain with 'records' document lure theme
+- **Detection:** Block root; 'records'/'files'/'docs' themed domains in inbound links
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1543 — Microsoft 365
+
+```text
+https://patousducourtaou.com
+```
+
+- **Domain:** `patousducourtaou.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; compromised small-business WordPress hosts serve the kit in subdirectories
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1544 — Microsoft 365
+
+```text
+https://unitedkrew.com
+```
+
+- **Domain:** `unitedkrew.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on NS records shared with other listed roots
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1545 — Microsoft 365
+
+```text
+https://zakosta.info
+```
+
+- **Domain:** `zakosta.info`
+- **Technique:** MadApe device-code phishing root domain on .info
+- **Detection:** Treat .info authentication pages as hostile by default
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1546 — Microsoft 365
+
+```text
+https://afkarperfumes.com
+```
+
+- **Domain:** `afkarperfumes.com`
+- **Technique:** Repurposed retail domain hosting MadApe pages
+- **Detection:** Shopping-categorized domain returning a Microsoft sign-in page = category mismatch alert
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1547 — Microsoft 365
+
+```text
+https://wbconnecticut.net
+```
+
+- **Domain:** `wbconnecticut.net`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; US-geo-named domains used for regional-business lures
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1548 — Microsoft 365
+
+```text
+https://cncsinks.com
+```
+
+- **Domain:** `cncsinks.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; manufacturing-named domains pair with RFQ/bid lures
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1549 — Microsoft 365
+
+```text
+https://zhifabiao.com
+```
+
+- **Domain:** `zhifabiao.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on hosting IP to uncover co-hosted kit domains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1550 — Microsoft 365
+
+```text
+https://szfeisi.com
+```
+
+- **Domain:** `szfeisi.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; 'sz' prefixed throwaway domains recur across this kit
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1551 — Microsoft 365
+
+```text
+https://faxtronics.com
+```
+
+- **Domain:** `faxtronics.com`
+- **Technique:** MadApe root domain with fax/voicemail notification lure theme
+- **Detection:** Fake fax/voicemail notifications linking external domains then requesting a code
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1552 — Microsoft 365
+
+```text
+https://coserflwang.com
+```
+
+- **Domain:** `coserflwang.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; high-entropy name + login page is the kit's fingerprint
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1553 — Microsoft 365
+
+```text
+https://inetcities.net
+```
+
+- **Domain:** `inetcities.net`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root and wildcard subdomains
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1554 — Microsoft 365
+
+```text
+https://theaxisrpo.com
+```
+
+- **Domain:** `theaxisrpo.com`
+- **Technique:** MadApe root domain with recruiting/HR lure theme
+- **Detection:** HR/offer-letter lures requesting a sign-in code are device-code phishing
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1555 — Microsoft 365
+
+```text
+https://zbxyom.com
+```
+
+- **Domain:** `zbxyom.com`
+- **Technique:** MadApe device-code phishing root domain (random string)
+- **Detection:** Block root; flag 6-char random .com domains with valid TLS and login HTML
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1556 — Microsoft 365
+
+```text
+https://cfhlsmgs.com
+```
+
+- **Domain:** `cfhlsmgs.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; consonant-cluster domains cluster in this kit's infrastructure
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1557 — Microsoft 365
+
+```text
+https://protectionwire.com
+```
+
+- **Domain:** `protectionwire.com`
+- **Technique:** MadApe root domain with security-notification lure theme
+- **Detection:** 'Protection'/'security' named external domains in Microsoft-branded alerts
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1558 — Microsoft 365
+
+```text
+https://media2memories.com
+```
+
+- **Domain:** `media2memories.com`
+- **Technique:** MadApe device-code phishing root domain
+- **Detection:** Block root; pivot on co-hosted domains at the same IP
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
+### mfs-1559 — Microsoft 365
+
+```text
+https://spindleberryinns.co.uk
+```
+
+- **Domain:** `spindleberryinns.co.uk`
+- **Technique:** Compromised UK hospitality site hosting MadApe device-code pages
+- **Detection:** Block host; .co.uk SMB sites are frequently compromised for this kit
+- **Source:** Group-IB (MadApe kit) — https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
+- **Status:** active
+- **First seen:** 2026-11-25
+
 ## Threat Hunting (KQL — Microsoft Defender XDR)
 
 ```kusto
 // Network/proxy hits to catalogued fake Microsoft sign-in hosts
-let FakeMsHosts = dynamic(["microsoft-winupdate.com", "microsoftsonline.sbs", "microsoftsonline.pro", "microsoftsonline.cfd", "m365online-microsoft.cam", "microsoft0.com", "microsoftdesktop.com", "mb-detailling84-hotmail.com", "microsoftindonesia.com", "microsoftedge.homes", "rnicrosoft-outlook.com", "microsft-outlook.com", "microsoft365-login.online", "microsoft-auth365.com", "outlookshield.com", "outlookshield.site", "outlooklab.app", "open-onedrive.online", "onedrivehelp.com", "hotmail.ceo", "brimembal.com", "viewpdfdocument2.weebly.com", "viewcompleteddocument.weebly.com", "dmpmnnu-smoky-96.vercel.app", "ucsg365.vercel.app", "www.ucsg365.vercel.app", "onedrive-4-nine.vercel.app", "site.com-microsoftonline-ondrive.ca", "index-html.info", "signinwith-microsoft.sbs", "pro-hotmail.com", "outlook-mailsecure.com", "office365web.com", "office365max.com", "microsoftreset.com", "microsoftmails.com", "microsoft-oneshare.com", "microsoftatgtcdc.com", "microsoft365.art", "microsoftretailer.com", "houseprice-outlook.app", "s3-microsoft.com", "cdn-microsoft-data.com", "login-microsoft-virtual.com", "sharepoint-microsoftonline.com", "hotmail-two.vercel.app", "csmgroup.blu-foods.com", "gpimmlgration.com", "outlook-live365.github.io", "hawkinsinc.microsoft-alerts.org", "reallifeaccounting.com", "mivorantul.com", "url7489.newbooker.com", "u118254266.ct.sendgrid.net", "outagerestored.sbs", "outagefixed.sbs", "moments-notice.com", "em4493.moments-notice.com", "planetmaison.com", "em.newbooker.com", "url.newbooker.com", "u113727626.ct.sendgrid.net", "u118250677.ct.sendgrid.net", "domain.onedrive-live-shared-folder-attachment-microsoft365.com", "www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "login-outlook365.yzz.me", "notifications.microsoft-ssl.com", "microsoftwordob.blogspot.com", "plugins.sugar-outlook.com", "microsoft365updates.com", "outlookmail.social", "office365licensingsupport.com", "microsoft365businessbasic.com", "microsoft.updata.net.cn", "onedrive.at-us.therelayservice.com", "outlook.verifytoken.com", "outlook.webaccess-alert.com", "microsoftjk.eu.org", "office365.rricrosoft-offices.org", "security.email-microsoft.com", "office365.internal-alerts.com", "reactivar-micr osoft-live.iceiy.com", "microsoft.citrix-sharing.com", "microsoft-alpha.vercel.app", "m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "www.m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "webmail.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "cpanel.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site", "aflryvbz.microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "rgnmsfve.mgsfpgkn.zyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.cbndbysw.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.vkpsourd.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.gttgvoej.microsoftonline-billing-verification-secured-help.134-209-251-140.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.167-71-169-104.cpanel.site", "account.microsoft.signin.resetting.password.21512121.dogsitters.ie", "admin.foroshgahma.com", "objectstorage.us-phoenix-1.oraclecloud.com", "microwindow-e9fvg7ahe0cxf6a6.z02.azurefd.net", "xn--smarktt-y0a.net", "scontitech.emlnk9.com", "scontitech.activehosted.com", "polwanlo.vip", "merlekw.workers.dev", "maxjln.workers.dev", "c30d9e770432bc4-id-gate.bandgdruback1.workers.dev", "bandgdruback1.workers.dev", "okmjoqzhle.klavontrix.com", "klavontrix.com", "uoowsdiftk.mivorantul.com", "app.naturekojamibaramet.cyou", "naturekojamibaramet.cyou", "businessexperience.cfd", "click.newbooker.com", "em.planetmaison.com", "url2830.planetmaison.com", "login.microsoftonline.rcm-portal.at", "login.microsoftonline.bamboohr.app", "login.m-microsoft.com", "copilot.m365cloud-microsoft.com", "outlookquarantinenotice.com", "hotmail666.com", "9l2v3vupv5.synerghylnksloads.cfd", "tgg5rqrdcb.synerghylnksloads.cfd", "ngjedt0xrv.promtateusachorloadscorp.sbs", "5txpm30dqe.krointechbillpaycheckingusalexingto.sbs", "base-hub-yw7q.p-xxorevv8.workers.dev", "security-awareness.microsoft365.studio", "outlook-notifications.com", "microsofth.com", "smartscreen.microsofth.com", "rewardsplatform.microsofth.com", "random.microsofth.com", "mp.microsofth.com", "learn.microsofth.com", "hostmaster.microsofth.com", "email.microsofth.com", "packaging.onedrive.business", "login.microsoftonline.xrb.okx.mybluehost.me", "mail.login.microsoftonline.xrb.okx.mybluehost.me", "microsoftsignin.azurewebsites.net", "outlookmails.de", "mail.outlookmails.de", "outlook-silk-nine.vercel.app", "jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "test.jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "msteamsjoinmeetinginvite.online", "msteamsjoinmeetinginvites.online", "msteamsmeetings.online", "msteams-ai.com", "download-outlook.com", "mylogin-microsoftonline.com", "onedrivesharepointopenspacepresentationdocuments832778328.autos", "onedrive-document-share.com", "microsofteamsetup.top", "microsoft365-app.com", "microsoft-365-user-auth-2-access-private-files.live", "outlooks.life", "outlookmc.com", "outlook-maill.com", "out1ook.vip", "onedrivedoc.net", "office365msangelacmcmahonsolicitormicrosoft.com", "microsoftrnail.com", "microsoftpdf.com", "microsoftonline.dog", "microsoft72000.com", "m-outlook.com", "hotmailmc.org", "outlookmc.org", "outlook-mall.com", "outlook-email.com", "outlook-account.com", "onedrive-doc.com", "microsoftconnectportal.com", "microsoft-en.live", "securite-microsoft.com", "outlookstart.shop", "outlook-serma.com", "microsofts.pro", "microsoftonline-ms.com", "microsoftaideveloper.com", "microsoft364.org", "sync-microsoft.online", "sarahspledgerlakecamp-hotmail.com", "outlookledger.com", "outlooklandscapes.info", "outlookdemo.info", "onedrivetigerp.click", "onedrive-docs.com", "microsoftwera.com", "microsoftrecover.com", "microsoft-mentors.com", "microsoft-auth.online", "galilea-microsoft.com", "360behavioralhealth-microsoft.com", "televisaunivision-onedrive.com", "outlooksync.cfd", "outex-money-outlook.sbs", "onedrivevault.com", "microsoftwarcraft.com", "microsoftsovereigncloud.com", "microsoftperception.com", "microsoftonline-live.com", "microsoftnline-p.net", "microsoftbookingz.top", "microsoftbookingz.com", "microsoft365.studio", "microsoft-support.help", "firewall-onedrive.com", "outlookicon.com", "outlookbot.com", "outlookanalysis.com", "office365accs.com", "microsoftonlinesecurity.shop", "microsoft364.net", "microsoft-tems.com", "microsoft-sap.com", "view-stmt.uprevia.com", "outlook-8.onrender.com", "outlook.accountonline-officeportal.lunarvelvetshell.org", "black-friday-angebote.yann-docs-0112600.workers.dev", "sedwick-doc-file-f56764355.file-shared-document-folder.workers.dev", "cgfcbftdsf-microsoft-auth-portal.static.hf.space", "ffncthyhhdd-skema-security-portal.static.hf.space", "dfgfgg-skemavision-sparkles.static.hf.space", "67gsf00.3utilities.com", "gmxe3s.studiview.vu", "app.totalesafety.com", "armantejaratmoghadam.ir", "damane.cloud", "yukazimani.com", "chouests.com", "azure-microsoft-account-securitusa.clicketcloud.com", "microsoftaccountverification.validations.repl.co", "auth-outlook-microsoft-account-com-000000000000-redi.s3.ap-northeast-2.amazonaws.com", "bidinvitation-portal.cloud-storage-id0348.workers.dev", "workportalsso.com", "ssoeventportal.com", "ssomeetingportal.com", "claudewebinnar.com", "gle-access-eventregister.icu", "passkeyhelpdesk.com", "secure-passkey.com", "add-passkey.com", "salondawajine-onedrive.com", "outlookbiotechnology.com", "office365-upload.click", "microsoftupdateonline.com", "microsoftindiamarketing.com", "microsoft365-notification.com", "microsoft-organization.com", "gata-hotmail.com", "outlookpunjab.com", "onedrivesolutions.com", "onedrivemultipleportraitsshared.com", "microsoftservis.site", "microsoftiletisim.site", "microsoftauth.live", "microsoft-auth-verification.com", "micr0soft.work", "hotmail24.com", "attachment-outlook.com", "outlkook-mail-protection-microsoftau.com", "oss-microsoft.com", "onedrivemainfiledocument.com", "onedrivelogin.sbs", "onedrive-docshare.net", "sharedfile-onedrive.com", "secure-0utlookportal.cloud", "protection-account-microsoft.com", "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com", "microsoftspros.com", "microsofts.org", "micr0soft0365.com", "hotmail2012.com", "docsecur-outlook.tech", "account-security-microsoft.com", "seguranca-microsoft.com", "outlookinloggen.com", "outlookdatestamper.com", "office365.casa", "microsoftoutlookca.com", "microsoftonline-account.com", "microsofte.org", "protection-microsoft.com", "outlooklane.net", "onedrivexzy.cfd", "onedrive-securefile.com", "onedrive-securedocs.com", "onedrive-docs.net", "office365network.com", "office365.nexus", "microsoftspro.com", "microsoftes.com", "microsoft-secure-auth.com", "microsoft-login.dev", "iexplore-microsoft.com", "account-protection-microsoft.com", "account-microsoft.com", "teams-microsoft.com", "sustainability-outlook.com", "procurement-outlook.com", "manufacturing-outlook.com", "outlookworks.digital", "outlookproxy.com", "outlookpoint.digital", "outlookloop.digital", "outlooklane.digital", "outlooklane.com", "office365-app.com", "microsofttoken.org", "microsoftpaint.org", "microsoft-tr.xyz", "microsoft-tr.com", "update-microsoft.help", "shimmick-onedrive.com", "outlooksucksfr.org", "outlookreader.com", "outlook-webmail.com", "outlook-login.com", "onedrivesupport.com", "onedrive-docshare.com", "office365slot.com", "microsoftdns.com", "microsoft-organizations.com", "microsoft-live-online.com", "microsoft-auth-check.com", "micros0ft.tel", "micr0soft.top", "hotmailcoo.com", "ai-outlook.com", "black-friday-angebote.s3.us-east-1.amazonaws.com", "universaltoken.cfd", "access-gate-knssk.b-cdn.net", "access-gate-vyii4.b-cdn.net", "portal-gate-z2vxn.b-cdn.net", "document-cloud.acrobatsadobe.com", "globusmedical.adobesign.com.de", "secure-link-c96a.amcobisolutions.workers.dev", "metro.yahoosign.com", "cisco.yahoosign.com", "nike.yahoosign.com", "porsche.yahoosign.com", "link.m365cloud-microsoft.com", "kora-office365.com", "login.microsoftspros.com", "loginw.microsoftspros.com", "loginlive.microsoftspros.com", "account.microsoftspros.com", "outlook.microsoftspros.com", "aadcdn.microsoftspros.com", "lgincdn.microsoftspros.com", "res.microsoftspros.com", "products.microsoftspros.com", "0nedrive2026docusign.info", "login.odansse.com", "micrsoft-login.com", "myaccount-signin.com", "officeadmin2026.weebly.com", "swisstowerant.com", "neottdesign.com", "autheti.com", "displayresearchinc.org", "c2slogistics.online", "goucairen.com", "intumedias.com", "viraltruewealth.com", "industryspotlightreport.com", "excellcoatings.ca", "telesismgmt.com", "sonicweaversinc.com", "nysndigital.com", "hvacpik.com", "koenig-usa.com", "plymouthdentist.co", "office365mailsecurity.com", "authdocspro.com", "eventcalender-schedule.com", "logon.sharefileselfservices.cloud", "sso-services.com", "newcrowdcapital.com", "darnel.nl", "taskvault.nl", "horizoralabs.com", "trenix.nl", "ventoraco.com", "firmtix.com", "nextaragroup.app", "nexaragroups.com", "nexaragroups.in", "couglesrecycilng.mom", "162.120.17.69:8080", "service-microsoft-panel.observer", "outlookmsp.org", "office365-verify.top", "office365-login.top", "microsoftindia.org", "microsoftgy.com", "microsoftazurecloud.com", "microsoftagentur.com", "microsoft-support.cloud", "hotmail123.com", "0utlook.xyz", "cumminslogistic.kemalradio.com", "householdwares.co", "microsoft-telemetry.at", "teams.microsoftonline-sharepoint.online", "canada.com-microsoft-onedrive.ca", "m365-serviceauth.network", "microsoft.dropcloud.it", "microsoft.account.trustedentity.com", "microsoftuk.co", "ms-account.help", "myaccount.services", "hotmaal.sex", "ionos-outlook.firebaseapp.com", "microsoft-outlook-authen.df.r.appspot.com", "onedrive.xn--microsoftonlne-wlb.com", "onedrive-secure-office365.el.r.appspot.com", "onedrive.com.secure.login.ru.champteks.us", "one-drive.app", "sharepointconnect.online", "shareprint.club", "sharepoint8.com", "mesharepoint.com", "sharepointle.com", "sharepointin.com", "msteamssinvites.help", "microsoftteams.click", "microsoftteams-101.com", "teams-microsoft-online.com", "teams-microsoft-org-l-team-19-dgay3ry6nj9bc.glitch.me", "app-msteams.com.cn", "msn-azure-portal.firebaseapp.com", "msn-azure-portal.web.app", "365-azure.com", "wendralo-azure.life", "microsoftsupport.be", "click5.microsoftsupportcenter.digital", "microsoft-support.website", "wahat-ipp.sa-onedrive.com", "outlook.live", "uttarafoundationbd.microsoftlab.net", "360bh-microsoft.com", "360bh-microsoft.com", "concentra.mountmykey.com", "teams03eu.com", "teams06eu.com", "teams07eu.com", "teamsonline.co", "wallpaperartisan.co.id", "onedrive.new-projctdocz.cfd", "microosoft-teams.com", "microsof-teans.com", "microsoft-teans.com", "microsot-teams.com", "teams-micrsoft.com", "microsot-team.com", "msteams.pro", "team-outlook.com", "sidelight-microsoft.com", "secure-help-outlook.com", "outlookpros.com", "outlook-help.org", "onedrivelive.live", "onedrive365live.com", "office365professionals.com", "norply-microsoft.com", "non-microsoftcloudservice.com", "microsoft-turd.com", "mails-microsoft.com", "hotmai1.top", "onedrivememory.cloud", "microsoftword.cloud", "microsoftsecured.com", "microsoftmeshpack.com", "microsoftaccesshosting.com", "microsoftaccesshosing.com", "hotmailsignaz.com", "hotmailconnect.com", "ho7mail.icu", "booking-microsoft.com", "azure-microsoft.com", "sec-microsoft.com", "outlookguvenliktr.com", "outlookcare.org", "microsoftusa.com", "microsoft-securitycentre.com", "micr0s0ftteam1xol.com", "login-microsoft.cloud", "hotmaills.com", "enstar-onedrive.com", "download-now-microsoft.com", "cases-microsoft.com", "api-cdp-microsoft.win", "account-microsoftprotection.com"]);
+let FakeMsHosts = dynamic(["microsoft-winupdate.com", "microsoftsonline.sbs", "microsoftsonline.pro", "microsoftsonline.cfd", "m365online-microsoft.cam", "microsoft0.com", "microsoftdesktop.com", "mb-detailling84-hotmail.com", "microsoftindonesia.com", "microsoftedge.homes", "rnicrosoft-outlook.com", "microsft-outlook.com", "microsoft365-login.online", "microsoft-auth365.com", "outlookshield.com", "outlookshield.site", "outlooklab.app", "open-onedrive.online", "onedrivehelp.com", "hotmail.ceo", "brimembal.com", "viewpdfdocument2.weebly.com", "viewcompleteddocument.weebly.com", "dmpmnnu-smoky-96.vercel.app", "ucsg365.vercel.app", "www.ucsg365.vercel.app", "onedrive-4-nine.vercel.app", "site.com-microsoftonline-ondrive.ca", "index-html.info", "signinwith-microsoft.sbs", "pro-hotmail.com", "outlook-mailsecure.com", "office365web.com", "office365max.com", "microsoftreset.com", "microsoftmails.com", "microsoft-oneshare.com", "microsoftatgtcdc.com", "microsoft365.art", "microsoftretailer.com", "houseprice-outlook.app", "s3-microsoft.com", "cdn-microsoft-data.com", "login-microsoft-virtual.com", "sharepoint-microsoftonline.com", "hotmail-two.vercel.app", "csmgroup.blu-foods.com", "gpimmlgration.com", "outlook-live365.github.io", "hawkinsinc.microsoft-alerts.org", "reallifeaccounting.com", "mivorantul.com", "url7489.newbooker.com", "u118254266.ct.sendgrid.net", "outagerestored.sbs", "outagefixed.sbs", "moments-notice.com", "em4493.moments-notice.com", "planetmaison.com", "em.newbooker.com", "url.newbooker.com", "u113727626.ct.sendgrid.net", "u118250677.ct.sendgrid.net", "domain.onedrive-live-shared-folder-attachment-microsoft365.com", "www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "login-outlook365.yzz.me", "notifications.microsoft-ssl.com", "microsoftwordob.blogspot.com", "plugins.sugar-outlook.com", "microsoft365updates.com", "outlookmail.social", "office365licensingsupport.com", "microsoft365businessbasic.com", "microsoft.updata.net.cn", "onedrive.at-us.therelayservice.com", "outlook.verifytoken.com", "outlook.webaccess-alert.com", "microsoftjk.eu.org", "office365.rricrosoft-offices.org", "security.email-microsoft.com", "office365.internal-alerts.com", "reactivar-micr osoft-live.iceiy.com", "microsoft.citrix-sharing.com", "microsoft-alpha.vercel.app", "m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "www.m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "webmail.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "cpanel.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site", "aflryvbz.microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "rgnmsfve.mgsfpgkn.zyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.cbndbysw.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.vkpsourd.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.gttgvoej.microsoftonline-billing-verification-secured-help.134-209-251-140.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.167-71-169-104.cpanel.site", "account.microsoft.signin.resetting.password.21512121.dogsitters.ie", "admin.foroshgahma.com", "objectstorage.us-phoenix-1.oraclecloud.com", "microwindow-e9fvg7ahe0cxf6a6.z02.azurefd.net", "xn--smarktt-y0a.net", "scontitech.emlnk9.com", "scontitech.activehosted.com", "polwanlo.vip", "merlekw.workers.dev", "maxjln.workers.dev", "c30d9e770432bc4-id-gate.bandgdruback1.workers.dev", "bandgdruback1.workers.dev", "okmjoqzhle.klavontrix.com", "klavontrix.com", "uoowsdiftk.mivorantul.com", "app.naturekojamibaramet.cyou", "naturekojamibaramet.cyou", "businessexperience.cfd", "click.newbooker.com", "em.planetmaison.com", "url2830.planetmaison.com", "login.microsoftonline.rcm-portal.at", "login.microsoftonline.bamboohr.app", "login.m-microsoft.com", "copilot.m365cloud-microsoft.com", "outlookquarantinenotice.com", "hotmail666.com", "9l2v3vupv5.synerghylnksloads.cfd", "tgg5rqrdcb.synerghylnksloads.cfd", "ngjedt0xrv.promtateusachorloadscorp.sbs", "5txpm30dqe.krointechbillpaycheckingusalexingto.sbs", "base-hub-yw7q.p-xxorevv8.workers.dev", "security-awareness.microsoft365.studio", "outlook-notifications.com", "microsofth.com", "smartscreen.microsofth.com", "rewardsplatform.microsofth.com", "random.microsofth.com", "mp.microsofth.com", "learn.microsofth.com", "hostmaster.microsofth.com", "email.microsofth.com", "packaging.onedrive.business", "login.microsoftonline.xrb.okx.mybluehost.me", "mail.login.microsoftonline.xrb.okx.mybluehost.me", "microsoftsignin.azurewebsites.net", "outlookmails.de", "mail.outlookmails.de", "outlook-silk-nine.vercel.app", "jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "test.jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "msteamsjoinmeetinginvite.online", "msteamsjoinmeetinginvites.online", "msteamsmeetings.online", "msteams-ai.com", "download-outlook.com", "mylogin-microsoftonline.com", "onedrivesharepointopenspacepresentationdocuments832778328.autos", "onedrive-document-share.com", "microsofteamsetup.top", "microsoft365-app.com", "microsoft-365-user-auth-2-access-private-files.live", "outlooks.life", "outlookmc.com", "outlook-maill.com", "out1ook.vip", "onedrivedoc.net", "office365msangelacmcmahonsolicitormicrosoft.com", "microsoftrnail.com", "microsoftpdf.com", "microsoftonline.dog", "microsoft72000.com", "m-outlook.com", "hotmailmc.org", "outlookmc.org", "outlook-mall.com", "outlook-email.com", "outlook-account.com", "onedrive-doc.com", "microsoftconnectportal.com", "microsoft-en.live", "securite-microsoft.com", "outlookstart.shop", "outlook-serma.com", "microsofts.pro", "microsoftonline-ms.com", "microsoftaideveloper.com", "microsoft364.org", "sync-microsoft.online", "sarahspledgerlakecamp-hotmail.com", "outlookledger.com", "outlooklandscapes.info", "outlookdemo.info", "onedrivetigerp.click", "onedrive-docs.com", "microsoftwera.com", "microsoftrecover.com", "microsoft-mentors.com", "microsoft-auth.online", "galilea-microsoft.com", "360behavioralhealth-microsoft.com", "televisaunivision-onedrive.com", "outlooksync.cfd", "outex-money-outlook.sbs", "onedrivevault.com", "microsoftwarcraft.com", "microsoftsovereigncloud.com", "microsoftperception.com", "microsoftonline-live.com", "microsoftnline-p.net", "microsoftbookingz.top", "microsoftbookingz.com", "microsoft365.studio", "microsoft-support.help", "firewall-onedrive.com", "outlookicon.com", "outlookbot.com", "outlookanalysis.com", "office365accs.com", "microsoftonlinesecurity.shop", "microsoft364.net", "microsoft-tems.com", "microsoft-sap.com", "view-stmt.uprevia.com", "outlook-8.onrender.com", "outlook.accountonline-officeportal.lunarvelvetshell.org", "black-friday-angebote.yann-docs-0112600.workers.dev", "sedwick-doc-file-f56764355.file-shared-document-folder.workers.dev", "cgfcbftdsf-microsoft-auth-portal.static.hf.space", "ffncthyhhdd-skema-security-portal.static.hf.space", "dfgfgg-skemavision-sparkles.static.hf.space", "67gsf00.3utilities.com", "gmxe3s.studiview.vu", "app.totalesafety.com", "armantejaratmoghadam.ir", "damane.cloud", "yukazimani.com", "chouests.com", "azure-microsoft-account-securitusa.clicketcloud.com", "microsoftaccountverification.validations.repl.co", "auth-outlook-microsoft-account-com-000000000000-redi.s3.ap-northeast-2.amazonaws.com", "bidinvitation-portal.cloud-storage-id0348.workers.dev", "workportalsso.com", "ssoeventportal.com", "ssomeetingportal.com", "claudewebinnar.com", "gle-access-eventregister.icu", "passkeyhelpdesk.com", "secure-passkey.com", "add-passkey.com", "salondawajine-onedrive.com", "outlookbiotechnology.com", "office365-upload.click", "microsoftupdateonline.com", "microsoftindiamarketing.com", "microsoft365-notification.com", "microsoft-organization.com", "gata-hotmail.com", "outlookpunjab.com", "onedrivesolutions.com", "onedrivemultipleportraitsshared.com", "microsoftservis.site", "microsoftiletisim.site", "microsoftauth.live", "microsoft-auth-verification.com", "micr0soft.work", "hotmail24.com", "attachment-outlook.com", "outlkook-mail-protection-microsoftau.com", "oss-microsoft.com", "onedrivemainfiledocument.com", "onedrivelogin.sbs", "onedrive-docshare.net", "sharedfile-onedrive.com", "secure-0utlookportal.cloud", "protection-account-microsoft.com", "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com", "microsoftspros.com", "microsofts.org", "micr0soft0365.com", "hotmail2012.com", "docsecur-outlook.tech", "account-security-microsoft.com", "seguranca-microsoft.com", "outlookinloggen.com", "outlookdatestamper.com", "office365.casa", "microsoftoutlookca.com", "microsoftonline-account.com", "microsofte.org", "protection-microsoft.com", "outlooklane.net", "onedrivexzy.cfd", "onedrive-securefile.com", "onedrive-securedocs.com", "onedrive-docs.net", "office365network.com", "office365.nexus", "microsoftspro.com", "microsoftes.com", "microsoft-secure-auth.com", "microsoft-login.dev", "iexplore-microsoft.com", "account-protection-microsoft.com", "account-microsoft.com", "teams-microsoft.com", "sustainability-outlook.com", "procurement-outlook.com", "manufacturing-outlook.com", "outlookworks.digital", "outlookproxy.com", "outlookpoint.digital", "outlookloop.digital", "outlooklane.digital", "outlooklane.com", "office365-app.com", "microsofttoken.org", "microsoftpaint.org", "microsoft-tr.xyz", "microsoft-tr.com", "update-microsoft.help", "shimmick-onedrive.com", "outlooksucksfr.org", "outlookreader.com", "outlook-webmail.com", "outlook-login.com", "onedrivesupport.com", "onedrive-docshare.com", "office365slot.com", "microsoftdns.com", "microsoft-organizations.com", "microsoft-live-online.com", "microsoft-auth-check.com", "micros0ft.tel", "micr0soft.top", "hotmailcoo.com", "ai-outlook.com", "black-friday-angebote.s3.us-east-1.amazonaws.com", "universaltoken.cfd", "access-gate-knssk.b-cdn.net", "access-gate-vyii4.b-cdn.net", "portal-gate-z2vxn.b-cdn.net", "document-cloud.acrobatsadobe.com", "globusmedical.adobesign.com.de", "secure-link-c96a.amcobisolutions.workers.dev", "metro.yahoosign.com", "cisco.yahoosign.com", "nike.yahoosign.com", "porsche.yahoosign.com", "link.m365cloud-microsoft.com", "kora-office365.com", "login.microsoftspros.com", "loginw.microsoftspros.com", "loginlive.microsoftspros.com", "account.microsoftspros.com", "outlook.microsoftspros.com", "aadcdn.microsoftspros.com", "lgincdn.microsoftspros.com", "res.microsoftspros.com", "products.microsoftspros.com", "0nedrive2026docusign.info", "login.odansse.com", "micrsoft-login.com", "myaccount-signin.com", "officeadmin2026.weebly.com", "swisstowerant.com", "neottdesign.com", "autheti.com", "displayresearchinc.org", "c2slogistics.online", "goucairen.com", "intumedias.com", "viraltruewealth.com", "industryspotlightreport.com", "excellcoatings.ca", "telesismgmt.com", "sonicweaversinc.com", "nysndigital.com", "hvacpik.com", "koenig-usa.com", "plymouthdentist.co", "office365mailsecurity.com", "authdocspro.com", "eventcalender-schedule.com", "logon.sharefileselfservices.cloud", "sso-services.com", "newcrowdcapital.com", "darnel.nl", "taskvault.nl", "horizoralabs.com", "trenix.nl", "ventoraco.com", "firmtix.com", "nextaragroup.app", "nexaragroups.com", "nexaragroups.in", "couglesrecycilng.mom", "162.120.17.69:8080", "service-microsoft-panel.observer", "outlookmsp.org", "office365-verify.top", "office365-login.top", "microsoftindia.org", "microsoftgy.com", "microsoftazurecloud.com", "microsoftagentur.com", "microsoft-support.cloud", "hotmail123.com", "0utlook.xyz", "cumminslogistic.kemalradio.com", "householdwares.co", "microsoft-telemetry.at", "teams.microsoftonline-sharepoint.online", "canada.com-microsoft-onedrive.ca", "m365-serviceauth.network", "microsoft.dropcloud.it", "microsoft.account.trustedentity.com", "microsoftuk.co", "ms-account.help", "myaccount.services", "hotmaal.sex", "ionos-outlook.firebaseapp.com", "microsoft-outlook-authen.df.r.appspot.com", "onedrive.xn--microsoftonlne-wlb.com", "onedrive-secure-office365.el.r.appspot.com", "onedrive.com.secure.login.ru.champteks.us", "one-drive.app", "sharepointconnect.online", "shareprint.club", "sharepoint8.com", "mesharepoint.com", "sharepointle.com", "sharepointin.com", "msteamssinvites.help", "microsoftteams.click", "microsoftteams-101.com", "teams-microsoft-online.com", "teams-microsoft-org-l-team-19-dgay3ry6nj9bc.glitch.me", "app-msteams.com.cn", "msn-azure-portal.firebaseapp.com", "msn-azure-portal.web.app", "365-azure.com", "wendralo-azure.life", "microsoftsupport.be", "click5.microsoftsupportcenter.digital", "microsoft-support.website", "wahat-ipp.sa-onedrive.com", "outlook.live", "uttarafoundationbd.microsoftlab.net", "360bh-microsoft.com", "360bh-microsoft.com", "concentra.mountmykey.com", "teams03eu.com", "teams06eu.com", "teams07eu.com", "teamsonline.co", "wallpaperartisan.co.id", "onedrive.new-projctdocz.cfd", "microosoft-teams.com", "microsof-teans.com", "microsoft-teans.com", "microsot-teams.com", "teams-micrsoft.com", "microsot-team.com", "msteams.pro", "team-outlook.com", "sidelight-microsoft.com", "secure-help-outlook.com", "outlookpros.com", "outlook-help.org", "onedrivelive.live", "onedrive365live.com", "office365professionals.com", "norply-microsoft.com", "non-microsoftcloudservice.com", "microsoft-turd.com", "mails-microsoft.com", "hotmai1.top", "onedrivememory.cloud", "microsoftword.cloud", "microsoftsecured.com", "microsoftmeshpack.com", "microsoftaccesshosting.com", "microsoftaccesshosing.com", "hotmailsignaz.com", "hotmailconnect.com", "ho7mail.icu", "booking-microsoft.com", "azure-microsoft.com", "sec-microsoft.com", "outlookguvenliktr.com", "outlookcare.org", "microsoftusa.com", "microsoft-securitycentre.com", "micr0s0ftteam1xol.com", "login-microsoft.cloud", "hotmaills.com", "enstar-onedrive.com", "download-now-microsoft.com", "cases-microsoft.com", "api-cdp-microsoft.win", "account-microsoftprotection.com", "ids1yqvhzc.sharedmsform.com", "sharedmsform.com", "securelogin.qimmxn.icu", "itencrypted.co", "durakdisplay.com", "lvborses.com", "nxinet.com", "inpersonevents.lvborses.com", "accesscode.innovizeltd.com", "innovizeltd.com", "cgi-oi.liveoakfarmsllc.net", "secure-docs.liveoakfarmsllc.net", "liveoakfarmsllc.net", "docusign.cepoffices.com", "cepoffices.co", "secure-file.centralhabitatge.com", "centralhabitatge.com", "secure-file-portal.com", "encryptedfolder.com", "securemailencryptit.com", "pdfxcloud.com", "ankportal.com", "itencrypted.co", "thenextplanet.cfd", "immersive.cfd", "planer7.online", "sessivesnet.us", "boltonmassachusetts.us", "uggsbootsoutletonlines.us", "powerlivings.com", "pilschip.com", "cmfbadminton.com", "adastraerrans.com", "jona-construction.com", "alliadesigns.co", "healthy39.co", "szwhtl.com", "antaiyimin.com", "durakdisplay.com", "kecifang.com", "travestiilan.com", "uouso.net", "liva-fit.com", "haoekang.com", "nngresearch.net", "albairaqllc.com", "nsboards.com", "lvborses.com", "opticaberl.com", "tardgvhse.com", "nctravelme.net", "nxinet.com", "ircjunx.com", "sucosos.com", "schunk-usa.com", "magna-ss.com", "mahogany-records.com", "patousducourtaou.com", "unitedkrew.com", "zakosta.info", "afkarperfumes.com", "wbconnecticut.net", "cncsinks.com", "zhifabiao.com", "szfeisi.com", "faxtronics.com", "coserflwang.com", "inetcities.net", "theaxisrpo.com", "zbxyom.com", "cfhlsmgs.com", "protectionwire.com", "media2memories.com", "spindleberryinns.co.uk"]);
 DeviceNetworkEvents
 | where RemoteUrl has_any (FakeMsHosts) or RemoteDomain in~ (FakeMsHosts)
 | project Timestamp, DeviceName, InitiatingProcessAccountUpn, RemoteUrl, RemoteIP
