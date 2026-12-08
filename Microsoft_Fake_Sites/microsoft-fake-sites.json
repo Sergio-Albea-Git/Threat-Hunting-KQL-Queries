@@ -4,22 +4,9 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-07"
+    "updated": "2026-12-08"
   },
   "entries": [
-    {
-      "id": "mfs-0848",
-      "url": "http://microsoft-winupdate.com/login",
-      "domain": "microsoft-winupdate.com",
-      "brand": "Microsoft",
-      "technique": "Fake 'Windows Update / Microsoft account' sign-in landing page on attacker-registered lookalike domain",
-      "detection": "Alert on HTTP(S) to any non-Microsoft host containing 'microsoft' + ('winupdate'|'update') with a /login path; domain registered 2026-11-06",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
     {
       "id": "mfs-0858",
       "url": "https://microsoftsonline.sbs",
@@ -138,136 +125,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-0867",
-      "url": "https://rnicrosoft-outlook.com",
-      "domain": "rnicrosoft-outlook.com",
-      "brand": "Microsoft Outlook",
-      "technique": "Homoglyph typosquat substituting 'rn' for 'm' in 'microsoft'",
-      "detection": "Run a confusables/IDN-skeleton check for 'rn'→'m' and 'vv'→'w' against microsoft brand terms",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0868",
-      "url": "https://microsft-outlook.com",
-      "domain": "microsft-outlook.com",
-      "brand": "Microsoft Outlook",
-      "technique": "Character-omission typosquat ('microsft') for Outlook webmail credential theft",
-      "detection": "Levenshtein distance ≤2 from 'microsoft' on newly registered domains",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0869",
-      "url": "https://microsoft365-login.online",
-      "domain": "microsoft365-login.online",
-      "brand": "Microsoft 365",
-      "technique": "Explicit 'microsoft365-login' credential-harvest domain on .online TLD",
-      "detection": "High-confidence block: brand + 'login' keyword on non-Microsoft TLD",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0870",
-      "url": "https://microsoft-auth365.com",
-      "domain": "microsoft-auth365.com",
-      "brand": "Microsoft 365",
-      "technique": "Fake Microsoft 365 authentication endpoint domain",
-      "detection": "Flag hostnames pairing 'microsoft'/'365' with 'auth', 'sso', or 'oauth' outside Microsoft namespaces",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0871",
-      "url": "https://outlookshield.com",
-      "domain": "outlookshield.com",
-      "brand": "Microsoft Outlook",
-      "technique": "Security-themed Outlook squat ('shield') for mailbox-protection sign-in lures",
-      "detection": "Hunt Outlook/Microsoft brand terms combined with 'shield', 'protect', 'secure', 'defend'",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0872",
-      "url": "https://outlookshield.site",
-      "domain": "outlookshield.site",
-      "brand": "Microsoft Outlook",
-      "technique": "Security-themed Outlook squat on .site TLD, sibling of outlookshield.com",
-      "detection": "Block both TLD variants; registered same day as outlookshield.com",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0873",
-      "url": "https://outlooklab.app",
-      "domain": "outlooklab.app",
-      "brand": "Microsoft Outlook",
-      "technique": "Outlook brand squat on .app TLD presenting a webmail sign-in form",
-      "detection": "Alert on 'outlook' in hostnames on .app/.dev — HSTS-preloaded TLDs favored for clean TLS",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0874",
-      "url": "https://open-onedrive.online",
-      "domain": "open-onedrive.online",
-      "brand": "Microsoft OneDrive",
-      "technique": "OneDrive 'open document' lure domain fronting a Microsoft sign-in prompt",
-      "detection": "Flag 'onedrive' + verb prefixes (open-, view-, shared-) on non-Microsoft domains",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0875",
-      "url": "https://onedrivehelp.com",
-      "domain": "onedrivehelp.com",
-      "brand": "Microsoft OneDrive",
-      "technique": "Fake OneDrive support/help portal harvesting Microsoft account credentials",
-      "detection": "Hunt 'onedrive' + ('help'|'support'|'desk') outside microsoft.com/support",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0876",
-      "url": "https://hotmail.ceo",
-      "domain": "hotmail.ceo",
-      "brand": "Microsoft Hotmail",
-      "technique": "Exact brand name on an unrelated vanity TLD (.ceo) for webmail credential capture",
-      "detection": "Block exact Microsoft brand labels ('hotmail','outlook','msn') on any TLD Microsoft does not own",
-      "source": "phishunt.io",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
       "id": "mfs-0889",
       "url": "https://brimembal.com/schedule-microsoft-teams.meeting",
       "domain": "brimembal.com",
@@ -307,45 +164,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-0892",
-      "url": "https://dmpmnnu-smoky-96.vercel.app",
-      "domain": "dmpmnnu-smoky-96.vercel.app",
-      "brand": "Microsoft 365",
-      "technique": "Vercel-hosted clone of the ConvergedSignIn page (\"Email, phone, or Skype\" field, Next button)",
-      "detection": "Block/alert on *.vercel.app responses whose DOM contains 'Email, phone, or Skype' or msauth CSS references; 17/92 VT detections",
-      "source": "PhishDestroy",
-      "source_url": "https://phishdestroy.io/domain/dmpmnnu-smoky-96.vercel.app/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0893",
-      "url": "https://ucsg365.vercel.app",
-      "domain": "ucsg365.vercel.app",
-      "brand": "Microsoft 365",
-      "technique": "Spanish-language (\"Iniciar sesión\") Microsoft sign-in clone on Vercel with custom background art",
-      "detection": "Hunt randomized *.vercel.app hostnames serving localized Microsoft sign-in cards; GSB flags as social engineering",
-      "source": "PhishDestroy",
-      "source_url": "https://phishdestroy.io/domain/ucsg365.vercel.app/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0894",
-      "url": "https://www.ucsg365.vercel.app",
-      "domain": "www.ucsg365.vercel.app",
-      "brand": "Microsoft 365",
-      "technique": "www redirector feeding the ucsg365.vercel.app Microsoft sign-in clone",
-      "detection": "Resolve and block both apex and www forms of flagged *.vercel.app phishing hosts — redirectors often outlive takedowns",
-      "source": "PhishDestroy",
-      "source_url": "https://phishdestroy.io/domain/ucsg365.vercel.app/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
-      "status": "active"
-    },
-    {
       "id": "mfs-0897",
       "url": "https://onedrive-4-nine.vercel.app",
       "domain": "onedrive-4-nine.vercel.app",
@@ -369,19 +187,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0905",
-      "url": "https://index-html.info",
-      "domain": "index-html.info",
-      "brand": "Microsoft",
-      "technique": "German-language fake Microsoft 'Anmelden' sign-in card behind a 308 redirect, Hetzner-hosted (46.225.73.32)",
-      "detection": "Pivot on IP 46.225.73.32 and on generic/throwaway .info domains serving Microsoft logon HTML with Let's Encrypt certs",
-      "source": "PhishDestroy",
-      "source_url": "https://phishdestroy.io/domain/index-html.info/",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
       "status": "active"
     },
     {
@@ -1981,19 +1786,6 @@
       "source_url": "https://x.com/patialavii/status/2123244865743909211",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1058",
-      "url": "http://msteams-ai.com",
-      "domain": "msteams-ai.com",
-      "brand": "Microsoft Teams / Copilot",
-      "technique": "AI-themed Teams lookalike domain (Teams+Copilot branding) used for credential phishing lures",
-      "detection": "Flag domains combining a Microsoft product token (teams|copilot|m365|office) with ai|assistant|chat — the 2026 lure theme; none are Microsoft-owned",
-      "source": "TweetFeed (@Malwarehunterr on X)",
-      "source_url": "https://x.com/Malwarehunterr/status/2119505228802465857",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-08",
       "status": "active"
     },
     {
