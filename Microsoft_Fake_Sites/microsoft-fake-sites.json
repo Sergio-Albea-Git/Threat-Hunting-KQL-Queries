@@ -7494,6 +7494,97 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "status": "active"
+    },
+    {
+      "id": "mfs-1600",
+      "url": "https://web3.outlook1.cc",
+      "domain": "web3.outlook1.cc",
+      "brand": "Microsoft Outlook / Live",
+      "technique": "Typosquat credential-harvesting page on cheap .cc domain serving a cloned Outlook web sign-in form",
+      "detection": "Alert on proxy/DNS requests to *.outlook1.cc and any non-Microsoft host whose page title contains 'Outlook' and posts to a non-login.microsoftonline.com endpoint",
+      "source": "OpenPhish / phishunt.io",
+      "source_url": "https://phishunt.io/company/microsoft/",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1601",
+      "url": "https://mm-lasertechnik.lastingonlineexperiences.de",
+      "domain": "mm-lasertechnik.lastingonlineexperiences.de",
+      "brand": "Microsoft 365 / OneDrive",
+      "technique": "Password-protected PDF 'Project Bid Invitation' attachment leading to a fake OneDrive document drive and a two-step (email then password) Microsoft login clone",
+      "detection": "Hunt for subdomains of lastingonlineexperiences.de in web proxy logs; flag two-step credential forms where the email field is prefilled from a URL fragment",
+      "source": "Cofense PDC via Threadlinqs (TL-2026-7739)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7739",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1602",
+      "url": "https://nbpn.lastingonlineexperiences.de/nasa.php",
+      "domain": "nbpn.lastingonlineexperiences.de",
+      "brand": "Microsoft 365",
+      "technique": "Credential POST/exfiltration endpoint behind the fake Microsoft login in the bid-invitation campaign",
+      "detection": "Alert on any HTTP POST to a URI path ending in /nasa.php, especially with form fields named for email/password; resolve lastingonlineexperiences.de to 67.205.150.245",
+      "source": "Cofense PDC via Threadlinqs (TL-2026-7739)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7739",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1603",
+      "url": "https://slotpastimaxwin50jt.online/autoproject@autoproject.com/index.php",
+      "domain": "slotpastimaxwin50jt.online",
+      "brand": "Microsoft 365 / OneDrive",
+      "technique": "First-hop redirector embedded in the PDF button; victim email address is carried as a URL path segment before the OneDrive/Microsoft login clone",
+      "detection": "Hunt proxy logs for URLs containing an '@' and an email-address-shaped path segment immediately before index.php — a strong per-recipient phishing personalisation marker",
+      "source": "Cofense PDC via Threadlinqs (TL-2026-7739)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7739",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1604",
+      "url": "https://storage.googleapis.com/css-auth/",
+      "domain": "storage.googleapis.com",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "Open-redirect abuse — genuine login.microsoftonline.com OAuth authorize link with prompt=none bounces to an attacker-registered reply URL hosted in a Google Cloud Storage bucket, which then loads the fake sign-in / device-code lure",
+      "detection": "Flag Entra sign-in logs for consent-free authorize requests to unknown third-party client IDs whose reply URL is a storage.googleapis.com or s3 bucket; block the css-auth bucket path at the proxy",
+      "source": "Island Security Research",
+      "source_url": "https://www.island.io/blog/the-link-says-microsoft-the-destination-does-not",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1605",
+      "url": "https://s3.us-east-1.amazonaws.com/tan.clear.strong/",
+      "domain": "s3.us-east-1.amazonaws.com",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "S3-hosted intermediary landing page in the Microsoft OAuth redirect chain, forwarding victims to a device-code phishing lure",
+      "detection": "Alert on referer chains of login.microsoftonline.com -> *.amazonaws.com -> unknown host; hunt the 212 suspect client IDs published in Island's client-ids-2026-11.csv against Entra AuditLogs",
+      "source": "Island Security Research",
+      "source_url": "https://www.island.io/blog/the-link-says-microsoft-the-destination-does-not",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1611",
+      "url": "https://lp.constantcontactpages.com/cu/We6jN0q",
+      "domain": "lp.constantcontactpages.com",
+      "brand": "Microsoft Account (via Adobe Acrobat decoy)",
+      "technique": "Abused Constant Contact landing page as the trusted first hop in a device-code phishing chain ending at a fake Microsoft identity-verification page",
+      "detection": "Treat lp.constantcontactpages.com /cu/ short links in inbound mail as suspicious when the sender is not an approved marketing partner; correlate with Entra device-code grant sign-ins minutes later",
+      "source": "Cofense PDC via Threadlinqs (TL-2026-6716)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-6716",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "status": "active"
     }
   ]
 }
