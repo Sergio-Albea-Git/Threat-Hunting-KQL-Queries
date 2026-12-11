@@ -4,35 +4,9 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "entries": [
-    {
-      "id": "mfs-0926",
-      "url": "https://hotmail-two.vercel.app",
-      "domain": "hotmail-two.vercel.app",
-      "brand": "Microsoft Outlook/Hotmail",
-      "technique": "Credential-harvest clone of Hotmail/Outlook sign-in hosted on free Vercel subdomain",
-      "detection": "Alert on outbound HTTPS to *.vercel.app subdomains containing hotmail/outlook/office strings in proxy logs",
-      "source": "OpenPhish via phishunt.io",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0927",
-      "url": "https://csmgroup.blu-foods.com/login?method=signin&mode=secure",
-      "domain": "csmgroup.blu-foods.com",
-      "brand": "Microsoft 365",
-      "technique": "Compromised legitimate site hosting fake M365 /login page with signin/secure query params",
-      "detection": "Hunt proxy logs for URI path /login with params method=signin&mode=secure on non-Microsoft hosts",
-      "source": "OpenPhish via phishunt.io",
-      "source_url": "https://phishunt.io/source/openphish/",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
-      "status": "active"
-    },
     {
       "id": "mfs-0928",
       "url": "https://gpimmlgration.com",
@@ -7168,19 +7142,6 @@
       "source_url": "https://www.island.io/blog/the-link-says-microsoft-the-destination-does-not",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1594",
-      "url": "https://login-c.net",
-      "domain": "login-c.net",
-      "brand": "Microsoft account",
-      "technique": "Generic short 'login-' domain serving a Microsoft-branded sign-in form",
-      "detection": "Watch CT logs for freshly issued certs on SLDs matching ^login[-.] with no brand context; correlate with Microsoft favicon/logo hash on first fetch",
-      "source": "PhishDestroy",
-      "source_url": "https://phishdestroy.io/domain/login-c.net/",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
       "status": "active"
     },
     {
