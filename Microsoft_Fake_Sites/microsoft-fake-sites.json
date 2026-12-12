@@ -4,22 +4,9 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   "entries": [
-    {
-      "id": "mfs-0928",
-      "url": "https://gpimmlgration.com",
-      "domain": "gpimmlgration.com",
-      "brand": "Microsoft 365 / Teams",
-      "technique": "Device-code phishing — typosquatted domain + Google share-link redirect chain hides a Teams meeting-booking lure that relays a real Microsoft device code",
-      "detection": "Hunt Entra sign-in logs for authenticationMethod 'Cmsi:Cmsi' from unmanaged devices, plus python-requests/node user agents on token requests",
-      "source": "Huntress",
-      "source_url": "https://www.huntress.com/blog/crafty-microsoft-teams-booking-flow-disguises-device-code-phishing",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "status": "active"
-    },
     {
       "id": "mfs-0954",
       "url": "https://outlook-live365.github.io/paneldecontrol-365/",
@@ -759,71 +746,6 @@
       "source_url": "https://x.com/Kb4Threatlabs/status/2115375353158136270",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1011",
-      "url": "https://polwanlo.vip",
-      "domain": "polwanlo.vip",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "First-hop attacker redirector in the 'Hidden Relay' OAuth device-code phishing chain that never displays the device code to the victim",
-      "detection": "Treat .vip newly-registered domains in email links as high risk; alert on Entra ID device-code grants (client ID 29d9ed98-a469-4536-ade2-f981bc1d605e) following any external link click",
-      "source": "KnowBe4 ThreatLabs",
-      "source_url": "https://blog.knowbe4.com/the-hidden-relay-inside-a-device-code-phishing-kit-that-never-shows-the-code",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1012",
-      "url": "https://merlekw.workers.dev",
-      "domain": "merlekw.workers.dev",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Cloudflare Worker campaign router in the Hidden Relay device-code kit; carries the campaign token in ?_k= and mints the victim transfer token",
-      "detection": "Alert on *.workers.dev URLs containing a '?_k=' parameter; block default workers.dev hostnames at the proxy unless explicitly allowlisted",
-      "source": "KnowBe4 ThreatLabs",
-      "source_url": "https://blog.knowbe4.com/the-hidden-relay-inside-a-device-code-phishing-kit-that-never-shows-the-code",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1013",
-      "url": "https://maxjln.workers.dev",
-      "domain": "maxjln.workers.dev",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Cloudflare Worker hosting the Turnstile anti-bot gate and the fake Microsoft sign-in kit page for the Hidden Relay device-code campaign",
-      "detection": "Hunt for a Cloudflare Turnstile challenge immediately preceding a Microsoft-branded login on a *.workers.dev host",
-      "source": "KnowBe4 ThreatLabs",
-      "source_url": "https://blog.knowbe4.com/the-hidden-relay-inside-a-device-code-phishing-kit-that-never-shows-the-code",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1014",
-      "url": "https://c30d9e770432bc4-id-gate.bandgdruback1.workers.dev",
-      "domain": "c30d9e770432bc4-id-gate.bandgdruback1.workers.dev",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Backend Worker serving the device-authorization endpoints (POST /api/device/start with X-Worker-Token header) that silently requests the code from Microsoft on the victim's behalf",
-      "detection": "Alert on requests to '/api/device/start' or hostnames matching '[0-9a-f]{15}-id-gate'; hunt the X-Worker-Token header in proxy logs",
-      "source": "KnowBe4 ThreatLabs",
-      "source_url": "https://blog.knowbe4.com/the-hidden-relay-inside-a-device-code-phishing-kit-that-never-shows-the-code",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1015",
-      "url": "https://bandgdruback1.workers.dev/link/372b56d018b8cbc359b0819e402f11d5",
-      "domain": "bandgdruback1.workers.dev",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Per-victim relay page URL in the Hidden Relay device-code kit (/link/ + 32 hex chars), auto-approving the device grant without showing the code",
-      "detection": "Regex proxy logs for '/link/[0-9a-f]{32}' on *.workers.dev; also hunt session IDs matching 'ses_<unix_ms>_<8 hex>'",
-      "source": "KnowBe4 ThreatLabs",
-      "source_url": "https://blog.knowbe4.com/the-hidden-relay-inside-a-device-code-phishing-kit-that-never-shows-the-code",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
       "status": "active"
     },
     {
