@@ -10,9 +10,9 @@ Azure AD / **Entra ID**, Live). It is refreshed **hourly** by an automated track
 web-searches public phishing feeds and vendor reporting, and it keeps a **rolling 30-day**
 window — entries older than that are dropped automatically.
 
-- **Entries:** 586
+- **Entries:** 638
 - **Retention:** rolling 30 days
-- **Last updated:** 2026-12-12
+- **Last updated:** 2026-12-13
 - **Maintained by:** PAI Microsoft Fake Sites Tracker (hourly) · source: [Sergio-Albea-Git/Threat-Hunting-KQL-Queries](https://github.com/Sergio-Albea-Git/Threat-Hunting-KQL-Queries)
 
 ## Sites
@@ -21,10 +21,6 @@ window — entries older than that are dropped automatically.
 | --- | --- | --- | --- | --- |
 | mfs-0954 | Microsoft Outlook / Office 365 | Credential-harvest page hosted on GitHub Pages ('paneldecontrol-365' Spanish-language Outlook panel lure) | 2026-11-15 | OpenPhish / Google Safe Browsing (via phishunt) |
 | mfs-0955 | Microsoft 365 | Targeted subdomain-per-victim phishing (victim org name prefixed to attacker-owned 'microsoft-alerts' domain) | 2026-11-14 | Google Safe Browsing (via phishunt) |
-| mfs-0956 | Microsoft 365 / Exchange Online | Final credential-harvest landing for the Nov 12 M365 outage 'held messages will be deleted in 24h' lure (incident EX1550543) | 2026-11-13 | Microsoft Threat Intelligence / Guardz |
-| mfs-0957 | Microsoft 365 | Intermediate redirect host in the M365-outage credential phishing chain (Cloudflare-fronted 104.21.61.38 / 172.67.205.201) | 2026-11-13 | Guardz |
-| mfs-0958 | Microsoft 365 / Exchange Online | Branded SendGrid click-tracking open-redirect fronting the outage-themed M365 phishing landing page | 2026-11-13 | Mimecast |
-| mfs-0959 | Microsoft 365 / Exchange Online | Default SendGrid click-tracking redirect used in the same 'Outage - <6 chars>' / 'Restore messages' campaign | 2026-11-13 | Mimecast |
 | mfs-0960 | Microsoft 365 | Credential-phishing landing page behind a fake 'Microsoft 365 service health / outage restored' lure citing real incident EX1550543 | 2026-11-16 | Microsoft Threat Intelligence |
 | mfs-0961 | Microsoft 365 | Sibling landing domain in the same M365-outage credential-phishing kit (themelist0.html pattern) | 2026-11-16 | Microsoft Threat Intelligence |
 | mfs-0962 | Microsoft 365 | Sender/lure domain impersonating Microsoft 365 Service Health notifications | 2026-11-16 | Microsoft Threat Intelligence |
@@ -605,6 +601,62 @@ window — entries older than that are dropped automatically.
 | mfs-1651 | Microsoft Hotmail / Outlook | Brand-abuse subdomain on hotmail666.com combining crypto (USDT) and Hotmail credential lures | 2026-12-11 | phishunt.io (OpenPhish-sourced live feed) |
 | mfs-1652 | Microsoft Hotmail / Outlook | Credential-relay/API backend subdomain for the hotmail666.com Hotmail phishing kit | 2026-12-11 | phishunt.io (OpenPhish-sourced live feed) |
 | mfs-1653 | Microsoft Hotmail / Outlook | Free PaaS (Vercel) hosted fake Hotmail/Outlook sign-in page | 2026-12-11 | phishunt.io (OpenPhish-sourced live feed) |
+| mfs-1654 | Microsoft 365 | Brand-impersonation typosquat hosting a Microsoft credential-harvest page | 2026-12-13 | OpenPhish (via phishunt.io) |
+| mfs-1655 | Microsoft 365 / Azure | Brand-impersonation typosquat serving fake Microsoft cloud sign-in | 2026-12-12 | OpenPhish (via phishunt.io) |
+| mfs-1656 | Microsoft 365 / Entra ID | Typosquat prefixing `help-` to microsoftonline to mimic support portal | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1657 | Microsoft 365 / Entra ID | Omitted-character typosquat of login.microsoftonline.com | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1658 | Microsoft 365 / Entra ID | Exact-string typosquat on a cheap TLD (.site) | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1659 | Microsoft | Homoglyph typosquat (zero for 'o') on .app | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1660 | Microsoft | Brand+keyword typosquat posing as Microsoft tech support | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1661 | Outlook / Microsoft 365 | Brand+keyword typosquat on .services TLD, support-themed lure | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1662 | Outlook / Microsoft 365 | Brand+keyword typosquat mimicking Outlook reading pane / message lure | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1663 | Outlook / Microsoft 365 | Brand typosquat; sibling of previously reported outlookaim.net | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1664 | Outlook / Microsoft 365 | Numbered brand typosquat on .shop (bulk-registered series) | 2026-12-12 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1665 | Microsoft 365 / Entra ID | Typosquat prefixing `review-` for account-review credential lure | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1666 | Microsoft 365 / Exchange Online | Infrastructure-themed typosquat (SMTP relay lure) on .live | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1667 | Microsoft Defender / Microsoft 365 | Security-product impersonation typosquat (quarantine/alert lure) | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1668 | Microsoft Defender / Microsoft 365 | Security-product impersonation typosquat, multi-TLD bulk registration | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1669 | Microsoft Defender / Microsoft 365 | Security-product impersonation typosquat on .info | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1670 | Microsoft Defender / Microsoft 365 | Security-product impersonation typosquat on .store | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1671 | Microsoft | Safety/security-themed typosquat on .help TLD | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1672 | Microsoft 365 | Support-center themed typosquat on .online | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1673 | Microsoft Azure / Microsoft 365 | Cloud-infrastructure themed typosquat (bulk-registered cluster) | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1674 | Microsoft Azure | Cloud-resource themed typosquat in same-day bulk registration batch | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1675 | Microsoft Azure | Azure compute-themed typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1676 | Microsoft Azure | Azure VM-themed typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1677 | Microsoft Azure | Azure VM-themed typosquat, same bulk batch | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1678 | Microsoft Azure | Hosting-themed typosquat used for sign-in lures and infra staging | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1679 | Microsoft | Product-name typosquat (IIS) used as credential-page host | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1680 | Microsoft 365 | Brand typosquat on .xyz | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1681 | Microsoft | Exact brand name on novelty TLD (.baby) — brand-abuse squat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1682 | Office 365 / Microsoft 365 | Copilot/AI-themed brand typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1683 | Outlook / Microsoft account | Account-verification themed typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1684 | Outlook / Microsoft 365 | AI-feature themed brand typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1685 | Outlook / Microsoft 365 | Corporate-webmail themed typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1686 | Outlook / Microsoft 365 | Support/assistant themed brand typosquat | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1687 | Outlook / Microsoft 365 | Numbered brand typosquat on .shop (bulk series with outlook12/outlook67) | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1688 | Outlook / Microsoft 365 | Numbered brand typosquat on .shop, same bulk-registration cluster | 2026-12-11 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1689 | Microsoft Teams | Teams meeting-invite themed typosquat on .app | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1690 | Microsoft OneDrive | Targeted `<victim-brand>-onedrive` file-share lure (document-share phishing) | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1691 | Microsoft OneDrive | Targeted `<victim-brand>-onedrive` file-share lure | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1692 | Outlook / MSN / Microsoft account | Dual-brand concatenation typosquat | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1693 | Outlook / Microsoft 365 | Brand typosquat on .top paired with investment-scam lure | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1694 | Outlook / Microsoft 365 | Brand typosquat on .online, sibling of outlookinvest.top | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1695 | Outlook / Microsoft 365 | Random-numeric brand typosquat (algorithmically generated pair) | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1696 | Outlook / Microsoft 365 | Random-numeric brand typosquat, mirror of outlook-891200.com | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1697 | Microsoft 365 / Entra ID | Direct sign-in-page impersonation typosquat on .online | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1698 | Microsoft 365 | Inserted-character typosquat in the `microsoftspro/microsoftpro` cluster | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1699 | Microsoft | Nonsense-suffix brand typosquat (registrar-bulk pattern) | 2026-12-10 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1700 | Outlook / Microsoft account | Personal-vs-work account themed typosquat | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1701 | Outlook / Microsoft 365 | Fake app-download/sign-in typosquat | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1702 | Office 365 / Microsoft 365 | Secure-message (encrypted email) themed credential-harvest typosquat | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1703 | Office 365 / Microsoft 365 | Brand typosquat used for Office 365 sign-in pages | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1704 | Microsoft Teams / Microsoft 365 | Fake Microsoft messenger app typosquat on .live | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1705 | Microsoft | Homoglyph typosquat (zero for 'o') on .bid | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1706 | Microsoft 365 / Entra ID | Double homoglyph + 'nlline' substitution for microsoftonline365 | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1707 | Azure AD / Entra ID | Azure-prefixed microsoftonline typosquat for tenant sign-in lures | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1708 | Hotmail / Microsoft account | Hotmail brand typosquat | 2026-12-09 | phishunt.io newly registered Microsoft phishing domains |
+| mfs-1709 | Outlook / Microsoft 365 | MCP/AI-integration themed brand typosquat | 2026-12-08 | phishunt.io newly registered Microsoft phishing domains |
 
 ### mfs-0954 — Microsoft Outlook / Office 365
 
@@ -631,58 +683,6 @@ https://hawkinsinc.microsoft-alerts.org
 - **Source:** Google Safe Browsing (via phishunt) — https://phishunt.io/suspicious/microsoft/
 - **Status:** active
 - **First seen:** 2026-11-14
-
-### mfs-0956 — Microsoft 365 / Exchange Online
-
-```text
-https://reallifeaccounting.com/themelist0.html
-```
-
-- **Domain:** `reallifeaccounting.com`
-- **Technique:** Final credential-harvest landing for the Nov 12 M365 outage 'held messages will be deleted in 24h' lure (incident EX1550543)
-- **Detection:** Proxy-hunt for /themelist0.html and for any HTTP referer chain from SendGrid click-tracking to a non-Microsoft host serving an M365 sign-in form
-- **Source:** Microsoft Threat Intelligence / Guardz — https://guardz.com/blog/microsoft-365-phishing-wave/
-- **Status:** active
-- **First seen:** 2026-11-13
-
-### mfs-0957 — Microsoft 365
-
-```text
-https://mivorantul.com
-```
-
-- **Domain:** `mivorantul.com`
-- **Technique:** Intermediate redirect host in the M365-outage credential phishing chain (Cloudflare-fronted 104.21.61.38 / 172.67.205.201)
-- **Detection:** Block/alert on newly-registered Cloudflare-fronted domains appearing mid-chain between SendGrid click tracking and an M365 logon form
-- **Source:** Guardz — https://guardz.com/blog/microsoft-365-phishing-wave/
-- **Status:** active
-- **First seen:** 2026-11-13
-
-### mfs-0958 — Microsoft 365 / Exchange Online
-
-```text
-https://url7489.newbooker.com/ls/click
-```
-
-- **Domain:** `url7489.newbooker.com`
-- **Technique:** Branded SendGrid click-tracking open-redirect fronting the outage-themed M365 phishing landing page
-- **Detection:** Flag mail containing /ls/click?upn= or /wf/open?upn= on branded SendGrid CNAMEs from senders claiming to be 'Service Health' or 'Mail-Restore-Auth'; SendGrid account ID 118254266
-- **Source:** Mimecast — https://www.mimecast.com/blog/attackers-exploit-the-microsoft-365-outage-with-fake-held-messages-lures/
-- **Status:** active
-- **First seen:** 2026-11-13
-
-### mfs-0959 — Microsoft 365 / Exchange Online
-
-```text
-https://u118254266.ct.sendgrid.net/ls/click
-```
-
-- **Domain:** `u118254266.ct.sendgrid.net`
-- **Technique:** Default SendGrid click-tracking redirect used in the same 'Outage - <6 chars>' / 'Restore messages' campaign
-- **Detection:** Detonate (don't just parse) SendGrid ct.sendgrid.net links — the destination is encrypted in the upn parameter; pivot on account ID 118254266
-- **Source:** Mimecast — https://www.mimecast.com/blog/attackers-exploit-the-microsoft-365-outage-with-fake-held-messages-lures/
-- **Status:** active
-- **First seen:** 2026-11-13
 
 ### mfs-0960 — Microsoft 365
 
@@ -8224,11 +8224,739 @@ https://hotmail-two.vercel.app
 - **Status:** active
 - **First seen:** 2026-12-11
 
+### mfs-1654 — Microsoft 365
+
+```text
+https://microsoft-serverinfra.com
+```
+
+- **Domain:** `microsoft-serverinfra.com`
+- **Technique:** Brand-impersonation typosquat hosting a Microsoft credential-harvest page
+- **Detection:** Alert on newly observed DNS/proxy traffic to hosts matching `microsoft-*infra*` outside Microsoft ASNs
+- **Source:** OpenPhish (via phishunt.io) — https://phishunt.io/source/openphish/
+- **Status:** active
+- **First seen:** 2026-12-13
+
+### mfs-1655 — Microsoft 365 / Azure
+
+```text
+http://microsoft-cloudplatform.com
+```
+
+- **Domain:** `microsoft-cloudplatform.com`
+- **Technique:** Brand-impersonation typosquat serving fake Microsoft cloud sign-in
+- **Detection:** Flag plain-HTTP logons to any host containing `microsoft-` plus `cloud|platform` not resolving to Microsoft IP space
+- **Source:** OpenPhish (via phishunt.io) — https://phishunt.io/source/openphish/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1656 — Microsoft 365 / Entra ID
+
+```text
+https://help-microsoftonline.com
+```
+
+- **Domain:** `help-microsoftonline.com`
+- **Technique:** Typosquat prefixing `help-` to microsoftonline to mimic support portal
+- **Detection:** Hunt DNS for `*microsoftonline*` apex domains not equal to microsoftonline.com
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1657 — Microsoft 365 / Entra ID
+
+```text
+https://microsoftonlne.com
+```
+
+- **Domain:** `microsoftonlne.com`
+- **Technique:** Omitted-character typosquat of login.microsoftonline.com
+- **Detection:** Levenshtein distance <=2 match against `microsoftonline.com` in proxy logs
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1658 — Microsoft 365 / Entra ID
+
+```text
+https://microsoftonline.site
+```
+
+- **Domain:** `microsoftonline.site`
+- **Technique:** Exact-string typosquat on a cheap TLD (.site)
+- **Detection:** Block `microsoftonline.*` on any TLD other than .com
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1659 — Microsoft
+
+```text
+https://micr0soft.app
+```
+
+- **Domain:** `micr0soft.app`
+- **Technique:** Homoglyph typosquat (zero for 'o') on .app
+- **Detection:** Regex proxy logs for `micr[0o]s[0o]ft` where the string is not exactly `microsoft`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1660 — Microsoft
+
+```text
+https://microsofttec.com
+```
+
+- **Domain:** `microsofttec.com`
+- **Technique:** Brand+keyword typosquat posing as Microsoft tech support
+- **Detection:** Alert on newly registered domains starting `microsoft` with no Microsoft-owned WHOIS/registrar
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1661 — Outlook / Microsoft 365
+
+```text
+https://outlooksupport.services
+```
+
+- **Domain:** `outlooksupport.services`
+- **Technique:** Brand+keyword typosquat on .services TLD, support-themed lure
+- **Detection:** Block `.services` and `.shop` TLDs containing `outlook` or `microsoft`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1662 — Outlook / Microsoft 365
+
+```text
+https://outlookreading.com
+```
+
+- **Domain:** `outlookreading.com`
+- **Technique:** Brand+keyword typosquat mimicking Outlook reading pane / message lure
+- **Detection:** DNS hunt for apex domains beginning `outlook` registered in the last 14 days
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1663 — Outlook / Microsoft 365
+
+```text
+https://outlookaim.com
+```
+
+- **Domain:** `outlookaim.com`
+- **Technique:** Brand typosquat; sibling of previously reported outlookaim.net
+- **Detection:** Correlate same-name apex across multiple TLDs as one actor cluster
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1664 — Outlook / Microsoft 365
+
+```text
+https://outlook67.shop
+```
+
+- **Domain:** `outlook67.shop`
+- **Technique:** Numbered brand typosquat on .shop (bulk-registered series)
+- **Detection:** Regex `outlook[0-9]{1,3}\.(shop|top|online)` in DNS/proxy telemetry
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-12
+
+### mfs-1665 — Microsoft 365 / Entra ID
+
+```text
+https://review-microsoftonline.com
+```
+
+- **Domain:** `review-microsoftonline.com`
+- **Technique:** Typosquat prefixing `review-` for account-review credential lure
+- **Detection:** Flag `*-microsoftonline.com` and `microsoftonline-*.com` hostnames
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1666 — Microsoft 365 / Exchange Online
+
+```text
+https://smtp-microsoft.live
+```
+
+- **Domain:** `smtp-microsoft.live`
+- **Technique:** Infrastructure-themed typosquat (SMTP relay lure) on .live
+- **Detection:** Alert on mail-infra keywords (`smtp`,`mx`,`relay`) combined with `microsoft` in non-Microsoft domains
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1667 — Microsoft Defender / Microsoft 365
+
+```text
+https://msdefender-microsoft.com
+```
+
+- **Domain:** `msdefender-microsoft.com`
+- **Technique:** Security-product impersonation typosquat (quarantine/alert lure)
+- **Detection:** Block the `msdefender-microsoft.*` cluster across all TLDs
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1668 — Microsoft Defender / Microsoft 365
+
+```text
+https://msdefender-microsoft.org
+```
+
+- **Domain:** `msdefender-microsoft.org`
+- **Technique:** Security-product impersonation typosquat, multi-TLD bulk registration
+- **Detection:** Pivot on shared registrar/NS for `msdefender-microsoft` to find siblings
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1669 — Microsoft Defender / Microsoft 365
+
+```text
+https://msdefender-microsoft.info
+```
+
+- **Domain:** `msdefender-microsoft.info`
+- **Technique:** Security-product impersonation typosquat on .info
+- **Detection:** Treat `.info`/`.store` + `microsoft` as high-risk and block by default
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1670 — Microsoft Defender / Microsoft 365
+
+```text
+https://msdefender-microsoft.store
+```
+
+- **Domain:** `msdefender-microsoft.store`
+- **Technique:** Security-product impersonation typosquat on .store
+- **Detection:** Alert on any `msdefender*` domain resolving outside Microsoft ASN 8075
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1671 — Microsoft
+
+```text
+https://microsoft-safety.help
+```
+
+- **Domain:** `microsoft-safety.help`
+- **Technique:** Safety/security-themed typosquat on .help TLD
+- **Detection:** Block `.help` TLD domains containing `microsoft`, `outlook` or `office`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1672 — Microsoft 365
+
+```text
+https://microsoft-service-center.online
+```
+
+- **Domain:** `microsoft-service-center.online`
+- **Technique:** Support-center themed typosquat on .online
+- **Detection:** Hunt `microsoft-*center*` and `*-service-center*` hostnames in HTTP logs
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1673 — Microsoft Azure / Microsoft 365
+
+```text
+https://microsoft-cloudinfra.com
+```
+
+- **Domain:** `microsoft-cloudinfra.com`
+- **Technique:** Cloud-infrastructure themed typosquat (bulk-registered cluster)
+- **Detection:** Block the `microsoft-cloud*`/`microsoft-virtual*`/`microsoft-compute*` cluster wholesale
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1674 — Microsoft Azure
+
+```text
+https://microsoft-cloudresources.com
+```
+
+- **Domain:** `microsoft-cloudresources.com`
+- **Technique:** Cloud-resource themed typosquat in same-day bulk registration batch
+- **Detection:** Group newly registered `microsoft-*` domains by registration date to spot batches
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1675 — Microsoft Azure
+
+```text
+https://microsoft-computeservices.com
+```
+
+- **Domain:** `microsoft-computeservices.com`
+- **Technique:** Azure compute-themed typosquat
+- **Detection:** Alert when Azure-keyword lookalike domains appear in Entra sign-in referrers
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1676 — Microsoft Azure
+
+```text
+https://microsoft-virtualservers.com
+```
+
+- **Domain:** `microsoft-virtualservers.com`
+- **Technique:** Azure VM-themed typosquat
+- **Detection:** Flag `microsoft-virtual*` apex domains, none of which are Microsoft-owned
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1677 — Microsoft Azure
+
+```text
+https://microsoft-virtualcompute.com
+```
+
+- **Domain:** `microsoft-virtualcompute.com`
+- **Technique:** Azure VM-themed typosquat, same bulk batch
+- **Detection:** Pivot WHOIS creation timestamp to enumerate the full same-minute batch
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1678 — Microsoft Azure
+
+```text
+https://microsoft-vpshosting.com
+```
+
+- **Domain:** `microsoft-vpshosting.com`
+- **Technique:** Hosting-themed typosquat used for sign-in lures and infra staging
+- **Detection:** Block `microsoft-*hosting*` and `microsoft-iis*` lookalikes at the resolver
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1679 — Microsoft
+
+```text
+https://microsoft-iis.com
+```
+
+- **Domain:** `microsoft-iis.com`
+- **Technique:** Product-name typosquat (IIS) used as credential-page host
+- **Detection:** Any `microsoft-<product>.com` apex not in Microsoft's published domain list is suspicious
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1680 — Microsoft 365
+
+```text
+https://microsoftapp.xyz
+```
+
+- **Domain:** `microsoftapp.xyz`
+- **Technique:** Brand typosquat on .xyz
+- **Detection:** Block `.xyz`/`.baby`/`.bid` novelty TLDs containing `microsoft`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1681 — Microsoft
+
+```text
+https://microsoft.baby
+```
+
+- **Domain:** `microsoft.baby`
+- **Technique:** Exact brand name on novelty TLD (.baby) — brand-abuse squat
+- **Detection:** Alert on `microsoft.<any-TLD>` resolutions not matching Microsoft's registered TLD set
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1682 — Office 365 / Microsoft 365
+
+```text
+https://ai-office365.com
+```
+
+- **Domain:** `ai-office365.com`
+- **Technique:** Copilot/AI-themed brand typosquat
+- **Detection:** Hunt `ai-office365`, `ai-outlook`, `copilot-*` lookalikes in email link telemetry
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1683 — Outlook / Microsoft account
+
+```text
+https://account-outlook.com
+```
+
+- **Domain:** `account-outlook.com`
+- **Technique:** Account-verification themed typosquat
+- **Detection:** Block `account-outlook`/`outlook-account` permutations at the mail gateway
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1684 — Outlook / Microsoft 365
+
+```text
+https://outlook-ai.com
+```
+
+- **Domain:** `outlook-ai.com`
+- **Technique:** AI-feature themed brand typosquat
+- **Detection:** Flag new `outlook-*.com` registrations referenced in inbound email links
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1685 — Outlook / Microsoft 365
+
+```text
+https://outlookcorp.net
+```
+
+- **Domain:** `outlookcorp.net`
+- **Technique:** Corporate-webmail themed typosquat
+- **Detection:** Alert on `outlook`+`corp|business|enterprise` apex domains outside Microsoft ASNs
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1686 — Outlook / Microsoft 365
+
+```text
+https://outlookaide.com
+```
+
+- **Domain:** `outlookaide.com`
+- **Technique:** Support/assistant themed brand typosquat
+- **Detection:** Fuzzy-match inbound link hostnames against `outlook` with one added word
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1687 — Outlook / Microsoft 365
+
+```text
+https://outlook66.shop
+```
+
+- **Domain:** `outlook66.shop`
+- **Technique:** Numbered brand typosquat on .shop (bulk series with outlook12/outlook67)
+- **Detection:** Regex `outlook\d{2}\.shop` to catch the whole numbered series
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1688 — Outlook / Microsoft 365
+
+```text
+https://outlook12.shop
+```
+
+- **Domain:** `outlook12.shop`
+- **Technique:** Numbered brand typosquat on .shop, same bulk-registration cluster
+- **Detection:** Block `.shop` entirely for corporate browsing; it carries near-zero legitimate webmail
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-11
+
+### mfs-1689 — Microsoft Teams
+
+```text
+https://teams-microsoft.app
+```
+
+- **Domain:** `teams-microsoft.app`
+- **Technique:** Teams meeting-invite themed typosquat on .app
+- **Detection:** Hunt `teams-microsoft*`/`microsoft-teams*` apex domains in calendar-invite and chat links
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1690 — Microsoft OneDrive
+
+```text
+https://rados-onedrive.com
+```
+
+- **Domain:** `rados-onedrive.com`
+- **Technique:** Targeted `<victim-brand>-onedrive` file-share lure (document-share phishing)
+- **Detection:** Regex `[a-z0-9-]+-onedrive\.(com|net)` — the `<org>-onedrive` pattern is a recurring kit convention
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1691 — Microsoft OneDrive
+
+```text
+https://climateexperts-onedrive.com
+```
+
+- **Domain:** `climateexperts-onedrive.com`
+- **Technique:** Targeted `<victim-brand>-onedrive` file-share lure
+- **Detection:** Alert when an org's own name appears concatenated with `-onedrive`/`-microsoft` in a hostname
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1692 — Outlook / MSN / Microsoft account
+
+```text
+https://outlookmsn.com
+```
+
+- **Domain:** `outlookmsn.com`
+- **Technique:** Dual-brand concatenation typosquat
+- **Detection:** Flag hostnames concatenating two Microsoft brands (outlook+msn, hotmail+live)
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1693 — Outlook / Microsoft 365
+
+```text
+https://outlookinvest.top
+```
+
+- **Domain:** `outlookinvest.top`
+- **Technique:** Brand typosquat on .top paired with investment-scam lure
+- **Detection:** Block `.top` TLD; cluster `outlookinvest.*` across TLDs as one actor
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1694 — Outlook / Microsoft 365
+
+```text
+https://outlookinvest.online
+```
+
+- **Domain:** `outlookinvest.online`
+- **Technique:** Brand typosquat on .online, sibling of outlookinvest.top
+- **Detection:** Same-SLD-multi-TLD registration is a strong bulk-kit signal; block both
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1695 — Outlook / Microsoft 365
+
+```text
+https://outlook-891200.com
+```
+
+- **Domain:** `outlook-891200.com`
+- **Technique:** Random-numeric brand typosquat (algorithmically generated pair)
+- **Detection:** Regex `outlook-\d{4,}` and `\d{4,}-outlook` to catch generated pairs
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1696 — Outlook / Microsoft 365
+
+```text
+https://891200-outlook.com
+```
+
+- **Domain:** `891200-outlook.com`
+- **Technique:** Random-numeric brand typosquat, mirror of outlook-891200.com
+- **Detection:** Pivot on identical numeric token across hostnames to enumerate the cluster
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1697 — Microsoft 365 / Entra ID
+
+```text
+https://microsoftlogin.online
+```
+
+- **Domain:** `microsoftlogin.online`
+- **Technique:** Direct sign-in-page impersonation typosquat on .online
+- **Detection:** Block any hostname containing `microsoftlogin` or `login-microsoft` outside Microsoft space
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1698 — Microsoft 365
+
+```text
+https://microsoftepro.com
+```
+
+- **Domain:** `microsoftepro.com`
+- **Technique:** Inserted-character typosquat in the `microsoftspro/microsoftpro` cluster
+- **Detection:** Cluster `microsoft[a-z]pro`/`microsofts?pro` variants; several are already confirmed phish
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1699 — Microsoft
+
+```text
+https://microsoftthuum.com
+```
+
+- **Domain:** `microsoftthuum.com`
+- **Technique:** Nonsense-suffix brand typosquat (registrar-bulk pattern)
+- **Detection:** Alert on `microsoft`+random-string apexes created in the last 7 days
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-10
+
+### mfs-1700 — Outlook / Microsoft account
+
+```text
+https://personal-outlook.com
+```
+
+- **Domain:** `personal-outlook.com`
+- **Technique:** Personal-vs-work account themed typosquat
+- **Detection:** Hunt `personal-outlook`, `get-outlook`, `my-outlook` style hostnames in mail links
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1701 — Outlook / Microsoft 365
+
+```text
+https://get-outlook.com
+```
+
+- **Domain:** `get-outlook.com`
+- **Technique:** Fake app-download/sign-in typosquat
+- **Detection:** Flag `get-<brand>.com` download-lure domains at the proxy
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1702 — Office 365 / Microsoft 365
+
+```text
+https://office365securedmssg.com
+```
+
+- **Domain:** `office365securedmssg.com`
+- **Technique:** Secure-message (encrypted email) themed credential-harvest typosquat
+- **Detection:** Regex `office365.*(secure|securedmssg|message|encrypt)` — classic secure-doc lure naming
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1703 — Office 365 / Microsoft 365
+
+```text
+https://office365guys.com
+```
+
+- **Domain:** `office365guys.com`
+- **Technique:** Brand typosquat used for Office 365 sign-in pages
+- **Detection:** Block all non-Microsoft apex domains containing `office365`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1704 — Microsoft Teams / Microsoft 365
+
+```text
+https://microsoftinstamessenger.live
+```
+
+- **Domain:** `microsoftinstamessenger.live`
+- **Technique:** Fake Microsoft messenger app typosquat on .live
+- **Detection:** Alert on `.live` TLD plus `microsoft`; Microsoft does not use third-party .live brand domains
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1705 — Microsoft
+
+```text
+https://micr0soft.bid
+```
+
+- **Domain:** `micr0soft.bid`
+- **Technique:** Homoglyph typosquat (zero for 'o') on .bid
+- **Detection:** Punycode/homoglyph normalize hostnames, then exact-match against `microsoft`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1706 — Microsoft 365 / Entra ID
+
+```text
+https://micr0s0ftnlline365.com
+```
+
+- **Domain:** `micr0s0ftnlline365.com`
+- **Technique:** Double homoglyph + 'nlline' substitution for microsoftonline365
+- **Detection:** Normalize 0→o and rn/nl→m/li before comparing hostnames to Microsoft brand terms
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1707 — Azure AD / Entra ID
+
+```text
+https://azure-microsoftonline.com
+```
+
+- **Domain:** `azure-microsoftonline.com`
+- **Technique:** Azure-prefixed microsoftonline typosquat for tenant sign-in lures
+- **Detection:** Any `*microsoftonline*` apex other than microsoftonline.com in Entra sign-in logs is hostile
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1708 — Hotmail / Microsoft account
+
+```text
+https://hotmaillove.com
+```
+
+- **Domain:** `hotmaillove.com`
+- **Technique:** Hotmail brand typosquat
+- **Detection:** Block non-Microsoft apex domains containing `hotmail`
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-09
+
+### mfs-1709 — Outlook / Microsoft 365
+
+```text
+https://outlookmcp.com
+```
+
+- **Domain:** `outlookmcp.com`
+- **Technique:** MCP/AI-integration themed brand typosquat
+- **Detection:** Watch for AI-tooling keywords (mcp, copilot, agent) fused to Microsoft brands in new domains
+- **Source:** phishunt.io newly registered Microsoft phishing domains — https://phishunt.io/newregistration/microsoft/
+- **Status:** active
+- **First seen:** 2026-12-08
+
 ## Threat Hunting (KQL — Microsoft Defender XDR)
 
 ```kusto
 // Network/proxy hits to catalogued fake Microsoft sign-in hosts
-let FakeMsHosts = dynamic(["outlook-live365.github.io", "hawkinsinc.microsoft-alerts.org", "reallifeaccounting.com", "mivorantul.com", "url7489.newbooker.com", "u118254266.ct.sendgrid.net", "outagerestored.sbs", "outagefixed.sbs", "moments-notice.com", "em4493.moments-notice.com", "planetmaison.com", "em.newbooker.com", "url.newbooker.com", "u113727626.ct.sendgrid.net", "u118250677.ct.sendgrid.net", "domain.onedrive-live-shared-folder-attachment-microsoft365.com", "www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "login-outlook365.yzz.me", "notifications.microsoft-ssl.com", "microsoftwordob.blogspot.com", "plugins.sugar-outlook.com", "microsoft365updates.com", "outlookmail.social", "office365licensingsupport.com", "microsoft365businessbasic.com", "microsoft.updata.net.cn", "onedrive.at-us.therelayservice.com", "outlook.verifytoken.com", "outlook.webaccess-alert.com", "microsoftjk.eu.org", "office365.rricrosoft-offices.org", "security.email-microsoft.com", "office365.internal-alerts.com", "reactivar-micr osoft-live.iceiy.com", "microsoft.citrix-sharing.com", "microsoft-alpha.vercel.app", "m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "www.m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "webmail.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "cpanel.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site", "aflryvbz.microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "rgnmsfve.mgsfpgkn.zyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.cbndbysw.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.vkpsourd.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.gttgvoej.microsoftonline-billing-verification-secured-help.134-209-251-140.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.167-71-169-104.cpanel.site", "account.microsoft.signin.resetting.password.21512121.dogsitters.ie", "admin.foroshgahma.com", "objectstorage.us-phoenix-1.oraclecloud.com", "microwindow-e9fvg7ahe0cxf6a6.z02.azurefd.net", "xn--smarktt-y0a.net", "scontitech.emlnk9.com", "scontitech.activehosted.com", "okmjoqzhle.klavontrix.com", "klavontrix.com", "uoowsdiftk.mivorantul.com", "app.naturekojamibaramet.cyou", "naturekojamibaramet.cyou", "businessexperience.cfd", "click.newbooker.com", "em.planetmaison.com", "url2830.planetmaison.com", "login.microsoftonline.rcm-portal.at", "login.microsoftonline.bamboohr.app", "login.m-microsoft.com", "copilot.m365cloud-microsoft.com", "outlookquarantinenotice.com", "hotmail666.com", "9l2v3vupv5.synerghylnksloads.cfd", "tgg5rqrdcb.synerghylnksloads.cfd", "ngjedt0xrv.promtateusachorloadscorp.sbs", "5txpm30dqe.krointechbillpaycheckingusalexingto.sbs", "base-hub-yw7q.p-xxorevv8.workers.dev", "security-awareness.microsoft365.studio", "outlook-notifications.com", "microsofth.com", "smartscreen.microsofth.com", "rewardsplatform.microsofth.com", "random.microsofth.com", "mp.microsofth.com", "learn.microsofth.com", "hostmaster.microsofth.com", "email.microsofth.com", "packaging.onedrive.business", "login.microsoftonline.xrb.okx.mybluehost.me", "mail.login.microsoftonline.xrb.okx.mybluehost.me", "microsoftsignin.azurewebsites.net", "outlookmails.de", "mail.outlookmails.de", "outlook-silk-nine.vercel.app", "jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "test.jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "msteamsjoinmeetinginvite.online", "msteamsjoinmeetinginvites.online", "msteamsmeetings.online", "download-outlook.com", "mylogin-microsoftonline.com", "onedrivesharepointopenspacepresentationdocuments832778328.autos", "onedrive-document-share.com", "microsofteamsetup.top", "microsoft365-app.com", "microsoft-365-user-auth-2-access-private-files.live", "outlooks.life", "outlookmc.com", "outlook-maill.com", "out1ook.vip", "onedrivedoc.net", "office365msangelacmcmahonsolicitormicrosoft.com", "microsoftrnail.com", "microsoftpdf.com", "microsoftonline.dog", "microsoft72000.com", "m-outlook.com", "hotmailmc.org", "outlookmc.org", "outlook-mall.com", "outlook-email.com", "outlook-account.com", "onedrive-doc.com", "microsoftconnectportal.com", "microsoft-en.live", "securite-microsoft.com", "outlookstart.shop", "outlook-serma.com", "microsofts.pro", "microsoftonline-ms.com", "microsoftaideveloper.com", "microsoft364.org", "sync-microsoft.online", "sarahspledgerlakecamp-hotmail.com", "outlookledger.com", "outlooklandscapes.info", "outlookdemo.info", "onedrivetigerp.click", "onedrive-docs.com", "microsoftwera.com", "microsoftrecover.com", "microsoft-mentors.com", "microsoft-auth.online", "galilea-microsoft.com", "360behavioralhealth-microsoft.com", "televisaunivision-onedrive.com", "outlooksync.cfd", "outex-money-outlook.sbs", "onedrivevault.com", "microsoftwarcraft.com", "microsoftsovereigncloud.com", "microsoftperception.com", "microsoftonline-live.com", "microsoftnline-p.net", "microsoftbookingz.top", "microsoftbookingz.com", "microsoft365.studio", "microsoft-support.help", "firewall-onedrive.com", "outlookicon.com", "outlookbot.com", "outlookanalysis.com", "office365accs.com", "microsoftonlinesecurity.shop", "microsoft364.net", "microsoft-tems.com", "microsoft-sap.com", "view-stmt.uprevia.com", "outlook-8.onrender.com", "outlook.accountonline-officeportal.lunarvelvetshell.org", "black-friday-angebote.yann-docs-0112600.workers.dev", "cgfcbftdsf-microsoft-auth-portal.static.hf.space", "ffncthyhhdd-skema-security-portal.static.hf.space", "dfgfgg-skemavision-sparkles.static.hf.space", "67gsf00.3utilities.com", "gmxe3s.studiview.vu", "app.totalesafety.com", "armantejaratmoghadam.ir", "damane.cloud", "yukazimani.com", "chouests.com", "azure-microsoft-account-securitusa.clicketcloud.com", "microsoftaccountverification.validations.repl.co", "auth-outlook-microsoft-account-com-000000000000-redi.s3.ap-northeast-2.amazonaws.com", "workportalsso.com", "ssoeventportal.com", "ssomeetingportal.com", "claudewebinnar.com", "gle-access-eventregister.icu", "passkeyhelpdesk.com", "secure-passkey.com", "add-passkey.com", "salondawajine-onedrive.com", "outlookbiotechnology.com", "office365-upload.click", "microsoftupdateonline.com", "microsoftindiamarketing.com", "microsoft365-notification.com", "microsoft-organization.com", "gata-hotmail.com", "outlookpunjab.com", "onedrivesolutions.com", "onedrivemultipleportraitsshared.com", "microsoftservis.site", "microsoftiletisim.site", "microsoftauth.live", "microsoft-auth-verification.com", "micr0soft.work", "hotmail24.com", "attachment-outlook.com", "outlkook-mail-protection-microsoftau.com", "oss-microsoft.com", "onedrivemainfiledocument.com", "onedrivelogin.sbs", "onedrive-docshare.net", "sharedfile-onedrive.com", "secure-0utlookportal.cloud", "protection-account-microsoft.com", "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com", "microsoftspros.com", "microsofts.org", "micr0soft0365.com", "hotmail2012.com", "docsecur-outlook.tech", "account-security-microsoft.com", "seguranca-microsoft.com", "outlookinloggen.com", "outlookdatestamper.com", "office365.casa", "microsoftoutlookca.com", "microsoftonline-account.com", "microsofte.org", "protection-microsoft.com", "outlooklane.net", "onedrivexzy.cfd", "onedrive-securefile.com", "onedrive-securedocs.com", "onedrive-docs.net", "office365network.com", "office365.nexus", "microsoftspro.com", "microsoftes.com", "microsoft-secure-auth.com", "microsoft-login.dev", "iexplore-microsoft.com", "account-protection-microsoft.com", "account-microsoft.com", "teams-microsoft.com", "sustainability-outlook.com", "procurement-outlook.com", "manufacturing-outlook.com", "outlookworks.digital", "outlookproxy.com", "outlookpoint.digital", "outlookloop.digital", "outlooklane.digital", "outlooklane.com", "office365-app.com", "microsofttoken.org", "microsoftpaint.org", "microsoft-tr.xyz", "microsoft-tr.com", "update-microsoft.help", "shimmick-onedrive.com", "outlooksucksfr.org", "outlookreader.com", "outlook-webmail.com", "outlook-login.com", "onedrivesupport.com", "onedrive-docshare.com", "office365slot.com", "microsoftdns.com", "microsoft-organizations.com", "microsoft-live-online.com", "microsoft-auth-check.com", "micros0ft.tel", "micr0soft.top", "hotmailcoo.com", "ai-outlook.com", "black-friday-angebote.s3.us-east-1.amazonaws.com", "universaltoken.cfd", "access-gate-knssk.b-cdn.net", "access-gate-vyii4.b-cdn.net", "portal-gate-z2vxn.b-cdn.net", "document-cloud.acrobatsadobe.com", "globusmedical.adobesign.com.de", "secure-link-c96a.amcobisolutions.workers.dev", "metro.yahoosign.com", "cisco.yahoosign.com", "nike.yahoosign.com", "porsche.yahoosign.com", "link.m365cloud-microsoft.com", "kora-office365.com", "login.microsoftspros.com", "loginw.microsoftspros.com", "loginlive.microsoftspros.com", "account.microsoftspros.com", "outlook.microsoftspros.com", "aadcdn.microsoftspros.com", "lgincdn.microsoftspros.com", "res.microsoftspros.com", "products.microsoftspros.com", "0nedrive2026docusign.info", "micrsoft-login.com", "myaccount-signin.com", "officeadmin2026.weebly.com", "swisstowerant.com", "neottdesign.com", "autheti.com", "displayresearchinc.org", "c2slogistics.online", "goucairen.com", "intumedias.com", "viraltruewealth.com", "industryspotlightreport.com", "excellcoatings.ca", "telesismgmt.com", "sonicweaversinc.com", "nysndigital.com", "hvacpik.com", "koenig-usa.com", "plymouthdentist.co", "office365mailsecurity.com", "authdocspro.com", "eventcalender-schedule.com", "logon.sharefileselfservices.cloud", "sso-services.com", "newcrowdcapital.com", "darnel.nl", "taskvault.nl", "horizoralabs.com", "trenix.nl", "ventoraco.com", "firmtix.com", "nextaragroup.app", "nexaragroups.com", "nexaragroups.in", "couglesrecycilng.mom", "162.120.17.69:8080", "service-microsoft-panel.observer", "outlookmsp.org", "office365-verify.top", "office365-login.top", "microsoftindia.org", "microsoftgy.com", "microsoftazurecloud.com", "microsoftagentur.com", "microsoft-support.cloud", "hotmail123.com", "0utlook.xyz", "cumminslogistic.kemalradio.com", "householdwares.co", "microsoft-telemetry.at", "teams.microsoftonline-sharepoint.online", "canada.com-microsoft-onedrive.ca", "m365-serviceauth.network", "microsoft.dropcloud.it", "microsoft.account.trustedentity.com", "microsoftuk.co", "ms-account.help", "myaccount.services", "hotmaal.sex", "ionos-outlook.firebaseapp.com", "microsoft-outlook-authen.df.r.appspot.com", "onedrive.xn--microsoftonlne-wlb.com", "onedrive-secure-office365.el.r.appspot.com", "onedrive.com.secure.login.ru.champteks.us", "one-drive.app", "sharepointconnect.online", "shareprint.club", "sharepoint8.com", "mesharepoint.com", "sharepointle.com", "sharepointin.com", "msteamssinvites.help", "microsoftteams.click", "microsoftteams-101.com", "teams-microsoft-online.com", "teams-microsoft-org-l-team-19-dgay3ry6nj9bc.glitch.me", "app-msteams.com.cn", "msn-azure-portal.firebaseapp.com", "msn-azure-portal.web.app", "365-azure.com", "wendralo-azure.life", "microsoftsupport.be", "click5.microsoftsupportcenter.digital", "microsoft-support.website", "wahat-ipp.sa-onedrive.com", "outlook.live", "uttarafoundationbd.microsoftlab.net", "360bh-microsoft.com", "360bh-microsoft.com", "concentra.mountmykey.com", "teams03eu.com", "teams06eu.com", "teams07eu.com", "teamsonline.co", "wallpaperartisan.co.id", "onedrive.new-projctdocz.cfd", "microosoft-teams.com", "microsof-teans.com", "microsoft-teans.com", "microsot-teams.com", "teams-micrsoft.com", "microsot-team.com", "msteams.pro", "team-outlook.com", "sidelight-microsoft.com", "secure-help-outlook.com", "outlookpros.com", "outlook-help.org", "onedrivelive.live", "onedrive365live.com", "office365professionals.com", "norply-microsoft.com", "non-microsoftcloudservice.com", "microsoft-turd.com", "mails-microsoft.com", "hotmai1.top", "onedrivememory.cloud", "microsoftword.cloud", "microsoftsecured.com", "microsoftmeshpack.com", "microsoftaccesshosting.com", "microsoftaccesshosing.com", "hotmailsignaz.com", "hotmailconnect.com", "ho7mail.icu", "booking-microsoft.com", "azure-microsoft.com", "sec-microsoft.com", "outlookguvenliktr.com", "outlookcare.org", "microsoftusa.com", "microsoft-securitycentre.com", "micr0s0ftteam1xol.com", "login-microsoft.cloud", "hotmaills.com", "enstar-onedrive.com", "download-now-microsoft.com", "cases-microsoft.com", "api-cdp-microsoft.win", "account-microsoftprotection.com", "ids1yqvhzc.sharedmsform.com", "sharedmsform.com", "securelogin.qimmxn.icu", "itencrypted.co", "durakdisplay.com", "lvborses.com", "nxinet.com", "inpersonevents.lvborses.com", "accesscode.innovizeltd.com", "innovizeltd.com", "cgi-oi.liveoakfarmsllc.net", "secure-docs.liveoakfarmsllc.net", "liveoakfarmsllc.net", "docusign.cepoffices.com", "cepoffices.co", "secure-file.centralhabitatge.com", "centralhabitatge.com", "secure-file-portal.com", "encryptedfolder.com", "securemailencryptit.com", "pdfxcloud.com", "ankportal.com", "itencrypted.co", "thenextplanet.cfd", "immersive.cfd", "planer7.online", "sessivesnet.us", "boltonmassachusetts.us", "uggsbootsoutletonlines.us", "powerlivings.com", "pilschip.com", "cmfbadminton.com", "adastraerrans.com", "jona-construction.com", "alliadesigns.co", "healthy39.co", "szwhtl.com", "antaiyimin.com", "durakdisplay.com", "kecifang.com", "travestiilan.com", "uouso.net", "liva-fit.com", "haoekang.com", "nngresearch.net", "albairaqllc.com", "nsboards.com", "lvborses.com", "opticaberl.com", "tardgvhse.com", "nctravelme.net", "nxinet.com", "ircjunx.com", "sucosos.com", "schunk-usa.com", "magna-ss.com", "mahogany-records.com", "patousducourtaou.com", "unitedkrew.com", "zakosta.info", "afkarperfumes.com", "wbconnecticut.net", "cncsinks.com", "zhifabiao.com", "szfeisi.com", "faxtronics.com", "coserflwang.com", "inetcities.net", "theaxisrpo.com", "zbxyom.com", "cfhlsmgs.com", "protectionwire.com", "media2memories.com", "spindleberryinns.co.uk", "support.microsoftonline-sharepoint.online", "tap.microsoftonline-auth.com", "microsoftupgrade.tech", "microsoft365mailreply.digital", "microsoft-vn.com", "microsoft-edge.top", "hotmails.tech", "hotmails.space", "hotmails.online", "micr0s0ft.xyz", "outlooksucks.xyz", "outlookaim.net", "microsoftcum.com", "hotmailstore.com", "centric-microsoftpractice.com", "beasleyallen-microsoft.com", "microsoft-login.online", "microsoft.authorised-support.com", "microsoftquarantine.authorised-support.com", "support.m365-microsoft.com", "reactivar-microsoft-365.iceiy.com", "go.outlooksmnail.top", "accountsloginreview.blob.core.windows.net", "qr9kjmfp46haur.z22.web.core.windows.net", "dr-director.com", "scopeview.cc", "login-hotmaii.com", "office365login-1f9d1.web.app", "web3.outlook1.cc", "mm-lasertechnik.lastingonlineexperiences.de", "nbpn.lastingonlineexperiences.de", "slotpastimaxwin50jt.online", "storage.googleapis.com", "s3.us-east-1.amazonaws.com", "lp.constantcontactpages.com", "office.com-access-sharepoint.com", "picis.net", "vinicious.picis.net", "verify.picis.net", "queeenspropertyservices.ca", "valoufroo.in.net", "2fa.valoufroo.in.net", "microsoft.o356.ee", "outlook-mailer.com", "verificarcuenta-micros0ft2026way.zya.me", "microsoft0117.vercel.app", "creyt.cl", "alliadesigns.com", "itencrypted.com", "form-viva.site", "yzhrope.com", "travelzens.com", "glamourevive.com", "lcscenter.com", "planer7.com", "householdwares.com", "healthy39.com", "nngresearch.com", "cepoffices.com", "microsoft-teams-web.com", "microsoft-webteams.com", "microsoft-teams-online.com", "microsoft-online.gr", "site.com-microsoftonline-ondrive.ca", "mail.com-onedrive-folder.com", "site.com-onedrive-folder.com", "usdt.hotmail666.com", "api.hotmail666.com", "hotmail-two.vercel.app"]);
+let FakeMsHosts = dynamic(["outlook-live365.github.io", "hawkinsinc.microsoft-alerts.org", "outagerestored.sbs", "outagefixed.sbs", "moments-notice.com", "em4493.moments-notice.com", "planetmaison.com", "em.newbooker.com", "url.newbooker.com", "u113727626.ct.sendgrid.net", "u118250677.ct.sendgrid.net", "domain.onedrive-live-shared-folder-attachment-microsoft365.com", "www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "login-outlook365.yzz.me", "notifications.microsoft-ssl.com", "microsoftwordob.blogspot.com", "plugins.sugar-outlook.com", "microsoft365updates.com", "outlookmail.social", "office365licensingsupport.com", "microsoft365businessbasic.com", "microsoft.updata.net.cn", "onedrive.at-us.therelayservice.com", "outlook.verifytoken.com", "outlook.webaccess-alert.com", "microsoftjk.eu.org", "office365.rricrosoft-offices.org", "security.email-microsoft.com", "office365.internal-alerts.com", "reactivar-micr osoft-live.iceiy.com", "microsoft.citrix-sharing.com", "microsoft-alpha.vercel.app", "m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "www.m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site", "webmail.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "cpanel.login-microsoft-update-billing-online-secure-mainapp.20-14-89-105.cpanel.site", "www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site", "aflryvbz.microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "microsoftonline-billing-verification-secured-help.52-234-33-034.cpanel.site", "rgnmsfve.mgsfpgkn.zyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.cbndbysw.login.microsoftonline-billing-verification-secured-help.03-129-34-049.cpanel.site", "www.vkpsourd.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site", "www.gttgvoej.microsoftonline-billing-verification-secured-help.134-209-251-140.cpanel.site", "www.login.microsoftonline-billing-verification-secured-help.167-71-169-104.cpanel.site", "account.microsoft.signin.resetting.password.21512121.dogsitters.ie", "admin.foroshgahma.com", "objectstorage.us-phoenix-1.oraclecloud.com", "microwindow-e9fvg7ahe0cxf6a6.z02.azurefd.net", "xn--smarktt-y0a.net", "scontitech.emlnk9.com", "scontitech.activehosted.com", "okmjoqzhle.klavontrix.com", "klavontrix.com", "uoowsdiftk.mivorantul.com", "app.naturekojamibaramet.cyou", "naturekojamibaramet.cyou", "businessexperience.cfd", "click.newbooker.com", "em.planetmaison.com", "url2830.planetmaison.com", "login.microsoftonline.rcm-portal.at", "login.microsoftonline.bamboohr.app", "login.m-microsoft.com", "copilot.m365cloud-microsoft.com", "outlookquarantinenotice.com", "hotmail666.com", "9l2v3vupv5.synerghylnksloads.cfd", "tgg5rqrdcb.synerghylnksloads.cfd", "ngjedt0xrv.promtateusachorloadscorp.sbs", "5txpm30dqe.krointechbillpaycheckingusalexingto.sbs", "base-hub-yw7q.p-xxorevv8.workers.dev", "security-awareness.microsoft365.studio", "outlook-notifications.com", "microsofth.com", "smartscreen.microsofth.com", "rewardsplatform.microsofth.com", "random.microsofth.com", "mp.microsofth.com", "learn.microsofth.com", "hostmaster.microsofth.com", "email.microsofth.com", "packaging.onedrive.business", "login.microsoftonline.xrb.okx.mybluehost.me", "mail.login.microsoftonline.xrb.okx.mybluehost.me", "microsoftsignin.azurewebsites.net", "outlookmails.de", "mail.outlookmails.de", "outlook-silk-nine.vercel.app", "jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "test.jsqnjzyg.login.microsoftonline-billing-verification-secured-help.161-35-102-243.cpanel.site", "msteamsjoinmeetinginvite.online", "msteamsjoinmeetinginvites.online", "msteamsmeetings.online", "download-outlook.com", "mylogin-microsoftonline.com", "onedrivesharepointopenspacepresentationdocuments832778328.autos", "onedrive-document-share.com", "microsofteamsetup.top", "microsoft365-app.com", "microsoft-365-user-auth-2-access-private-files.live", "outlooks.life", "outlookmc.com", "outlook-maill.com", "out1ook.vip", "onedrivedoc.net", "office365msangelacmcmahonsolicitormicrosoft.com", "microsoftrnail.com", "microsoftpdf.com", "microsoftonline.dog", "microsoft72000.com", "m-outlook.com", "hotmailmc.org", "outlookmc.org", "outlook-mall.com", "outlook-email.com", "outlook-account.com", "onedrive-doc.com", "microsoftconnectportal.com", "microsoft-en.live", "securite-microsoft.com", "outlookstart.shop", "outlook-serma.com", "microsofts.pro", "microsoftonline-ms.com", "microsoftaideveloper.com", "microsoft364.org", "sync-microsoft.online", "sarahspledgerlakecamp-hotmail.com", "outlookledger.com", "outlooklandscapes.info", "outlookdemo.info", "onedrivetigerp.click", "onedrive-docs.com", "microsoftwera.com", "microsoftrecover.com", "microsoft-mentors.com", "microsoft-auth.online", "galilea-microsoft.com", "360behavioralhealth-microsoft.com", "televisaunivision-onedrive.com", "outlooksync.cfd", "outex-money-outlook.sbs", "onedrivevault.com", "microsoftwarcraft.com", "microsoftsovereigncloud.com", "microsoftperception.com", "microsoftonline-live.com", "microsoftnline-p.net", "microsoftbookingz.top", "microsoftbookingz.com", "microsoft365.studio", "microsoft-support.help", "firewall-onedrive.com", "outlookicon.com", "outlookbot.com", "outlookanalysis.com", "office365accs.com", "microsoftonlinesecurity.shop", "microsoft364.net", "microsoft-tems.com", "microsoft-sap.com", "view-stmt.uprevia.com", "outlook-8.onrender.com", "outlook.accountonline-officeportal.lunarvelvetshell.org", "black-friday-angebote.yann-docs-0112600.workers.dev", "cgfcbftdsf-microsoft-auth-portal.static.hf.space", "ffncthyhhdd-skema-security-portal.static.hf.space", "dfgfgg-skemavision-sparkles.static.hf.space", "67gsf00.3utilities.com", "gmxe3s.studiview.vu", "app.totalesafety.com", "armantejaratmoghadam.ir", "damane.cloud", "yukazimani.com", "chouests.com", "azure-microsoft-account-securitusa.clicketcloud.com", "microsoftaccountverification.validations.repl.co", "auth-outlook-microsoft-account-com-000000000000-redi.s3.ap-northeast-2.amazonaws.com", "workportalsso.com", "ssoeventportal.com", "ssomeetingportal.com", "claudewebinnar.com", "gle-access-eventregister.icu", "passkeyhelpdesk.com", "secure-passkey.com", "add-passkey.com", "salondawajine-onedrive.com", "outlookbiotechnology.com", "office365-upload.click", "microsoftupdateonline.com", "microsoftindiamarketing.com", "microsoft365-notification.com", "microsoft-organization.com", "gata-hotmail.com", "outlookpunjab.com", "onedrivesolutions.com", "onedrivemultipleportraitsshared.com", "microsoftservis.site", "microsoftiletisim.site", "microsoftauth.live", "microsoft-auth-verification.com", "micr0soft.work", "hotmail24.com", "attachment-outlook.com", "outlkook-mail-protection-microsoftau.com", "oss-microsoft.com", "onedrivemainfiledocument.com", "onedrivelogin.sbs", "onedrive-docshare.net", "sharedfile-onedrive.com", "secure-0utlookportal.cloud", "protection-account-microsoft.com", "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com", "microsoftspros.com", "microsofts.org", "micr0soft0365.com", "hotmail2012.com", "docsecur-outlook.tech", "account-security-microsoft.com", "seguranca-microsoft.com", "outlookinloggen.com", "outlookdatestamper.com", "office365.casa", "microsoftoutlookca.com", "microsoftonline-account.com", "microsofte.org", "protection-microsoft.com", "outlooklane.net", "onedrivexzy.cfd", "onedrive-securefile.com", "onedrive-securedocs.com", "onedrive-docs.net", "office365network.com", "office365.nexus", "microsoftspro.com", "microsoftes.com", "microsoft-secure-auth.com", "microsoft-login.dev", "iexplore-microsoft.com", "account-protection-microsoft.com", "account-microsoft.com", "teams-microsoft.com", "sustainability-outlook.com", "procurement-outlook.com", "manufacturing-outlook.com", "outlookworks.digital", "outlookproxy.com", "outlookpoint.digital", "outlookloop.digital", "outlooklane.digital", "outlooklane.com", "office365-app.com", "microsofttoken.org", "microsoftpaint.org", "microsoft-tr.xyz", "microsoft-tr.com", "update-microsoft.help", "shimmick-onedrive.com", "outlooksucksfr.org", "outlookreader.com", "outlook-webmail.com", "outlook-login.com", "onedrivesupport.com", "onedrive-docshare.com", "office365slot.com", "microsoftdns.com", "microsoft-organizations.com", "microsoft-live-online.com", "microsoft-auth-check.com", "micros0ft.tel", "micr0soft.top", "hotmailcoo.com", "ai-outlook.com", "black-friday-angebote.s3.us-east-1.amazonaws.com", "universaltoken.cfd", "access-gate-knssk.b-cdn.net", "access-gate-vyii4.b-cdn.net", "portal-gate-z2vxn.b-cdn.net", "document-cloud.acrobatsadobe.com", "globusmedical.adobesign.com.de", "secure-link-c96a.amcobisolutions.workers.dev", "metro.yahoosign.com", "cisco.yahoosign.com", "nike.yahoosign.com", "porsche.yahoosign.com", "link.m365cloud-microsoft.com", "kora-office365.com", "login.microsoftspros.com", "loginw.microsoftspros.com", "loginlive.microsoftspros.com", "account.microsoftspros.com", "outlook.microsoftspros.com", "aadcdn.microsoftspros.com", "lgincdn.microsoftspros.com", "res.microsoftspros.com", "products.microsoftspros.com", "0nedrive2026docusign.info", "micrsoft-login.com", "myaccount-signin.com", "officeadmin2026.weebly.com", "swisstowerant.com", "neottdesign.com", "autheti.com", "displayresearchinc.org", "c2slogistics.online", "goucairen.com", "intumedias.com", "viraltruewealth.com", "industryspotlightreport.com", "excellcoatings.ca", "telesismgmt.com", "sonicweaversinc.com", "nysndigital.com", "hvacpik.com", "koenig-usa.com", "plymouthdentist.co", "office365mailsecurity.com", "authdocspro.com", "eventcalender-schedule.com", "logon.sharefileselfservices.cloud", "sso-services.com", "newcrowdcapital.com", "darnel.nl", "taskvault.nl", "horizoralabs.com", "trenix.nl", "ventoraco.com", "firmtix.com", "nextaragroup.app", "nexaragroups.com", "nexaragroups.in", "couglesrecycilng.mom", "162.120.17.69:8080", "service-microsoft-panel.observer", "outlookmsp.org", "office365-verify.top", "office365-login.top", "microsoftindia.org", "microsoftgy.com", "microsoftazurecloud.com", "microsoftagentur.com", "microsoft-support.cloud", "hotmail123.com", "0utlook.xyz", "cumminslogistic.kemalradio.com", "householdwares.co", "microsoft-telemetry.at", "teams.microsoftonline-sharepoint.online", "canada.com-microsoft-onedrive.ca", "m365-serviceauth.network", "microsoft.dropcloud.it", "microsoft.account.trustedentity.com", "microsoftuk.co", "ms-account.help", "myaccount.services", "hotmaal.sex", "ionos-outlook.firebaseapp.com", "microsoft-outlook-authen.df.r.appspot.com", "onedrive.xn--microsoftonlne-wlb.com", "onedrive-secure-office365.el.r.appspot.com", "onedrive.com.secure.login.ru.champteks.us", "one-drive.app", "sharepointconnect.online", "shareprint.club", "sharepoint8.com", "mesharepoint.com", "sharepointle.com", "sharepointin.com", "msteamssinvites.help", "microsoftteams.click", "microsoftteams-101.com", "teams-microsoft-online.com", "teams-microsoft-org-l-team-19-dgay3ry6nj9bc.glitch.me", "app-msteams.com.cn", "msn-azure-portal.firebaseapp.com", "msn-azure-portal.web.app", "365-azure.com", "wendralo-azure.life", "microsoftsupport.be", "click5.microsoftsupportcenter.digital", "microsoft-support.website", "wahat-ipp.sa-onedrive.com", "outlook.live", "uttarafoundationbd.microsoftlab.net", "360bh-microsoft.com", "360bh-microsoft.com", "concentra.mountmykey.com", "teams03eu.com", "teams06eu.com", "teams07eu.com", "teamsonline.co", "wallpaperartisan.co.id", "onedrive.new-projctdocz.cfd", "microosoft-teams.com", "microsof-teans.com", "microsoft-teans.com", "microsot-teams.com", "teams-micrsoft.com", "microsot-team.com", "msteams.pro", "team-outlook.com", "sidelight-microsoft.com", "secure-help-outlook.com", "outlookpros.com", "outlook-help.org", "onedrivelive.live", "onedrive365live.com", "office365professionals.com", "norply-microsoft.com", "non-microsoftcloudservice.com", "microsoft-turd.com", "mails-microsoft.com", "hotmai1.top", "onedrivememory.cloud", "microsoftword.cloud", "microsoftsecured.com", "microsoftmeshpack.com", "microsoftaccesshosting.com", "microsoftaccesshosing.com", "hotmailsignaz.com", "hotmailconnect.com", "ho7mail.icu", "booking-microsoft.com", "azure-microsoft.com", "sec-microsoft.com", "outlookguvenliktr.com", "outlookcare.org", "microsoftusa.com", "microsoft-securitycentre.com", "micr0s0ftteam1xol.com", "login-microsoft.cloud", "hotmaills.com", "enstar-onedrive.com", "download-now-microsoft.com", "cases-microsoft.com", "api-cdp-microsoft.win", "account-microsoftprotection.com", "ids1yqvhzc.sharedmsform.com", "sharedmsform.com", "securelogin.qimmxn.icu", "itencrypted.co", "durakdisplay.com", "lvborses.com", "nxinet.com", "inpersonevents.lvborses.com", "accesscode.innovizeltd.com", "innovizeltd.com", "cgi-oi.liveoakfarmsllc.net", "secure-docs.liveoakfarmsllc.net", "liveoakfarmsllc.net", "docusign.cepoffices.com", "cepoffices.co", "secure-file.centralhabitatge.com", "centralhabitatge.com", "secure-file-portal.com", "encryptedfolder.com", "securemailencryptit.com", "pdfxcloud.com", "ankportal.com", "itencrypted.co", "thenextplanet.cfd", "immersive.cfd", "planer7.online", "sessivesnet.us", "boltonmassachusetts.us", "uggsbootsoutletonlines.us", "powerlivings.com", "pilschip.com", "cmfbadminton.com", "adastraerrans.com", "jona-construction.com", "alliadesigns.co", "healthy39.co", "szwhtl.com", "antaiyimin.com", "durakdisplay.com", "kecifang.com", "travestiilan.com", "uouso.net", "liva-fit.com", "haoekang.com", "nngresearch.net", "albairaqllc.com", "nsboards.com", "lvborses.com", "opticaberl.com", "tardgvhse.com", "nctravelme.net", "nxinet.com", "ircjunx.com", "sucosos.com", "schunk-usa.com", "magna-ss.com", "mahogany-records.com", "patousducourtaou.com", "unitedkrew.com", "zakosta.info", "afkarperfumes.com", "wbconnecticut.net", "cncsinks.com", "zhifabiao.com", "szfeisi.com", "faxtronics.com", "coserflwang.com", "inetcities.net", "theaxisrpo.com", "zbxyom.com", "cfhlsmgs.com", "protectionwire.com", "media2memories.com", "spindleberryinns.co.uk", "support.microsoftonline-sharepoint.online", "tap.microsoftonline-auth.com", "microsoftupgrade.tech", "microsoft365mailreply.digital", "microsoft-vn.com", "microsoft-edge.top", "hotmails.tech", "hotmails.space", "hotmails.online", "micr0s0ft.xyz", "outlooksucks.xyz", "outlookaim.net", "microsoftcum.com", "hotmailstore.com", "centric-microsoftpractice.com", "beasleyallen-microsoft.com", "microsoft-login.online", "microsoft.authorised-support.com", "microsoftquarantine.authorised-support.com", "support.m365-microsoft.com", "reactivar-microsoft-365.iceiy.com", "go.outlooksmnail.top", "accountsloginreview.blob.core.windows.net", "qr9kjmfp46haur.z22.web.core.windows.net", "dr-director.com", "scopeview.cc", "login-hotmaii.com", "office365login-1f9d1.web.app", "web3.outlook1.cc", "mm-lasertechnik.lastingonlineexperiences.de", "nbpn.lastingonlineexperiences.de", "slotpastimaxwin50jt.online", "storage.googleapis.com", "s3.us-east-1.amazonaws.com", "lp.constantcontactpages.com", "office.com-access-sharepoint.com", "picis.net", "vinicious.picis.net", "verify.picis.net", "queeenspropertyservices.ca", "valoufroo.in.net", "2fa.valoufroo.in.net", "microsoft.o356.ee", "outlook-mailer.com", "verificarcuenta-micros0ft2026way.zya.me", "microsoft0117.vercel.app", "creyt.cl", "alliadesigns.com", "itencrypted.com", "form-viva.site", "yzhrope.com", "travelzens.com", "glamourevive.com", "lcscenter.com", "planer7.com", "householdwares.com", "healthy39.com", "nngresearch.com", "cepoffices.com", "microsoft-teams-web.com", "microsoft-webteams.com", "microsoft-teams-online.com", "microsoft-online.gr", "site.com-microsoftonline-ondrive.ca", "mail.com-onedrive-folder.com", "site.com-onedrive-folder.com", "usdt.hotmail666.com", "api.hotmail666.com", "hotmail-two.vercel.app", "microsoft-serverinfra.com", "microsoft-cloudplatform.com", "help-microsoftonline.com", "microsoftonlne.com", "microsoftonline.site", "micr0soft.app", "microsofttec.com", "outlooksupport.services", "outlookreading.com", "outlookaim.com", "outlook67.shop", "review-microsoftonline.com", "smtp-microsoft.live", "msdefender-microsoft.com", "msdefender-microsoft.org", "msdefender-microsoft.info", "msdefender-microsoft.store", "microsoft-safety.help", "microsoft-service-center.online", "microsoft-cloudinfra.com", "microsoft-cloudresources.com", "microsoft-computeservices.com", "microsoft-virtualservers.com", "microsoft-virtualcompute.com", "microsoft-vpshosting.com", "microsoft-iis.com", "microsoftapp.xyz", "microsoft.baby", "ai-office365.com", "account-outlook.com", "outlook-ai.com", "outlookcorp.net", "outlookaide.com", "outlook66.shop", "outlook12.shop", "teams-microsoft.app", "rados-onedrive.com", "climateexperts-onedrive.com", "outlookmsn.com", "outlookinvest.top", "outlookinvest.online", "outlook-891200.com", "891200-outlook.com", "microsoftlogin.online", "microsoftepro.com", "microsoftthuum.com", "personal-outlook.com", "get-outlook.com", "office365securedmssg.com", "office365guys.com", "microsoftinstamessenger.live", "micr0soft.bid", "micr0s0ftnlline365.com", "azure-microsoftonline.com", "hotmaillove.com", "outlookmcp.com"]);
 DeviceNetworkEvents
 | where RemoteUrl has_any (FakeMsHosts) or RemoteDomain in~ (FakeMsHosts)
 | project Timestamp, DeviceName, InitiatingProcessAccountUpn, RemoteUrl, RemoteIP
