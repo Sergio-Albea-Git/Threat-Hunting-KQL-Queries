@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "entries": [
     {
@@ -18,19 +18,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/",
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-15",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0955",
-      "url": "https://hawkinsinc.microsoft-alerts.org",
-      "domain": "hawkinsinc.microsoft-alerts.org",
-      "brand": "Microsoft 365",
-      "technique": "Targeted subdomain-per-victim phishing (victim org name prefixed to attacker-owned 'microsoft-alerts' domain)",
-      "detection": "Hunt for DNS/proxy requests where your own company name appears as a label on a non-Microsoft registrable domain containing 'microsoft'",
-      "source": "Google Safe Browsing (via phishunt)",
-      "source_url": "https://phishunt.io/suspicious/microsoft/",
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
       "status": "active"
     },
     {
