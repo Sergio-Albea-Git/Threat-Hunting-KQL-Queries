@@ -4,126 +4,9 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "entries": [
-    {
-      "id": "mfs-0960",
-      "url": "https://outagerestored.sbs/topics_pxyk/themelist0.html",
-      "domain": "outagerestored.sbs",
-      "brand": "Microsoft 365",
-      "technique": "Credential-phishing landing page behind a fake 'Microsoft 365 service health / outage restored' lure citing real incident EX1550543",
-      "detection": "Alert on any outbound HTTP to *.sbs hosts with URI path matching /topics_*/themelist0.html; hunt mail for subjects 'Outage – <token>' or 'Restore — 4 messages'",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0961",
-      "url": "https://outagefixed.sbs",
-      "domain": "outagefixed.sbs",
-      "brand": "Microsoft 365",
-      "technique": "Sibling landing domain in the same M365-outage credential-phishing kit (themelist0.html pattern)",
-      "detection": "Block newly registered .sbs domains containing 'outage'; correlate first-seen DNS with mail click events referencing EX1550543",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0962",
-      "url": "https://moments-notice.com",
-      "domain": "moments-notice.com",
-      "brand": "Microsoft 365",
-      "technique": "Sender/lure domain impersonating Microsoft 365 Service Health notifications",
-      "detection": "Hunt message trace for P1/P2 sender domain moments-notice.com with display names ending 'Outage Notification' or 'Service Health'",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0963",
-      "url": "https://em4493.moments-notice.com",
-      "domain": "em4493.moments-notice.com",
-      "brand": "Microsoft 365",
-      "technique": "ESP click-tracking subdomain redirecting to the fake Microsoft sign-in page",
-      "detection": "Flag em####.* tracking subdomains on non-corporate sending domains in proxy logs",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0964",
-      "url": "https://planetmaison.com",
-      "domain": "planetmaison.com",
-      "brand": "Microsoft 365",
-      "technique": "Compromised/abused sender domain for the Microsoft 365 outage credential-phishing wave",
-      "detection": "Block at mail gateway and search for inbound mail citing incident ID EX1550543",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0965",
-      "url": "https://em.newbooker.com",
-      "domain": "em.newbooker.com",
-      "brand": "Microsoft 365",
-      "technique": "Open-redirect / click-tracking hop in the Microsoft 365 outage phishing chain",
-      "detection": "Proxy rule: any newbooker.com subdomain request following an inbound 'Outage' email click",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0966",
-      "url": "https://url.newbooker.com",
-      "domain": "url.newbooker.com",
-      "brand": "Microsoft 365",
-      "technique": "Redirector hostname delivering victims to the fake Microsoft credential page",
-      "detection": "Match URL hosts url*.newbooker.com; recipient-specific paths under /ls/click",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0967",
-      "url": "https://u113727626.ct.sendgrid.net/ls/click",
-      "domain": "u113727626.ct.sendgrid.net",
-      "brand": "Microsoft 365",
-      "technique": "Abused SendGrid click-tracker fronting the Microsoft 365 outage credential-harvest page",
-      "detection": "Hunt ct.sendgrid.net /ls/click events whose downstream host is reallifeaccounting.com or *.sbs",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
-      "id": "mfs-0968",
-      "url": "https://u118250677.ct.sendgrid.net/ls/click",
-      "domain": "u118250677.ct.sendgrid.net",
-      "brand": "Microsoft 365",
-      "technique": "Abused SendGrid click-tracker in the same Microsoft 365 service-health lure campaign",
-      "detection": "Alert on SendGrid subuser IDs u1182506xx/u1137276xx appearing in inbound Microsoft-branded mail",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
     {
       "id": "mfs-0969",
       "url": "https://domain.onedrive-live-shared-folder-attachment-microsoft365.com",
@@ -603,19 +486,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1006",
-      "url": "https://objectstorage.us-phoenix-1.oraclecloud.com/n/axganqadk0hk/b/bucket-20261109-1305/o/index1880353.htm",
-      "domain": "objectstorage.us-phoenix-1.oraclecloud.com",
-      "brand": "Microsoft 365",
-      "technique": "Microsoft 365 outage (incident EX1550543) lure — credential page hosted in an attacker-controlled Oracle Cloud object-storage bucket, reached via SendGrid click-tracking redirect",
-      "detection": "Alert on Oracle Cloud objectstorage URLs ending in .htm/.html from email links; pivot on bucket namespace 'axganqadk0hk' and bucket name pattern 'bucket-YYYYMMDD-HHMM'",
-      "source": "Cofense Intelligence (Flash Alert ATR 426633)",
-      "source_url": "https://cofense.com/blog/flash-alert-weaponizing-the-november-2026-microsoft-outage",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
       "status": "active"
     },
     {
@@ -4324,19 +4194,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-1338",
-      "url": "http://162.120.17.69:8080",
-      "domain": "162.120.17.69:8080",
-      "brand": "Microsoft 365",
-      "technique": "Bare-IP redirector in the Microsoft 365 outage (incident EX1550543) credential-phishing chain",
-      "detection": "Block HTTP to bare IPs on non-standard ports (8080) from mail-click traffic; pair with SendGrid click-tracking referrers",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "active"
-    },
-    {
       "id": "mfs-1339",
       "url": "https://service-microsoft-panel.observer",
       "domain": "service-microsoft-panel.observer",
@@ -5192,19 +5049,6 @@
       "source_url": "https://x.com/_SEAL_Org/status/2122798547468730503",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1448",
-      "url": "http://msteams.pro",
-      "domain": "msteams.pro",
-      "brand": "Microsoft Teams",
-      "technique": "Brand-abbreviation squat ('msteams') on .pro used for Teams sign-in/meeting lures",
-      "detection": "Block 'msteams*' labels on all TLDs except microsoft.com-owned; sandbox-confirmed by ANY.RUN",
-      "source": "ANY.RUN (@anyrun_app via TweetFeed)",
-      "source_url": "https://x.com/anyrun_app/status/2122344367528493434",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
       "status": "active"
     },
     {
