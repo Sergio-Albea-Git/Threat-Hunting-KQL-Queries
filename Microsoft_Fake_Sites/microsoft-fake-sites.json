@@ -8222,6 +8222,58 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "status": "active"
+    },
+    {
+      "id": "mfs-1878",
+      "url": "https://m365.cloud.microsoft.go.fivestarpf.com",
+      "domain": "m365.cloud.microsoft.go.fivestarpf.com",
+      "brand": "Microsoft 365 (Copilot)",
+      "technique": "Subdomain-spoof FQDN embedding 'cloud.microsoft' as labels under attacker root (fivestarpf.com); pixel-copy of the M365 Copilot landing page with a fake Sign in button",
+      "detection": "Alert on DNS/proxy FQDNs where a label chain contains 'microsoft'/'cloud.microsoft'/'m365' but the registrable domain is not microsoft.com/microsoftonline.com — parse eTLD+1, not substring",
+      "source": "OpenPhish / PhishDestroy / Phishunt / Google Safe Browsing",
+      "source_url": "https://phishdestroy.io/domain/m365.cloud.microsoft.go.fivestarpf.com/",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1879",
+      "url": "https://247988microsoft.com",
+      "domain": "247988microsoft.com",
+      "brand": "Microsoft",
+      "technique": "Combosquat — random numeric prefix concatenated to the brand string, newly registered and immediately serving a Microsoft-branded credential page",
+      "detection": "Regex newly-observed domains for /^[0-9]{4,8}(microsoft|outlook|office365)\\./ in CT-log and passive-DNS feeds; age < 7 days + brand keyword = block",
+      "source": "PhishDestroy (urlscan verdict 89, VT 5/92)",
+      "source_url": "https://phishdestroy.io/domain/247988microsoft.com/",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1880",
+      "url": "https://login.365haodeng.com",
+      "domain": "login.365haodeng.com",
+      "brand": "Microsoft 365",
+      "technique": "Typosquat/combosquat on a Gname-registered throwaway root, credential page served from a 'login.' subdomain",
+      "detection": "Hunt for hostnames starting 'login.' on domains containing '365'/'m365' that are not Microsoft-owned; VT 13/92 at time of report",
+      "source": "PhishDestroy (evidence score 89/100, critical)",
+      "source_url": "https://phishdestroy.io/domain/login.365haodeng.com/",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1881",
+      "url": "https://ms-onedrive-online.wasmer.app",
+      "domain": "ms-onedrive-online.wasmer.app",
+      "brand": "Microsoft OneDrive",
+      "technique": "Free app-hosting abuse (Wasmer Edge) with brand keywords in the subdomain; OneDrive document-share lure fronting a Microsoft sign-in harvest",
+      "detection": "Block/alert on *.wasmer.app subdomains containing ms-/microsoft/onedrive/sharepoint/office tokens — same pattern already seen on vercel.app, hf.space and workers.dev",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/ms-onedrive-online.wasmer.app/",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active"
     }
   ]
 }
