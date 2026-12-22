@@ -8001,6 +8001,58 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "status": "active"
+    },
+    {
+      "id": "mfs-1882",
+      "url": "https://login.microsoft.flyingnepal.com",
+      "domain": "login.microsoft.flyingnepal.com",
+      "brand": "Microsoft 365",
+      "technique": "Subdomain impersonation — 'login.microsoft' prefixed onto an abused third-party domain to mimic login.microsoftonline.com",
+      "detection": "Alert on any DNS/proxy request where the leftmost labels are 'login.microsoft*' but the registrable domain is not microsoft.com/microsoftonline.com",
+      "source": "Phishunt",
+      "source_url": "https://phishunt.io/suspicious/microsoft/",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1883",
+      "url": "https://documentviewonline.com/pr1vat3/invitation/office365.php",
+      "domain": "documentviewonline.com",
+      "brand": "Microsoft Office 365",
+      "technique": "Document-share lure hosting a PHP Office 365 credential-harvest kit under a leetspeak /pr1vat3/ staging path",
+      "detection": "Hunt proxy logs for URI paths containing 'office365.php' or '/pr1vat3/invitation/'; flag any .php endpoint rendering an O365 sign-in form",
+      "source": "Phishunt",
+      "source_url": "https://phishunt.io/suspicious/microsoft/",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1884",
+      "url": "https://login.championconstractors.com",
+      "domain": "login.championconstractors.com",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "OAuth device-code phishing (DarkApex AI-assisted kit) proxying victims to login.microsoftonline.com/common/oauth2/deviceauth",
+      "detection": "Flag successful Entra ID sign-ins with authenticationProtocol 'deviceCode' or transferMethod 'deviceCodeFlow', especially to Microsoft Authentication Broker AppId 29d9ed98-a469-4536-ade2-f981bc1d605e",
+      "source": "Threadlinqs Intelligence (DarkApex)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-8649",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1885",
+      "url": "https://m365-uni-jena.de",
+      "domain": "m365-uni-jena.de",
+      "brand": "Microsoft Outlook Web App / M365",
+      "technique": "Typosquat of a university M365 tenant serving a German-language OWA clone for credential capture",
+      "detection": "Watch for newly registered 'm365-<org>' / 'm365-<university>' .de domains resolving outside Microsoft ASNs; alert on OWA-styled pages off-tenant",
+      "source": "PhishDestroy / OpenPhish / urlscan",
+      "source_url": "https://phishdestroy.io/domain/m365-uni-jena.de/",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "status": "active"
     }
   ]
 }
