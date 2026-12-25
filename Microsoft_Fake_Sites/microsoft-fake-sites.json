@@ -7000,6 +7000,19 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "status": "active"
+    },
+    {
+      "id": "mfs-1968",
+      "url": "https://uoowsdiftk.mivorantul.com",
+      "domain": "uoowsdiftk.mivorantul.com",
+      "brand": "Microsoft 365",
+      "technique": "Random-label subdomain landing host serving the fake Microsoft logon (sibling of the outage-lure set)",
+      "detection": "Hunt for 10-character random alphanumeric subdomain labels on recently registered apex domains in HTTP logs",
+      "source": "ThreadLinqs Intel (TL-2026-7537)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7537",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "active"
     }
   ]
 }
