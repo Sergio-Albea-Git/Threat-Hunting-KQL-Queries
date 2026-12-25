@@ -7013,6 +7013,32 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "status": "active"
+    },
+    {
+      "id": "mfs-1969",
+      "url": "https://0365-private-mail.com",
+      "domain": "0365-private-mail.com",
+      "brand": "Microsoft Office 365",
+      "technique": "Zero-for-O typosquat hosting a 'private access link' document-lure gateway that funnels to an O365 credential form",
+      "detection": "Alert on DNS/proxy requests to hostnames matching ^0365-|0ffice365|0utlook (digit-zero substitution) and on any mail link whose registrable domain contains '365' but is not microsoft.com/office.com",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/0365-private-mail.com/",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "id": "mfs-1970",
+      "url": "https://wildwoodlandingfl.com",
+      "domain": "wildwoodlandingfl.com",
+      "brand": "Microsoft 365",
+      "technique": "Cloaking host — cloned legitimate site rendered in a display:none div in front of a Microsoft-branded 'Email Security Login' kit that exfiltrates via Telegram Bot API",
+      "detection": "Hunt proxy logs for pages that also beacon to api.telegram.org or ip-api.com in the same session; flag HTML with a display:none wrapper around full-site markup plus a password input",
+      "source": "Threadlinqs Intelligence (TL-2026-8238)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-8238",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "active"
     }
   ]
 }
