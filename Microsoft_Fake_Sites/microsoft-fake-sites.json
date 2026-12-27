@@ -6805,6 +6805,19 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "status": "active"
+    },
+    {
+      "id": "mfs-1990",
+      "url": "https://login.murfin-drilling.com",
+      "domain": "login.murfin-drilling.com",
+      "brand": "Microsoft 365",
+      "technique": "DarkApex device-code phishing — 'login.' subdomain on compromised/registered corporate domain fronting OAuth deviceauth",
+      "detection": "Hunt Entra sign-ins with authenticationProtocol=deviceCode from unmanaged devices; block login.* subdomains on newly seen non-corporate domains",
+      "source": "ThreadLinqs / Abnormal AI / LevelBlue (TL-2026-8649)",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-8649",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active"
     }
   ]
 }
