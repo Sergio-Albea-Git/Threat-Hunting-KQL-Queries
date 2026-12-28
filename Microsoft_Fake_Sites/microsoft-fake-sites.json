@@ -6792,6 +6792,32 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "status": "active"
+    },
+    {
+      "id": "mfs-2004",
+      "url": "https://moments-notice.com",
+      "domain": "moments-notice.com",
+      "brand": "Microsoft 365",
+      "technique": "Outage-themed lure sender domain ('held messages') funnelling to fake M365 sign-in",
+      "detection": "Alert on inbound mail from newly-registered sender domains with subject pattern 'Outage – <random token>'",
+      "source": "Cofense / Threadlinqs Intelligence",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7537",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2005",
+      "url": "https://planetmaison.com",
+      "domain": "planetmaison.com",
+      "brand": "Microsoft 365",
+      "technique": "Outage-themed lure sender domain paired with SendGrid click-tracking redirect to credential page",
+      "detection": "Correlate sender domain age <30 days with SendGrid /ls/click redirects terminating on non-Microsoft hosts",
+      "source": "Cofense / Threadlinqs Intelligence",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-7537",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "active"
     }
   ]
 }
