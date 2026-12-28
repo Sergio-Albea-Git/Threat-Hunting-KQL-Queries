@@ -6766,6 +6766,32 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "status": "active"
+    },
+    {
+      "id": "mfs-2002",
+      "url": "https://vbigpkvglg.palaishausia.com",
+      "domain": "vbigpkvglg.palaishausia.com",
+      "brand": "Microsoft 365",
+      "technique": "Forg365 PhaaS per-recipient subdomain; AiTM credential proxy / silent OAuth (prompt=none) lure nested behind Postmark, Safe Links and Proofpoint rewrites",
+      "detection": "Alert on randomized 10-char subdomain + '?emx=<victim email>' parameter in mail-click telemetry; hunt Entra sign-ins from unfamiliar OAuth client IDs with prompt=none",
+      "source": "Guardz Research",
+      "source_url": "https://guardz.com/blog/forg365-runs-on-borrowed-infrastructure/",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2003",
+      "url": "https://dailysobaragedesh.com",
+      "domain": "dailysobaragedesh.com",
+      "brand": "Microsoft 365",
+      "technique": "Forg365 PhaaS per-recipient credential-harvest / OAuth consent lure on rented shared cloud hosting (35.241.25.47, 163.223.240.2)",
+      "detection": "Block newly-registered domains resolving to Forg365 shared IPs; flag M365 logins preceded by a click to a domain with no prior org history",
+      "source": "Guardz Research",
+      "source_url": "https://guardz.com/blog/forg365-runs-on-borrowed-infrastructure/",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active"
     }
   ]
 }
