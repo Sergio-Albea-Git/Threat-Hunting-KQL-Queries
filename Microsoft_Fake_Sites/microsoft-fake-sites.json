@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "entries": [
     {
@@ -304,136 +304,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1201",
-      "url": "https://sharedfile-onedrive.com",
-      "domain": "sharedfile-onedrive.com",
-      "brand": "Microsoft OneDrive",
-      "technique": "Shared-file notification lure → fake M365 sign-in",
-      "detection": "Alert when a user visits a 'shared file' domain then authenticates to Entra from a new ASN within 10 min",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1202",
-      "url": "https://secure-0utlookportal.cloud",
-      "domain": "secure-0utlookportal.cloud",
-      "brand": "Microsoft Outlook",
-      "technique": "Homoglyph ('0utlook') + 'secure portal' typosquat on .cloud",
-      "detection": "Permutation-scan outlook with 0/l/1 substitutions across .cloud/.online/.site",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1203",
-      "url": "https://protection-account-microsoft.com",
-      "domain": "protection-account-microsoft.com",
-      "brand": "Microsoft Account",
-      "technique": "Account-protection/security-alert typosquat",
-      "detection": "Cluster with account-security-microsoft.com and protection-microsoft.com — same word-salad kit",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1204",
-      "url": "https://outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com",
-      "domain": "outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com",
-      "brand": "Microsoft Outlook",
-      "technique": "Random-token typosquat domain, likely per-victim AiTM infrastructure",
-      "detection": "Flag registrable domains with >15-char high-entropy random labels plus Microsoft keywords",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1205",
-      "url": "https://microsoftspros.com",
-      "domain": "microsoftspros.com",
-      "brand": "Microsoft",
-      "technique": "Pluralised typosquat ('microsofts') credential page",
-      "detection": "Match /microsofts?p?ro?s?\\./ family: microsoftspro.com, microsoftspros.com, microsofts.org",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1206",
-      "url": "https://microsofts.org",
-      "domain": "microsofts.org",
-      "brand": "Microsoft",
-      "technique": "Pluralised typosquat on .org",
-      "detection": "Block 'microsofts' as a second-level label across all TLDs — never legitimate",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1207",
-      "url": "https://micr0soft0365.com",
-      "domain": "micr0soft0365.com",
-      "brand": "Microsoft 365",
-      "technique": "Double homoglyph typosquat (micr0soft + 0365)",
-      "detection": "Add '0365' and 'o356' to your brand-permutation watchlist alongside micr0soft",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1208",
-      "url": "https://hotmail2012.com",
-      "domain": "hotmail2012.com",
-      "brand": "Microsoft Hotmail/Live",
-      "technique": "Hotmail typosquat with numeric suffix",
-      "detection": "Regex /hotmail\\d{2,4}\\./ — numeric-suffixed Hotmail domains are consistently phishing",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1209",
-      "url": "https://docsecur-outlook.tech",
-      "domain": "docsecur-outlook.tech",
-      "brand": "Microsoft Outlook",
-      "technique": "'Secure document' lure typosquat on .tech",
-      "detection": "Hunt docsecur|securedoc|secure-docs combined with outlook/onedrive/sharepoint",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1210",
-      "url": "https://account-security-microsoft.com",
-      "domain": "account-security-microsoft.com",
-      "brand": "Microsoft Account",
-      "technique": "Security-alert typosquat harvesting Microsoft account credentials",
-      "detection": "Alert on 3-word hyphenated NRDs ending in '-microsoft.com'",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
       "status": "active"
     },
     {
@@ -957,45 +827,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-1325",
-      "url": "https://logon.sharefileselfservices.cloud",
-      "domain": "logon.sharefileselfservices.cloud",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "OAuth token-theft campaign — fake file-share logon page requesting app consent",
-      "detection": "Alert on 'logon.' hosts on .cloud TLDs; review Entra ID consent grants to unverified publishers",
-      "source": "Cyber Press",
-      "source_url": "https://cyberpress.org/microsoft-365-oauth-hijacking/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1326",
-      "url": "https://sso-services.com",
-      "domain": "sso-services.com",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Generic 'SSO' branded consent/credential page in M365 OAuth hijacking operation",
-      "detection": "Treat any non-corporate domain literally named 'sso-*' as suspect; cross-check with Google Cloud Storage check.html/captcha.html stagers",
-      "source": "Cyber Press",
-      "source_url": "https://cyberpress.org/microsoft-365-oauth-hijacking/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1327",
-      "url": "https://newcrowdcapital.com",
-      "domain": "newcrowdcapital.com",
-      "brand": "Microsoft 365 / Entra ID",
-      "technique": "Finance-themed lure domain in the M365 OAuth token-theft chain",
-      "detection": "Block apex; hunt mail for noreply-application-integration@google.com sender abuse used in the same chain",
-      "source": "Cyber Press",
-      "source_url": "https://cyberpress.org/microsoft-365-oauth-hijacking/",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
       "id": "mfs-1339",
       "url": "https://service-microsoft-panel.observer",
       "domain": "service-microsoft-panel.observer",
@@ -1204,19 +1035,6 @@
       "status": "active"
     },
     {
-      "id": "mfs-1377",
-      "url": "https://m365-serviceauth.network",
-      "domain": "m365-serviceauth.network",
-      "brand": "Microsoft 365",
-      "technique": "Brand+keyword typosquat ('m365' + 'serviceauth') newly registered for credential harvesting",
-      "detection": "Block newly registered domains matching ^m365[-.].*(auth|login|service) across non-mainstream TLDs (.network, .sbs, .cfd)",
-      "source": "PhishPin",
-      "source_url": "https://www.phishpin.com/phishing/microsoft365",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "active"
-    },
-    {
       "id": "mfs-1378",
       "url": "https://microsoft.dropcloud.it",
       "domain": "microsoft.dropcloud.it",
@@ -1396,19 +1214,6 @@
       "source_url": "https://www.phishpin.com/phishing/sharepoint",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1396",
-      "url": "https://msteamssinvites.help",
-      "domain": "msteamssinvites.help",
-      "brand": "Microsoft Teams",
-      "technique": "Teams meeting-invite lure domain ('msteamssinvites') on .help, newly registered",
-      "detection": "Block NRDs matching ms?teams.*(invite|meeting|join) — extends your existing msteamsjoinmeetinginvite* cluster",
-      "source": "PhishPin",
-      "source_url": "https://www.phishpin.com/phishing/microsoft-teams",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
       "status": "active"
     },
     {
