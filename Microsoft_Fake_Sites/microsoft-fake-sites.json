@@ -4,7 +4,7 @@
     "purpose": "Defensive blocklist of LIVE URLs impersonating Microsoft sign-in pages (Microsoft 365, Outlook, Azure AD / Entra ID, Live) for blocking, detection engineering and threat hunting.",
     "warning": "URLs are REAL and UNDEFANGED. Do not visit or submit credentials — consume them in blocklists and hunting queries only. Refreshed hourly; rolling retention window.",
     "retention_days": "30",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "entries": [
     {
@@ -239,71 +239,6 @@
       "source_url": "https://phishunt.io/newregistration/microsoft/",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1196",
-      "url": "https://outlkook-mail-protection-microsoftau.com",
-      "domain": "outlkook-mail-protection-microsoftau.com",
-      "brand": "Microsoft Outlook / Defender",
-      "technique": "Misspelled 'outlkook' + fake mail-protection/quarantine lure",
-      "detection": "Fuzzy-match outlook with edit distance 1-2 (outlkook, outlok, out1ook, outook) over DNS and mail URLs",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1197",
-      "url": "https://oss-microsoft.com",
-      "domain": "oss-microsoft.com",
-      "brand": "Microsoft",
-      "technique": "Typosquat NRD posing as Microsoft object-storage/CDN host",
-      "detection": "Alert on cdn-|s3-|oss-|storage- prefixes paired with 'microsoft'",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1198",
-      "url": "https://onedrivemainfiledocument.com",
-      "domain": "onedrivemainfiledocument.com",
-      "brand": "Microsoft OneDrive",
-      "technique": "Keyword-stuffed document-share lure domain",
-      "detection": "Flag hostnames containing onedrive + (file|document|doc|share) concatenated without separators",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1199",
-      "url": "https://onedrivelogin.sbs",
-      "domain": "onedrivelogin.sbs",
-      "brand": "Microsoft OneDrive",
-      "technique": "Typosquat on abuse-heavy .sbs TLD, direct 'login' naming",
-      "detection": "Baseline-block .sbs/.cfd/.icu/.top at the proxy; these TLDs carry near-zero legitimate enterprise traffic",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1200",
-      "url": "https://onedrive-docshare.net",
-      "domain": "onedrive-docshare.net",
-      "brand": "Microsoft OneDrive",
-      "technique": "'docshare' lure domain, same kit family as onedrive-docshare.com",
-      "detection": "Pivot on the onedrive-docshare string across TLDs (.com/.net seen); check shared hosting IP for siblings",
-      "source": "phishunt.io (newly registered Microsoft phishing domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
       "status": "active"
     },
     {
@@ -590,19 +525,6 @@
       "source_url": "https://phishunt.io/suspicious/microsoft/",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1290",
-      "url": "https://0nedrive2026docusign.info",
-      "domain": "0nedrive2026docusign.info",
-      "brand": "OneDrive / Microsoft 365",
-      "technique": "Homoglyph (0 for O) OneDrive + DocuSign dual-brand document lure",
-      "detection": "Regex for digit-substituted brand labels: /0nedrive|0utlook|micr0soft/ in newly registered domains",
-      "source": "phishunt (newly registered Microsoft domains)",
-      "source_url": "https://phishunt.io/newregistration/microsoft/",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
       "status": "active"
     },
     {
@@ -1162,19 +1084,6 @@
       "source_url": "https://www.phishpin.com/phishing/sharepoint",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
-      "status": "active"
-    },
-    {
-      "id": "mfs-1391",
-      "url": "https://shareprint.club",
-      "domain": "shareprint.club",
-      "brand": "SharePoint",
-      "technique": "One-character SharePoint typosquat ('shareprint') on .club",
-      "detection": "Levenshtein-1 scan for 'sharepoint' across NRD feeds; .club/.icu/.sbs warrant automatic quarantine",
-      "source": "PhishPin",
-      "source_url": "https://www.phishpin.com/phishing/sharepoint",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
       "status": "active"
     },
     {
