@@ -6610,6 +6610,58 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "status": "active"
+    },
+    {
+      "id": "mfs-2087",
+      "url": "https://goodwilljasone.com",
+      "domain": "goodwilljasone.com",
+      "brand": "Microsoft Account",
+      "technique": "Credential-harvesting clone — Spanish-language Microsoft sign-in card on unrelated GoDaddy domain",
+      "detection": "Alert on newly registered domains serving a page titled 'Iniciar sesión' with Microsoft logo but non-Microsoft TLS SAN; hunt proxy logs for POSTs to non-login.microsoftonline.com hosts",
+      "source": "PhishDestroy / OpenPhish",
+      "source_url": "https://phishdestroy.io/domain/goodwilljasone.com/",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2088",
+      "url": "https://outlook-8.onrender.com",
+      "domain": "outlook-8.onrender.com",
+      "brand": "Microsoft Outlook",
+      "technique": "Free-PaaS hosted fake Outlook/Microsoft sign-in page (Render.com subdomain abuse)",
+      "detection": "Block/alert on *.onrender.com hosts whose page title is 'Sign in to your Microsoft account'; baseline that no business process needs onrender.com auth pages",
+      "source": "PhishDestroy (Phishunt, PhishFeed corroboration)",
+      "source_url": "https://phishdestroy.io/domain/outlook-8.onrender.com/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2089",
+      "url": "https://login-microsoftonline.pl",
+      "domain": "login-microsoftonline.pl",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "Typosquat of login.microsoftonline.com using ccTLD swap (.pl)",
+      "detection": "Regex DNS/proxy logs for 'microsoftonline' as a registrable label outside the .com zone; 17/92 VT engines flag, still resolving 85.128.128.104",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/login-microsoftonline.pl/",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2093",
+      "url": "https://sharepoint.onedrive.dczhxkw84930320.passkey.auth02.outlook.drive.plastkon.cc",
+      "domain": "sharepoint.onedrive.dczhxkw84930320.passkey.auth02.outlook.drive.plastkon.cc",
+      "brand": "Microsoft SharePoint / OneDrive",
+      "technique": "Deep nested-subdomain spoof stuffing sharepoint/onedrive/outlook/passkey/auth labels onto an attacker .cc domain",
+      "detection": "Alert on FQDNs with 5+ labels containing Microsoft product keywords where the registrable domain is not microsoft.com; feed Certificate Transparency into this rule",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/sharepoint.onedrive.dczhxkw84930320.passkey.auth02.outlook.drive.plastkon.cc/",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active"
     }
   ]
 }
