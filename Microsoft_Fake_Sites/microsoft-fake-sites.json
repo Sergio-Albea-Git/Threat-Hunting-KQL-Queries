@@ -6506,6 +6506,32 @@
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "status": "active"
+    },
+    {
+      "id": "mfs-2103",
+      "url": "https://totalepac.com",
+      "domain": "totalepac.com",
+      "brand": "Microsoft OneDrive / Azure AD",
+      "technique": "Fake document-verification screen prompting Microsoft authentication (credential harvesting)",
+      "detection": "Block totalepac.com; hunt aged domains (reg. 2022) newly serving OneDrive-branded 'verify to view document' pages",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/totalepac.com/",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2104",
+      "url": "https://itcarehub.net",
+      "domain": "itcarehub.net",
+      "brand": "Microsoft",
+      "technique": "Cloned Microsoft sign-in page (four-colour logo, 'Email, phone, or Skype' field) on IT-helpdesk-themed domain",
+      "detection": "Block itcarehub.net and its co-hosted cluster (same IP/NS as docuworkspace.nz); hunt for 'itcare'/'itdesk'/'itsupport'-style domains serving MS login HTML",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/itcarehub.net/",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "active"
     }
   ]
 }
