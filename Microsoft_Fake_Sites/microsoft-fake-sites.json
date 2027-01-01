@@ -6480,6 +6480,32 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "status": "active"
+    },
+    {
+      "id": "mfs-2094",
+      "url": "https://invoice.microsoftonline-sharepoint.online",
+      "domain": "invoice.microsoftonline-sharepoint.online",
+      "brand": "Microsoft SharePoint Online",
+      "technique": "Typosquat subdomain on attacker-owned 'microsoftonline-sharepoint.online' serving a fake SharePoint/M365 sign-in; sibling of earlier support./teams. hosts",
+      "detection": "Alert on any DNS/proxy resolution of *.microsoftonline-sharepoint.online — legitimate SharePoint only lives under sharepoint.com / *.sharepoint.com",
+      "source": "OpenPhish (via phishunt)",
+      "source_url": "https://phishunt.io/suspicious/microsoft/",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2095",
+      "url": "https://account-microsoft-safe-url.dibbsgaming.top",
+      "domain": "account-microsoft-safe-url.dibbsgaming.top",
+      "brand": "Microsoft account",
+      "technique": "Microsoft account lookalike hosted on an unrelated .top gaming domain, using a 'safe-url' subdomain to imitate a link-protection redirect",
+      "detection": "Hunt proxy logs for hostnames containing both 'microsoft' and 'safe-url'/'safelink' that are NOT under *.protection.outlook.com",
+      "source": "PhishPin",
+      "source_url": "https://www.phishpin.com/phishing/microsoft-account",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "active"
     }
   ]
 }
