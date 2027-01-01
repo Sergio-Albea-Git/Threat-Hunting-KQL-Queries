@@ -6532,6 +6532,45 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "status": "active"
+    },
+    {
+      "id": "mfs-2125",
+      "url": "https://v2.kali365.xyz",
+      "domain": "v2.kali365.xyz",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "Kali365 PhaaS panel driving OAuth 2.0 device-code phishing (victim enters attacker code on the real Microsoft page)",
+      "detection": "Hunt Entra ID sign-in logs for protocol 'deviceCode' with no prior corporate device enrollment; FBI IC3 flagged Kali365 tooling",
+      "source": "Threadlinqs TL-2026-9158 / FBI IC3",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-9158",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2126",
+      "url": "https://blackoctopusking.live",
+      "domain": "blackoctopusking.live",
+      "brand": "Microsoft 365 / Entra ID",
+      "technique": "Kali365 successor infrastructure for device-code token theft and AiTM session-cookie capture",
+      "detection": "Correlate refresh-token issuance to unfamiliar ASNs immediately after a successful MFA'd device-code grant",
+      "source": "Threadlinqs TL-2026-9158",
+      "source_url": "https://intel.threadlinqs.com/threat/TL-2026-9158",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2127",
+      "url": "https://overview.prtr.com/?408664760576129=1&id%25username&sucess%25domain&INVIT=2694243785625841250",
+      "domain": "overview.prtr.com",
+      "brand": "Microsoft OneDrive",
+      "technique": "Cross-tenant abuse: DMARC-passing alert from office365alerts@microsoft.com links to a OneDrive credential-harvest page",
+      "detection": "Pivot on X-MS-Exchange-CrossTenant-OriginalAttributedTenantConnectingIp where the From is a microsoft.com address but the body links off-brand; the '&sucess%domain' typo in the query string is a reliable kit string",
+      "source": "Sublime Security",
+      "source_url": "https://sublime.security/blog/cross-tenant-microsoft-notifications-abused-to-send-phishing-that-passes-dmarc/",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active"
     }
   ]
 }
