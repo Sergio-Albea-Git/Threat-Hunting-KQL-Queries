@@ -6311,6 +6311,45 @@
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "status": "active"
+    },
+    {
+      "id": "mfs-2128",
+      "url": "https://banana365.shop",
+      "domain": "banana365.shop",
+      "brand": "Microsoft 365",
+      "technique": "Fake Microsoft 365 subscription/storefront portal in Thai harvesting payment data and account credentials",
+      "detection": "Alert on newly-registered .shop domains containing '365' that serve Microsoft brand assets; block eTLD+1 banana365.shop at proxy/DNS",
+      "source": "PhishDestroy / OpenPhish",
+      "source_url": "https://phishdestroy.io/domain/banana365.shop/",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2129",
+      "url": "https://airadio.399202.com",
+      "domain": "airadio.399202.com",
+      "brand": "Microsoft",
+      "technique": "Credential-harvesting clone of the Microsoft sign-in page on a Cloudflare-fronted subdomain of a throwaway numeric parent domain",
+      "detection": "Hunt proxy logs for HTTP title 'Sign in | Microsoft' on hosts whose registrable domain is all-numeric (e.g. *.399202.com)",
+      "source": "PhishDestroy / OpenPhish",
+      "source_url": "https://phishdestroy.io/domain/airadio.399202.com/",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "id": "mfs-2130",
+      "url": "https://paraqon28.com",
+      "domain": "paraqon28.com",
+      "brand": "Microsoft OneDrive",
+      "technique": "Fake 'Shared Document - Microsoft OneDrive' document-view lure that pivots to an Entra ID credential prompt",
+      "detection": "Flag outbound requests to non-Microsoft hosts returning page title 'Shared Document - Microsoft OneDrive'; URLScan verdict malicious score 100",
+      "source": "PhishDestroy",
+      "source_url": "https://phishdestroy.io/domain/paraqon28.com/",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "active"
     }
   ]
 }
